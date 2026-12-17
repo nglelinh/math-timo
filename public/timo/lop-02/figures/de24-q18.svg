@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 56" width="390" height="56">
+<rect width="390" height="56" fill="#ffffff"/>
+<rect x="20.4" y="20.4" width="15.3" height="15.3" fill="#111827"/>
+<polygon points="58,19 49,35.2 67,35.2" fill="#111827"/>
+<polygon points="88.0,19.0 90.2,24.9 96.6,25.2 91.6,29.2 93.3,35.3 88.0,31.8 82.7,35.3 84.4,29.2 79.4,25.2 85.8,24.9" fill="#111827"/>
+<circle cx="118" cy="28" r="7.6" fill="#111827"/>
+<rect x="140.3" y="20.4" width="15.3" height="15.3" fill="#111827"/>
+<polygon points="178,19 169,35.2 187,35.2" fill="#111827"/>
+<polygon points="208.0,19.0 210.2,24.9 216.6,25.2 211.6,29.2 213.3,35.3 208.0,31.8 202.7,35.3 204.4,29.2 199.4,25.2 205.8,24.9" fill="#111827"/>
+<circle cx="238" cy="28" r="7.6" fill="#111827"/>
+<rect x="260.4" y="20.4" width="15.3" height="15.3" fill="#111827"/>
+<text x="298" y="35" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">?</text>
+<polygon points="328.0,19.0 330.2,24.9 336.6,25.2 331.6,29.2 333.3,35.3 328.0,31.8 322.7,35.3 324.4,29.2 319.4,25.2 325.8,24.9" fill="#111827"/>
+<circle cx="358" cy="28" r="7.6" fill="#111827"/>
+</svg>

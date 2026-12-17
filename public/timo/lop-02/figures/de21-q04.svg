@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 110" width="540" height="110">
+<rect width="540" height="110" fill="#ffffff"/>
+<rect x="20" y="14" width="95" height="58" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="67.5" y="92" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#334155" text-anchor="middle">Nhóm 1</text>
+<circle cx="42" cy="43" r="8" fill="none" stroke="#1e293b" stroke-width="1.6"/><line x1="36.6" y1="37.6" x2="47.4" y2="48.4" stroke="#1e293b" stroke-width="1.5"/><line x1="36.6" y1="48.4" x2="47.4" y2="37.6" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="66" cy="43" r="8" fill="none" stroke="#1e293b" stroke-width="1.6"/><line x1="60.6" y1="37.6" x2="71.4" y2="48.4" stroke="#1e293b" stroke-width="1.5"/><line x1="60.6" y1="48.4" x2="71.4" y2="37.6" stroke="#1e293b" stroke-width="1.5"/>
+<text x="90" y="50" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#2563eb" text-anchor="middle">#</text>
+<rect x="130" y="14" width="135" height="58" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="197.5" y="92" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#334155" text-anchor="middle">Nhóm 2</text>
+<circle cx="152" cy="43" r="8" fill="none" stroke="#1e293b" stroke-width="1.6"/><line x1="146.6" y1="37.6" x2="157.4" y2="48.4" stroke="#1e293b" stroke-width="1.5"/><line x1="146.6" y1="48.4" x2="157.4" y2="37.6" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="176" cy="43" r="8" fill="none" stroke="#1e293b" stroke-width="1.6"/><line x1="170.6" y1="37.6" x2="181.4" y2="48.4" stroke="#1e293b" stroke-width="1.5"/><line x1="170.6" y1="48.4" x2="181.4" y2="37.6" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="200" cy="43" r="8" fill="none" stroke="#1e293b" stroke-width="1.6"/><line x1="194.6" y1="37.6" x2="205.4" y2="48.4" stroke="#1e293b" stroke-width="1.5"/><line x1="194.6" y1="48.4" x2="205.4" y2="37.6" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="224" cy="43" r="8" fill="none" stroke="#1e293b" stroke-width="1.6"/><line x1="218.6" y1="37.6" x2="229.4" y2="48.4" stroke="#1e293b" stroke-width="1.5"/><line x1="218.6" y1="48.4" x2="229.4" y2="37.6" stroke="#1e293b" stroke-width="1.5"/>
+<text x="248" y="50" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#2563eb" text-anchor="middle">#</text>
+<rect x="280" y="14" width="95" height="58" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="327.5" y="92" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#334155" text-anchor="middle">Nhóm 3</text>
+<circle cx="302" cy="43" r="8" fill="none" stroke="#1e293b" stroke-width="1.6"/><line x1="296.6" y1="37.6" x2="307.4" y2="48.4" stroke="#1e293b" stroke-width="1.5"/><line x1="296.6" y1="48.4" x2="307.4" y2="37.6" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="326" cy="43" r="8" fill="none" stroke="#1e293b" stroke-width="1.6"/><line x1="320.6" y1="37.6" x2="331.4" y2="48.4" stroke="#1e293b" stroke-width="1.5"/><line x1="320.6" y1="48.4" x2="331.4" y2="37.6" stroke="#1e293b" stroke-width="1.5"/>
+<text x="350" y="50" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#2563eb" text-anchor="middle">#</text>
+<rect x="390" y="14" width="135" height="58" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+<text x="457.5" y="92" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#334155" text-anchor="middle">Nhóm 4</text>
+<circle cx="412" cy="43" r="8" fill="none" stroke="#1e293b" stroke-width="1.6"/><line x1="406.6" y1="37.6" x2="417.4" y2="48.4" stroke="#1e293b" stroke-width="1.5"/><line x1="406.6" y1="48.4" x2="417.4" y2="37.6" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="436" cy="43" r="8" fill="none" stroke="#1e293b" stroke-width="1.6"/><line x1="430.6" y1="37.6" x2="441.4" y2="48.4" stroke="#1e293b" stroke-width="1.5"/><line x1="430.6" y1="48.4" x2="441.4" y2="37.6" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="460" cy="43" r="8" fill="none" stroke="#1e293b" stroke-width="1.6"/><line x1="454.6" y1="37.6" x2="465.4" y2="48.4" stroke="#1e293b" stroke-width="1.5"/><line x1="454.6" y1="48.4" x2="465.4" y2="37.6" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="484" cy="43" r="8" fill="none" stroke="#1e293b" stroke-width="1.6"/><line x1="478.6" y1="37.6" x2="489.4" y2="48.4" stroke="#1e293b" stroke-width="1.5"/><line x1="478.6" y1="48.4" x2="489.4" y2="37.6" stroke="#1e293b" stroke-width="1.5"/>
+<text x="508" y="50" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#2563eb" text-anchor="middle">#</text>
+</svg>

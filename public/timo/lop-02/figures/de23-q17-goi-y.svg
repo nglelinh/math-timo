@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160">
+  <rect width="240" height="160" fill="#ffffff"/>
+  <rect x="55" y="38" width="130" height="72" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="120" y="138" font-family="Segoe UI,Arial,sans-serif" font-size="13" text-anchor="middle" fill="#374151">Hình chữ nhật: 4 cạnh</text>
+</svg>

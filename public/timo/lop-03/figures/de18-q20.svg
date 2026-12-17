@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 185" width="280" height="185">
+<rect width="280" height="185" fill="#ffffff"/>
+<polygon points="40,42 200,42 200,82 140,82 140,162 100,162 100,82 40,82" fill="#f8fafc" stroke="#1e293b" stroke-width="2.2" stroke-linejoin="round"/>
+<line x1="40" y1="26" x2="200" y2="26" stroke="#475569" stroke-width="1.4"/>
+<polyline points="47,21 40,26 47,31" fill="none" stroke="#475569" stroke-width="1.4"/>
+<polyline points="193,21 200,26 193,31" fill="none" stroke="#475569" stroke-width="1.4"/>
+<text x="120" y="20" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#1e293b">90m</text>
+<line x1="214" y1="42" x2="214" y2="82" stroke="#475569" stroke-width="1.4"/>
+<polyline points="209,49 214,42 219,49" fill="none" stroke="#475569" stroke-width="1.4"/>
+<polyline points="209,75 214,82 219,75" fill="none" stroke="#475569" stroke-width="1.4"/>
+<text x="224" y="67" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#1e293b">30m</text>
+<line x1="154" y1="82" x2="154" y2="162" stroke="#475569" stroke-width="1.4"/>
+<polyline points="149,89 154,82 159,89" fill="none" stroke="#475569" stroke-width="1.4"/>
+<polyline points="149,155 154,162 159,155" fill="none" stroke="#475569" stroke-width="1.4"/>
+<text x="164" y="127" font-family="Segoe UI,Arial,sans-serif" font-size="14" fill="#1e293b">60m</text>
+</svg>

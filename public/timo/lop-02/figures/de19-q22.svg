@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 76" width="360" height="76">
+<rect width="360" height="76" fill="#ffffff"/>
+<!-- 1: Yellow tall cylinder -->
+<path d="M22,22 L22,58 A18,6 0 0 0 58,58 L58,22 Z" fill="#fde68a" stroke="#1e293b" stroke-width="1.6"/>
+<ellipse cx="40" cy="22" rx="18" ry="6" fill="#fef3c7" stroke="#1e293b" stroke-width="1.6"/>
+<!-- 2: Green rectangular prism -->
+<polygon points="88,40 144,40 144,60 88,60" fill="#bbf7d0" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="88,40 104,30 160,30 144,40" fill="#dcfce7" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="144,40 160,30 160,50 144,60" fill="#86efac" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round"/>
+<!-- 3: Orange flat cylinder -->
+<path d="M190,40 L190,56 A28,7 0 0 0 246,56 L246,40 Z" fill="#fdba74" stroke="#1e293b" stroke-width="1.6"/>
+<ellipse cx="218" cy="40" rx="28" ry="7" fill="#fed7aa" stroke="#1e293b" stroke-width="1.6"/>
+<!-- 4: Blue cube -->
+<polygon points="282,32 314,32 314,60 282,60" fill="#93c5fd" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="282,32 294,22 326,22 314,32" fill="#bfdbfe" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="314,32 326,22 326,50 314,60" fill="#60a5fa" stroke="#1e293b" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>
