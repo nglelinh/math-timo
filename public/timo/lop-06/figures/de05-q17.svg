@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 230" width="240" height="230">
+  <rect width="240" height="230" fill="#ffffff" rx="6"/>
+  <polygon points="202.3,162.5 120.0,210.0 37.7,162.5 37.7,67.5 120.0,20.0 202.3,67.5" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="120.0,39.0 192.3,91.5 164.7,176.5 75.3,176.5 47.7,91.5" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="78.0,79.0 162.0,79.0 162.0,163.0 78.0,163.0" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <text x="72" y="75" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">a°</text>
+  <text x="164" y="75" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">b°</text>
+  <text x="68" y="159" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">c°</text>
+  <text x="165" y="159" font-family="serif" font-size="12" font-style="italic" fill="#1e293b">d°</text>
+</svg>

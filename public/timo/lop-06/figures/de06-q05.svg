@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 150" width="460" height="150">
+  <rect width="460" height="150" fill="#ffffff" rx="6"/>
+  <polygon points="80.0,17.0 135.2,57.1 114.1,121.9 45.9,121.9 24.8,57.1" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="80.0,53.0 100.9,68.2 92.9,92.8 67.1,92.8 59.1,68.2" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="80.0" y1="53.0" x2="80.0" y2="17.0" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="100.9" y1="68.2" x2="135.2" y2="57.1" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="92.9" y1="92.8" x2="114.1" y2="121.9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="67.1" y1="92.8" x2="45.9" y2="121.9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="59.1" y1="68.2" x2="24.8" y2="57.1" stroke="#1e293b" stroke-width="1.4"/>
+  <text x="57.7" y="48.3" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b">7</text>
+  <text x="102.3" y="48.3" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b">8</text>
+  <text x="116.1" y="90.7" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b">11</text>
+  <text x="80.0" y="117.0" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b">9</text>
+  <text x="43.9" y="90.7" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b">10</text>
+  <text x="80" y="80" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#1e293b">9</text>
+  <polygon points="230.0,17.0 285.2,57.1 264.1,121.9 195.9,121.9 174.8,57.1" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="230.0,53.0 250.9,68.2 242.9,92.8 217.1,92.8 209.1,68.2" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="230.0" y1="53.0" x2="230.0" y2="17.0" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="250.9" y1="68.2" x2="285.2" y2="57.1" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="242.9" y1="92.8" x2="264.1" y2="121.9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="217.1" y1="92.8" x2="195.9" y2="121.9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="209.1" y1="68.2" x2="174.8" y2="57.1" stroke="#1e293b" stroke-width="1.4"/>
+  <text x="207.7" y="48.3" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b">32</text>
+  <text x="252.3" y="48.3" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b">14</text>
+  <text x="266.1" y="90.7" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b">10</text>
+  <text x="230.0" y="117.0" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b">20</text>
+  <text x="193.9" y="90.7" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b">29</text>
+  <text x="230" y="80" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#1e293b">21</text>
+  <polygon points="380.0,17.0 435.2,57.1 414.1,121.9 345.9,121.9 324.8,57.1" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="380.0,53.0 400.9,68.2 392.9,92.8 367.1,92.8 359.1,68.2" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="380.0" y1="53.0" x2="380.0" y2="17.0" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="400.9" y1="68.2" x2="435.2" y2="57.1" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="392.9" y1="92.8" x2="414.1" y2="121.9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="367.1" y1="92.8" x2="345.9" y2="121.9" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="359.1" y1="68.2" x2="324.8" y2="57.1" stroke="#1e293b" stroke-width="1.4"/>
+  <text x="357.7" y="48.3" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#1e293b">?</text>
+  <text x="402.3" y="48.3" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b">31</text>
+  <text x="416.1" y="90.7" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b">6</text>
+  <text x="380.0" y="117.0" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b">4</text>
+  <text x="343.9" y="90.7" text-anchor="middle" font-family="serif" font-size="13" fill="#1e293b">25</text>
+  <text x="380" y="80" text-anchor="middle" font-family="serif" font-size="13" font-weight="bold" fill="#1e293b">17</text>
+</svg>

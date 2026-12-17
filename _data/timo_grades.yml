@@ -294,3 +294,239 @@ grades:
     title: Đề số 5 — Vòng chung kết quốc gia (2016–2017)
     pages: 51–54
     url: /timo/lop-05/10-chung-ket-qg-de-05/
+- slug: lop-06
+  grade: '6'
+  level_group: THCS (Lớp 6)
+  label: Lớp 6
+  title: Bộ đề thi Toán TIMO — Lớp 6
+  pages: '71'
+  cover: /public/timo/lop-06/photos/cover.webp
+  url: /timo/lop-06/
+  articles:
+  - slug: 01-vong-loai-de-01
+    section: Vòng loại quốc gia
+    title: Đề số 1 — Vòng loại quốc gia (2020–2021)
+    pages: 12–16
+    url: /timo/lop-06/01-vong-loai-de-01/
+  - slug: 02-vong-loai-de-02
+    section: Vòng loại quốc gia
+    title: Đề số 2 — Vòng loại quốc gia
+    pages: 17–21
+    url: /timo/lop-06/02-vong-loai-de-02/
+  - slug: 03-vong-loai-de-03
+    section: Vòng loại quốc gia
+    title: Đề số 3 — Vòng loại quốc gia
+    pages: 22–25
+    url: /timo/lop-06/03-vong-loai-de-03/
+  - slug: 04-vong-loai-de-04
+    section: Vòng loại quốc gia
+    title: Đề số 4 — Vòng loại quốc gia
+    pages: 26–29
+    url: /timo/lop-06/04-vong-loai-de-04/
+  - slug: 05-vong-loai-de-05
+    section: Vòng loại quốc gia
+    title: Đề số 5 — Vòng loại quốc gia
+    pages: 30–34
+    url: /timo/lop-06/05-vong-loai-de-05/
+  - slug: 06-chung-ket-qg-de-01
+    section: Vòng chung kết quốc gia
+    title: Đề số 1 — Vòng chung kết quốc gia (2020–2021)
+    pages: 35–38
+    url: /timo/lop-06/06-chung-ket-qg-de-01/
+  - slug: 07-chung-ket-qg-de-02
+    section: Vòng chung kết quốc gia
+    title: Đề số 2 — Vòng chung kết quốc gia (2019–2020)
+    pages: 39–42
+    url: /timo/lop-06/07-chung-ket-qg-de-02/
+  - slug: 08-chung-ket-qg-de-03
+    section: Vòng chung kết quốc gia
+    title: Đề số 3 — Vòng chung kết quốc gia (2018–2019)
+    pages: 43–45
+    url: /timo/lop-06/08-chung-ket-qg-de-03/
+  - slug: 09-chung-ket-qg-de-04
+    section: Vòng chung kết quốc gia
+    title: Đề số 4 — Vòng chung kết quốc gia (2017–2018)
+    pages: 46–49
+    url: /timo/lop-06/09-chung-ket-qg-de-04/
+  - slug: 10-chung-ket-qg-de-05
+    section: Vòng chung kết quốc gia
+    title: Đề số 5 — Vòng chung kết quốc gia (2016–2017)
+    pages: 50–53
+    url: /timo/lop-06/10-chung-ket-qg-de-05/
+- slug: lop-07
+  grade: '7'
+  level_group: THCS (Lớp 7–9)
+  label: Lớp 7
+  title: Bộ đề thi Toán TIMO — Lớp 7
+  pages: '65'
+  cover: /public/timo/lop-07/photos/cover.webp
+  url: /timo/lop-07/
+  articles:
+  - slug: 01-vong-loai-de-01
+    section: Vòng loại quốc gia
+    title: Đề số 1 — Vòng loại quốc gia (2020–2021)
+    pages: 13–16
+    url: /timo/lop-07/01-vong-loai-de-01/
+  - slug: 02-vong-loai-de-02
+    section: Vòng loại quốc gia
+    title: Đề số 2 — Vòng loại quốc gia
+    pages: 17–20
+    url: /timo/lop-07/02-vong-loai-de-02/
+  - slug: 03-vong-loai-de-03
+    section: Vòng loại quốc gia
+    title: Đề số 3 — Vòng loại quốc gia
+    pages: 21–24
+    url: /timo/lop-07/03-vong-loai-de-03/
+  - slug: 04-vong-loai-de-04
+    section: Vòng loại quốc gia
+    title: Đề số 4 — Vòng loại quốc gia
+    pages: 25–28
+    url: /timo/lop-07/04-vong-loai-de-04/
+  - slug: 05-vong-loai-de-05
+    section: Vòng loại quốc gia
+    title: Đề số 5 — Vòng loại quốc gia
+    pages: 29–33
+    url: /timo/lop-07/05-vong-loai-de-05/
+  - slug: 06-chung-ket-qg-de-01
+    section: Vòng chung kết quốc gia
+    title: Đề số 1 — Vòng chung kết quốc gia (2020–2021)
+    pages: 34–36
+    url: /timo/lop-07/06-chung-ket-qg-de-01/
+  - slug: 07-chung-ket-qg-de-02
+    section: Vòng chung kết quốc gia
+    title: Đề số 2 — Vòng chung kết quốc gia (2019–2020)
+    pages: 37–39
+    url: /timo/lop-07/07-chung-ket-qg-de-02/
+  - slug: 08-chung-ket-qg-de-03
+    section: Vòng chung kết quốc gia
+    title: Đề số 3 — Vòng chung kết quốc gia (2018–2019)
+    pages: 40–42
+    url: /timo/lop-07/08-chung-ket-qg-de-03/
+  - slug: 09-chung-ket-qg-de-04
+    section: Vòng chung kết quốc gia
+    title: Đề số 4 — Vòng chung kết quốc gia (2017–2018)
+    pages: 43–45
+    url: /timo/lop-07/09-chung-ket-qg-de-04/
+  - slug: 10-chung-ket-qg-de-05
+    section: Vòng chung kết quốc gia
+    title: Đề số 5 — Vòng chung kết quốc gia (2016–2017)
+    pages: 46–48
+    url: /timo/lop-07/10-chung-ket-qg-de-05/
+- slug: lop-08
+  grade: '8'
+  level_group: THCS (Lớp 7–9)
+  label: Lớp 8
+  title: Bộ đề thi Toán TIMO — Lớp 8
+  pages: '65'
+  cover: /public/timo/lop-08/photos/cover.webp
+  url: /timo/lop-08/
+  articles:
+  - slug: 01-vong-loai-de-01
+    section: Vòng loại quốc gia
+    title: Đề số 1 — Vòng loại quốc gia (2020–2021)
+    pages: 13–16
+    url: /timo/lop-08/01-vong-loai-de-01/
+  - slug: 02-vong-loai-de-02
+    section: Vòng loại quốc gia
+    title: Đề số 2 — Vòng loại quốc gia
+    pages: 17–20
+    url: /timo/lop-08/02-vong-loai-de-02/
+  - slug: 03-vong-loai-de-03
+    section: Vòng loại quốc gia
+    title: Đề số 3 — Vòng loại quốc gia
+    pages: 21–24
+    url: /timo/lop-08/03-vong-loai-de-03/
+  - slug: 04-vong-loai-de-04
+    section: Vòng loại quốc gia
+    title: Đề số 4 — Vòng loại quốc gia
+    pages: 25–28
+    url: /timo/lop-08/04-vong-loai-de-04/
+  - slug: 05-vong-loai-de-05
+    section: Vòng loại quốc gia
+    title: Đề số 5 — Vòng loại quốc gia
+    pages: 29–32
+    url: /timo/lop-08/05-vong-loai-de-05/
+  - slug: 06-chung-ket-qg-de-01
+    section: Vòng chung kết quốc gia
+    title: Đề số 1 — Vòng chung kết quốc gia (2020–2021)
+    pages: 33–35
+    url: /timo/lop-08/06-chung-ket-qg-de-01/
+  - slug: 07-chung-ket-qg-de-02
+    section: Vòng chung kết quốc gia
+    title: Đề số 2 — Vòng chung kết quốc gia (2019–2020)
+    pages: 36–38
+    url: /timo/lop-08/07-chung-ket-qg-de-02/
+  - slug: 08-chung-ket-qg-de-03
+    section: Vòng chung kết quốc gia
+    title: Đề số 3 — Vòng chung kết quốc gia (2018–2019)
+    pages: 39–41
+    url: /timo/lop-08/08-chung-ket-qg-de-03/
+  - slug: 09-chung-ket-qg-de-04
+    section: Vòng chung kết quốc gia
+    title: Đề số 4 — Vòng chung kết quốc gia (2017–2018)
+    pages: 42–44
+    url: /timo/lop-08/09-chung-ket-qg-de-04/
+  - slug: 10-chung-ket-qg-de-05
+    section: Vòng chung kết quốc gia
+    title: Đề số 5 — Vòng chung kết quốc gia (2016–2017)
+    pages: 45–48
+    url: /timo/lop-08/10-chung-ket-qg-de-05/
+- slug: lop-09
+  grade: '9'
+  level_group: THCS (Lớp 7–9)
+  label: Lớp 9
+  title: Bộ đề thi Toán TIMO — Lớp 9
+  pages: '66'
+  cover: /public/timo/lop-09/photos/cover.webp
+  url: /timo/lop-09/
+  articles:
+  - slug: 01-vong-loai-de-01
+    section: Vòng loại quốc gia
+    title: Đề số 1 — Vòng loại quốc gia (2020–2021)
+    pages: 13–16
+    url: /timo/lop-09/01-vong-loai-de-01/
+  - slug: 02-vong-loai-de-02
+    section: Vòng loại quốc gia
+    title: Đề số 2 — Vòng loại quốc gia
+    pages: 17–20
+    url: /timo/lop-09/02-vong-loai-de-02/
+  - slug: 03-vong-loai-de-03
+    section: Vòng loại quốc gia
+    title: Đề số 3 — Vòng loại quốc gia
+    pages: 21–24
+    url: /timo/lop-09/03-vong-loai-de-03/
+  - slug: 04-vong-loai-de-04
+    section: Vòng loại quốc gia
+    title: Đề số 4 — Vòng loại quốc gia
+    pages: 25–28
+    url: /timo/lop-09/04-vong-loai-de-04/
+  - slug: 05-vong-loai-de-05
+    section: Vòng loại quốc gia
+    title: Đề số 5 — Vòng loại quốc gia
+    pages: 29–32
+    url: /timo/lop-09/05-vong-loai-de-05/
+  - slug: 06-chung-ket-qg-de-01
+    section: Vòng chung kết quốc gia
+    title: Đề số 1 — Vòng chung kết quốc gia (2020–2021)
+    pages: 33–36
+    url: /timo/lop-09/06-chung-ket-qg-de-01/
+  - slug: 07-chung-ket-qg-de-02
+    section: Vòng chung kết quốc gia
+    title: Đề số 2 — Vòng chung kết quốc gia (2019–2020)
+    pages: 37–39
+    url: /timo/lop-09/07-chung-ket-qg-de-02/
+  - slug: 08-chung-ket-qg-de-03
+    section: Vòng chung kết quốc gia
+    title: Đề số 3 — Vòng chung kết quốc gia (2018–2019)
+    pages: 40–42
+    url: /timo/lop-09/08-chung-ket-qg-de-03/
+  - slug: 09-chung-ket-qg-de-04
+    section: Vòng chung kết quốc gia
+    title: Đề số 4 — Vòng chung kết quốc gia (2017–2018)
+    pages: 43–45
+    url: /timo/lop-09/09-chung-ket-qg-de-04/
+  - slug: 10-chung-ket-qg-de-05
+    section: Vòng chung kết quốc gia
+    title: Đề số 5 — Vòng chung kết quốc gia (2016–2017)
+    pages: 46–49
+    url: /timo/lop-09/10-chung-ket-qg-de-05/

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 190" width="220" height="190">
+  <!-- Equilateral triangle: side = 160, A(110, 20), B(30, 158.6), C(190, 158.6) -->
+  <!-- Square with one side on AB: s = 160*(2*sqrt(3)-3) ≈ 74.26 -->
+  <!-- Let's place it cleanly so vertices touch AB, BC, AC -->
+  <!-- On AB (from B to A, angle 60 deg): P1 at (55, 115.3), P2 at (92.1, 51.0) -->
+  <!-- Perpendicular inward (+30 deg from horizontal?): dx = 74.26*cos(30)=64.3, dy = 74.26*sin(30)=37.1 -->
+  <!-- P4 = P1 + (64.3, 37.1) = (119.3, 152.4), P3 = P2 + (64.3, 37.1) = (156.4, 88.1) -->
+  <g fill="none" stroke="#111" stroke-width="1.6" stroke-linejoin="round">
+    <polygon points="110,20 30,158.6 190,158.6"/>
+    <polygon points="51.4,121.5 88.5,57.2 152.8,94.3 115.7,158.6"/>
+  </g>
+</svg>

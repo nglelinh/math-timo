@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 70" width="360" height="70">
+  <rect width="360" height="70" fill="#ffffff" rx="6"/>
+  <g stroke="#1e293b" stroke-width="1.8" fill="none">
+    <rect x="20" y="15" width="320" height="40"/>
+    <line x1="60" y1="15" x2="60" y2="55"/>
+    <line x1="100" y1="15" x2="100" y2="55"/>
+    <line x1="140" y1="15" x2="140" y2="55"/>
+    <line x1="180" y1="15" x2="180" y2="55"/>
+    <line x1="220" y1="15" x2="220" y2="55"/>
+    <line x1="260" y1="15" x2="260" y2="55"/>
+    <line x1="300" y1="15" x2="300" y2="55"/>
+  </g>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" fill="#1e293b" text-anchor="middle" dominant-baseline="central">
+    <text x="40" y="35">A</text>
+    <text x="160" y="35">C</text>
+    <text x="320" y="35">B</text>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <!-- 5 Room boxes in center -->
+  <g fill="#fff" stroke="#111" stroke-width="1.3">
+    <rect x="180" y="10" width="60" height="34"/>
+    <rect x="180" y="52" width="60" height="34"/>
+    <rect x="180" y="94" width="60" height="34"/>
+    <rect x="180" y="136" width="60" height="34"/>
+    <rect x="180" y="178" width="60" height="34"/>
+  </g>
+  <g font-family="serif" font-size="12" text-anchor="middle" fill="#111">
+    <text x="210" y="25">ROOM</text><text x="210" y="39">A</text>
+    <text x="210" y="67">ROOM</text><text x="210" y="81">B</text>
+    <text x="210" y="109">ROOM</text><text x="210" y="123">C</text>
+    <text x="210" y="151">ROOM</text><text x="210" y="165">D</text>
+    <text x="210" y="193">ROOM</text><text x="210" y="207">E</text>
+  </g>
+  <!-- Left ellipses -->
+  <ellipse cx="75" cy="48" rx="60" ry="20" fill="#fff" stroke="#111" stroke-width="1.3"/>
+  <text x="75" y="52" text-anchor="middle" font-family="serif" font-size="13" fill="#111">Total of 27</text>
+  <ellipse cx="75" cy="132" rx="60" ry="20" fill="#fff" stroke="#111" stroke-width="1.3"/>
+  <text x="75" y="136" text-anchor="middle" font-family="serif" font-size="13" fill="#111">Total of 18</text>
+  <!-- Right ellipses -->
+  <ellipse cx="345" cy="90" rx="60" ry="20" fill="#fff" stroke="#111" stroke-width="1.3"/>
+  <text x="345" y="94" text-anchor="middle" font-family="serif" font-size="13" fill="#111">Total of 23</text>
+  <ellipse cx="345" cy="174" rx="60" ry="20" fill="#fff" stroke="#111" stroke-width="1.3"/>
+  <text x="345" y="178" text-anchor="middle" font-family="serif" font-size="13" fill="#111">Total of 13</text>
+  <!-- Curly-like connectors -->
+  <g fill="none" stroke="#111" stroke-width="1.2">
+    <path d="M135,48 Q160,48 165,30 L176,27"/>
+    <path d="M135,48 Q160,48 165,66 L176,69"/>
+    <path d="M135,132 Q160,132 165,114 L176,111"/>
+    <path d="M135,132 Q160,132 165,150 L176,153"/>
+    <path d="M285,90 Q260,90 255,72 L244,69"/>
+    <path d="M285,90 Q260,90 255,108 L244,111"/>
+    <path d="M285,174 Q260,174 255,156 L244,153"/>
+    <path d="M285,174 Q260,174 255,192 L244,195"/>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190">
+  <!-- Triangle A(85,22), B(35,165), C(200,165) -->
+  <!-- M midpoint of AB: (60, 93.5) -->
+  <!-- N on AC with AN:NC = 1:2: (85 + 115/3, 22 + 143/3) = (123.3, 69.7) -->
+  <!-- Intersection E of MC and BN: (91.3, 117.3) -->
+  <g fill="none" stroke="#111" stroke-width="1.8" stroke-linejoin="round">
+    <polygon points="85,22 35,165 200,165"/>
+    <line x1="60" y1="93.5" x2="200" y2="165"/>
+    <line x1="35" y1="165" x2="123.3" y2="69.7"/>
+  </g>
+  <g font-family="serif" font-size="14" fill="#111">
+    <text x="85" y="15" text-anchor="middle">A</text>
+    <text x="24" y="172" text-anchor="end">B</text>
+    <text x="208" y="172" text-anchor="start">C</text>
+    <text x="48" y="92" text-anchor="end">M</text>
+    <text x="132" y="65" text-anchor="start">N</text>
+    <text x="90" y="136" text-anchor="middle">E</text>
+  </g>
+</svg>

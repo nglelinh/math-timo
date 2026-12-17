@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <rect width="320" height="200" fill="#ffffff" rx="6"/>
+  <g transform="translate(45,25)">
+    <line x1="0" y1="0" x2="230" y2="0" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="0" y1="36" x2="230" y2="36" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="0" y1="72" x2="230" y2="72" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="0" y1="108" x2="230" y2="108" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="0" y1="144" x2="230" y2="144" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="0" y1="0" x2="0" y2="144" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="46" y1="36" x2="46" y2="144" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="92" y1="0" x2="92" y2="144" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="138" y1="0" x2="138" y2="144" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="184" y1="0" x2="184" y2="144" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="230" y1="0" x2="230" y2="144" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="-12" y="156" font-family="serif" font-size="13" font-style="italic" font-weight="bold" fill="#1e293b">A</text>
+    <text x="143" y="50" font-family="serif" font-size="13" font-style="italic" font-weight="bold" fill="#1e293b">O</text>
+    <text x="236" y="-4" font-family="serif" font-size="13" font-style="italic" font-weight="bold" fill="#1e293b">B</text>
+    <line x1="-8" y1="144" x2="-8" y2="114" stroke="#1e293b" stroke-width="1.4"/>
+    <polygon points="-8,110 -11,117 -5,117" fill="#1e293b"/>
+    <line x1="0" y1="152" x2="40" y2="152" stroke="#1e293b" stroke-width="1.4"/>
+    <polygon points="44,152 37,149 37,155" fill="#1e293b"/>
+  </g>
+</svg>

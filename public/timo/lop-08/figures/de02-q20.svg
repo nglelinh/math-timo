@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 175" width="220" height="175">
+  <rect width="220" height="175" fill="#ffffff" rx="6"/>
+  <!-- Base: (45, 140) to (185, 140), width = 140 (represents 40) -->
+  <!-- Left vertical leg: (45, 140) to (45, 35), height = 105 (represents 30) -->
+  <!-- Right vertical leg: (185, 140) to (185, 20), height = 120 -->
+  <!-- Intersection of (45,35)-(185,140) and (45,140)-(185,20):
+       y1 = 35 + 105*(x-45)/140; y2 = 140 - 120*(x-45)/140
+       225*(x-45)/140 = 105 => x-45 = 140*105/225 = 65.33 => x = 110.33, y = 84 -->
+  <polygon points="45,140 185,140 110.33,84" fill="#94a3b8"/>
+  <g stroke="#0f172a" stroke-width="1.8" fill="none" stroke-linejoin="round">
+    <polygon points="45,35 45,140 185,140"/>
+    <polygon points="185,20 185,140 45,140"/>
+  </g>
+  <!-- Dimension arrows -->
+  <g stroke="#475569" stroke-width="1.1" fill="none">
+    <line x1="28" y1="38" x2="28" y2="137"/>
+    <polyline points="24,44 28,37 32,44"/>
+    <polyline points="24,131 28,138 32,131"/>
+    <line x1="48" y1="154" x2="182" y2="154"/>
+    <polyline points="54,150 47,154 54,158"/>
+    <polyline points="176,150 183,154 176,158"/>
+  </g>
+  <text x="20" y="92" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-style="italic" font-weight="600" fill="#0f172a">30</text>
+  <text x="115" y="170" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-style="italic" font-weight="600" fill="#0f172a">40</text>
+</svg>

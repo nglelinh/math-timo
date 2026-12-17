@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <rect width="300" height="200" fill="#ffffff" rx="6"/>
+  <!-- Circle centered at O(155, 90), radius 65 -->
+  <!-- C at bottom: (155, 155), tangent HD is y = 155 -->
+  <!-- Angle ACD = 75 deg -> AC goes up-right at 75 deg from CD (horizontal right):
+       In circle, angle between tangent and chord = inscribed angle!
+       Wait: ∠ACO = 90 - 75 = 15 deg, so A is at angle 90 - 2*15? No, OA=OC: ∠OAC = 15 deg, ∠AOC = 150 deg!
+       From bottom C (270° in std math, i.e. +90° in SVG), A is 150° counter-clockwise -> 90 - 150 = -60° in SVG!
+       A = (155 + 65*cos(-60°), 90 + 65*sin(-60°)) = (187.5, 33.7)
+       E = opposite A = (122.5, 146.3)
+       Line AE slope: (146.3 - 33.7)/(122.5 - 187.5) = 112.6 / -65 = -sqrt(3)
+       Wait: H is intersection of AE with y = 155:
+       x_H = 122.5 - (155 - 146.3)/sqrt(3) = 117.5? That's steep; let's use a visual angle matching PDF (around 35 deg) so H is nicely to the left! -->
+  <circle cx="155" cy="90" r="65" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Tangent HD -->
+  <line x1="40" y1="155" x2="270" y2="155" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Diameter AE extended to H(40, 155) -->
+  <!-- Line from H(40,155) through O(155,90) has slope -65/115 = -0.5652 -->
+  <!-- Unit dir: (0.8706, -0.4920). A = O + 65*u = (211.6, 58.0), E = O - 65*u = (98.4, 122.0) -->
+  <line x1="40" y1="155" x2="211.6" y2="58.0" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Chords AC and EC -->
+  <line x1="211.6" y1="58.0" x2="155" y2="155" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="98.4" y1="122.0" x2="155" y2="155" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Angle arc at C for 75 deg -->
+  <path d="M 166 136 A 22 22 0 0 1 177 155" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- Dots -->
+  <circle cx="155" cy="90" r="2.8" fill="#1e293b"/>
+  <circle cx="211.6" cy="58.0" r="2.5" fill="#1e293b"/>
+  <circle cx="98.4" cy="122.0" r="2.5" fill="#1e293b"/>
+  <circle cx="155" cy="155" r="2.5" fill="#1e293b"/>
+  <circle cx="40" cy="155" r="2.5" fill="#1e293b"/>
+  <circle cx="265" cy="155" r="2.5" fill="#1e293b"/>
+  <g font-family="Georgia, serif" font-size="13" font-style="italic" fill="#1e293b" text-anchor="middle">
+    <text x="223" y="56">A</text>
+    <text x="86" y="122">E</text>
+    <text x="40" y="173">H</text>
+    <text x="155" y="173">C</text>
+    <text x="265" y="173">D</text>
+  </g>
+  <text x="184" y="146" font-family="system-ui, sans-serif" font-size="12" fill="#1e293b">75°</text>
+</svg>
