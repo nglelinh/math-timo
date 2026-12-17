@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 86" width="480" height="86">
+<rect width="480" height="86" fill="#ffffff"/>
+<style>.t{font-family:Segoe UI,Arial,sans-serif;font-size:22px;font-weight:800;fill:#1e293b;text-anchor:middle;}.op{font-family:Segoe UI,Arial,sans-serif;font-size:17px;font-weight:800;fill:#1e293b;text-anchor:middle;}</style>
+<rect x="20" y="26" width="60" height="44" rx="8" fill="#dcfce7" stroke="#4d7c0f" stroke-width="2.4"/>
+<text x="50" y="56" class="t">?</text>
+<rect x="145" y="26" width="60" height="44" rx="8" fill="#dcfce7" stroke="#4d7c0f" stroke-width="2.4"/>
+<rect x="270" y="26" width="60" height="44" rx="8" fill="#dcfce7" stroke="#4d7c0f" stroke-width="2.4"/>
+<rect x="395" y="26" width="60" height="44" rx="8" fill="#dcfce7" stroke="#4d7c0f" stroke-width="2.4"/>
+<text x="425" y="56" class="t">50</text>
+<line x1="82" y1="48" x2="136" y2="48" stroke="#4d7c0f" stroke-width="2.5"/>
+<polygon points="143,48 134,43 134,53" fill="#4d7c0f"/>
+<text x="112.5" y="38" class="op">+9</text>
+<line x1="207" y1="48" x2="261" y2="48" stroke="#4d7c0f" stroke-width="2.5"/>
+<polygon points="268,48 259,43 259,53" fill="#4d7c0f"/>
+<text x="237.5" y="38" class="op">−12</text>
+<line x1="332" y1="48" x2="386" y2="48" stroke="#4d7c0f" stroke-width="2.5"/>
+<polygon points="393,48 384,43 384,53" fill="#4d7c0f"/>
+<text x="362.5" y="38" class="op">+26</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 74" width="320" height="74">
+<rect width="320" height="74" fill="#ffffff"/>
+<rect x="16" y="11" width="46" height="52" rx="4" fill="#c7d2fe" stroke="#334155" stroke-width="2"/>
+<text x="39" y="47" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="800" fill="#4338ca" text-anchor="middle">7</text>
+<rect x="76" y="11" width="46" height="52" rx="4" fill="#fed7aa" stroke="#334155" stroke-width="2"/>
+<text x="99" y="47" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="800" fill="#c2410c" text-anchor="middle">4</text>
+<rect x="136" y="11" width="46" height="52" rx="4" fill="#bbf7d0" stroke="#334155" stroke-width="2"/>
+<text x="159" y="47" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="800" fill="#15803d" text-anchor="middle">3</text>
+<rect x="196" y="11" width="46" height="52" rx="4" fill="#bae6fd" stroke="#334155" stroke-width="2"/>
+<text x="219" y="47" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="800" fill="#0369a1" text-anchor="middle">5</text>
+<rect x="256" y="11" width="46" height="52" rx="4" fill="#d9f99d" stroke="#334155" stroke-width="2"/>
+<text x="279" y="47" font-family="Segoe UI,Arial,sans-serif" font-size="30" font-weight="800" fill="#4d7c0f" text-anchor="middle">8</text>
+</svg>

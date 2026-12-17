@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" width="340" height="190">
+<rect width="340" height="190" fill="#ffffff" rx="6"/>
+<rect x="60" y="35" width="220" height="110" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.8"/>
+<text x="170" y="95" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">50 ô vuông (5 × 10)</text>
+<text x="170" y="24" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#475569">10 × 3 = 30 cm</text>
+<text x="288" y="94" text-anchor="start" font-family="system-ui, sans-serif" font-size="12" fill="#475569">15 cm</text>
+</svg>

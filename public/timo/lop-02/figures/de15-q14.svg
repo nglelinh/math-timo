@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 118" width="390" height="118">
+<rect width="390" height="118" fill="#ffffff"/>
+<rect x="14" y="12" width="114" height="42" rx="8" fill="#f7fee7" stroke="#4d7c0f" stroke-width="2.2"/>
+<text x="71" y="40" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="800" fill="#1e293b" text-anchor="middle">23 − 7</text>
+<rect x="138" y="12" width="114" height="42" rx="8" fill="#f7fee7" stroke="#4d7c0f" stroke-width="2.2"/>
+<text x="195" y="40" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="800" fill="#1e293b" text-anchor="middle">8 + 22</text>
+<rect x="262" y="12" width="114" height="42" rx="8" fill="#f7fee7" stroke="#4d7c0f" stroke-width="2.2"/>
+<text x="319" y="40" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="800" fill="#1e293b" text-anchor="middle">33 − 22</text>
+<rect x="14" y="64" width="114" height="42" rx="8" fill="#f7fee7" stroke="#4d7c0f" stroke-width="2.2"/>
+<text x="71" y="92" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="800" fill="#1e293b" text-anchor="middle">12 + 16</text>
+<rect x="138" y="64" width="114" height="42" rx="8" fill="#f7fee7" stroke="#4d7c0f" stroke-width="2.2"/>
+<text x="195" y="92" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="800" fill="#1e293b" text-anchor="middle">30 − 14</text>
+<rect x="262" y="64" width="114" height="42" rx="8" fill="#f7fee7" stroke="#4d7c0f" stroke-width="2.2"/>
+<text x="319" y="92" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="800" fill="#1e293b" text-anchor="middle">51 − 39</text>
+</svg>

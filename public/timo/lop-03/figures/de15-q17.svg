@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190" width="260" height="190">
+<rect width="260" height="190" fill="#ffffff"/>
+<line x1="30" y1="15" x2="230" y2="15" stroke="#0f172a" stroke-width="2" stroke-linecap="square"/>
+<line x1="30" y1="175" x2="230" y2="175" stroke="#0f172a" stroke-width="2" stroke-linecap="square"/>
+<line x1="30" y1="15" x2="30" y2="175" stroke="#0f172a" stroke-width="2" stroke-linecap="square"/>
+<line x1="230" y1="15" x2="230" y2="175" stroke="#0f172a" stroke-width="2" stroke-linecap="square"/>
+<line x1="110" y1="15" x2="110" y2="175" stroke="#0f172a" stroke-width="2" stroke-linecap="square"/>
+<line x1="150" y1="15" x2="150" y2="175" stroke="#0f172a" stroke-width="2" stroke-linecap="square"/>
+<line x1="30" y1="95" x2="110" y2="95" stroke="#0f172a" stroke-width="2" stroke-linecap="square"/>
+<line x1="30" y1="135" x2="110" y2="135" stroke="#0f172a" stroke-width="2" stroke-linecap="square"/>
+<line x1="70" y1="95" x2="70" y2="135" stroke="#0f172a" stroke-width="2" stroke-linecap="square"/>
+<line x1="110" y1="55" x2="190" y2="55" stroke="#0f172a" stroke-width="2" stroke-linecap="square"/>
+<line x1="110" y1="135" x2="150" y2="135" stroke="#0f172a" stroke-width="2" stroke-linecap="square"/>
+<line x1="150" y1="95" x2="230" y2="95" stroke="#0f172a" stroke-width="2" stroke-linecap="square"/>
+<line x1="150" y1="135" x2="230" y2="135" stroke="#0f172a" stroke-width="2" stroke-linecap="square"/>
+<line x1="190" y1="55" x2="190" y2="135" stroke="#0f172a" stroke-width="2" stroke-linecap="square"/>
+</svg>

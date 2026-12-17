@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 185" width="320" height="185">
+<rect width="320" height="185" fill="#ffffff" rx="6"/>
+<g stroke="#1e293b" stroke-width="1.7" stroke-linejoin="round">
+<polygon points="85,62 108,42 178,42 155,62" fill="#e0f2fe"/>
+<polygon points="85,132 155,132 155,62 85,62" fill="#dbeafe"/>
+<polygon points="155,62 178,42 248,42 225,62" fill="#e0f2fe"/>
+<polygon points="155,132 225,132 225,62 155,62" fill="#dbeafe"/>
+<polygon points="225,132 248,112 248,42 225,62" fill="#bfdbfe"/>
+</g>
+<line x1="89" y1="148" x2="221" y2="148" stroke="#1e293b" stroke-width="1.6"/>
+<polygon points="85,148 93,144 93,152" fill="#1e293b"/>
+<polygon points="225,148 217,144 217,152" fill="#1e293b"/>
+<text x="155" y="168" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1e293b">? cm</text>
+</svg>

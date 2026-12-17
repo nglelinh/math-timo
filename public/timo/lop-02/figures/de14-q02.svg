@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 74" width="440" height="74">
+<rect width="440" height="74" fill="#ffffff"/>
+<circle cx="36" cy="37" r="24" fill="#ffedd5" stroke="#f97316" stroke-width="2.4"/>
+<text x="36" y="45" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="800" fill="#451a03" text-anchor="middle">7</text>
+<circle cx="97" cy="37" r="24" fill="#ffedd5" stroke="#f97316" stroke-width="2.4"/>
+<text x="97" y="45" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="800" fill="#451a03" text-anchor="middle">10</text>
+<circle cx="158" cy="37" r="24" fill="#ffedd5" stroke="#f97316" stroke-width="2.4"/>
+<text x="158" y="45" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="800" fill="#451a03" text-anchor="middle">14</text>
+<circle cx="219" cy="37" r="24" fill="#ffedd5" stroke="#f97316" stroke-width="2.4"/>
+<text x="219" y="45" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="800" fill="#451a03" text-anchor="middle">19</text>
+<circle cx="280" cy="37" r="24" fill="#ffedd5" stroke="#f97316" stroke-width="2.4"/>
+<text x="280" y="45" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="800" fill="#451a03" text-anchor="middle">?</text>
+<circle cx="341" cy="37" r="24" fill="#ffedd5" stroke="#f97316" stroke-width="2.4"/>
+<text x="341" y="45" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="800" fill="#451a03" text-anchor="middle">32</text>
+<circle cx="402" cy="37" r="24" fill="#ffedd5" stroke="#f97316" stroke-width="2.4"/>
+<text x="402" y="45" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="800" fill="#451a03" text-anchor="middle">40</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 170" width="340" height="170">
+<rect width="340" height="170" fill="#ffffff" rx="6"/>
+<rect x="55" y="40" width="160" height="90" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="215" y="40" width="60" height="90" fill="#dbeafe" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="135" y="90" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">S ban đầu</text>
+<text x="245" y="90" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1d4ed8">+18 cm²</text>
+<text x="245" y="30" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#1d4ed8">+3 cm</text>
+<text x="42" y="89" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" fill="#475569">b</text>
+</svg>
