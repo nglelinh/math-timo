@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 190" width="280" height="190">
+  <rect width="280" height="190" fill="#ffffff" rx="6"/>
+  <polygon points="55,105 145,35 225,105 145,165" fill="#eff6ff" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="55" y1="105" x2="225" y2="105" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="145" y1="35" x2="145" y2="165" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polyline points="154.0,105.0 154.0,96.0 145.0,96.0" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b">
+    <text x="43" y="109">A</text>
+    <text x="145" y="27" text-anchor="middle">B</text>
+    <text x="235" y="109">C</text>
+    <text x="145" y="181" text-anchor="middle">D</text>
+    <text x="133" y="99" fill="#2563eb">P</text>
+    <text x="90" y="62">13</text>
+    <text x="192" y="62">7</text>
+    <text x="192" y="148">1</text>
+    <text x="86" y="148" fill="#dc2626">?</text>
+  </g>
+</svg>

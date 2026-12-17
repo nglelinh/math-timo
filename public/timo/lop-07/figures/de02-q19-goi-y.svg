@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <rect width="360" height="220" fill="#ffffff" rx="8"/>
+  <polygon points="85,165 245,165 175,65" fill="#eff6ff" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="245" y1="165" x2="315" y2="165" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <path d="M 234,149 A 20,20 0 0,1 265,165" fill="#fee2e2" fill-opacity="0.7" stroke="#dc2626" stroke-width="1.6"/>
+  <text x="111" y="153" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" font-style="normal" fill="#2563eb" text-anchor="middle">2x</text>
+  <text x="217" y="153" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" font-style="normal" fill="#2563eb" text-anchor="middle">4x</text>
+  <text x="175" y="93" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" font-style="normal" fill="#2563eb" text-anchor="middle">3x</text>
+  <text x="281" y="151" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#dc2626" text-anchor="middle">?</text>
+  <text x="180.0" y="24" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" fill="#1e293b" text-anchor="middle">Tỉ số 3 góc trong = 2 : 3 : 4 | Góc ngoài nhỏ nhất = ?</text>
+</svg>

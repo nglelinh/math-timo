@@ -167,6 +167,9 @@ $$1\ \text{____}\ 3\ \text{____}\ 5\ \text{____}\ 7\ \text{____}\ 11 = 11$$
 **Câu 17.** How many sides does a circle have?
 *Một hình tròn có bao nhiêu cạnh?*
 
+![Hình gợi ý Câu 17](/public/timo/lop-02/figures/de05-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 - A. 0
 - B. 1
 - C. 2
@@ -194,6 +197,9 @@ $$1\ \text{____}\ 3\ \text{____}\ 5\ \text{____}\ 7\ \text{____}\ 11 = 11$$
 
 **Câu 20.** At most how many lines can be formed by using 5 points on a plane?
 *Có nhiều nhất bao nhiêu đường thẳng được tạo bởi 5 điểm trên một mặt phẳng?*
+
+![Hình gợi ý Câu 20](/public/timo/lop-02/figures/de05-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 - A. 6
 - B. 8

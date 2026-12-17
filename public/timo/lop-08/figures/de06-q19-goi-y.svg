@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 185" width="300" height="185">
+  <rect width="300" height="185" fill="#ffffff" rx="8"/>
+
+  <rect x="65" y="35" width="170" height="100" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+  <line x1="85" y1="35" x2="85" y2="135" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="105" y1="35" x2="105" y2="135" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="215" y1="35" x2="215" y2="135" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="65" y1="55" x2="235" y2="55" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="65" y1="115" x2="235" y2="115" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="65" y="35" width="20" height="20" fill="#fef3c7" stroke="#1e293b" stroke-width="1.2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1e293b" text-anchor="middle">
+    <text x="75" y="27" font-weight="600">1</text>
+    <text x="56" y="49" text-anchor="end" font-weight="600">1</text>
+    <text x="150" y="90" fill="#2563eb" font-weight="700" font-size="13">612 ô vuông (1×1)</text>
+    <text x="150" y="162" fill="#dc2626" font-weight="700" font-size="13">Chu vi nhỏ nhất P min = ?</text>
+  </g>
+
+</svg>

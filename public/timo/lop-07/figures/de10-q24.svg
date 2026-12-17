@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 145" width="210" height="145">
+  <!-- Outer rect: x=20..190 (w=170), y=15..130 (h=115) -->
+  <!-- E on right: x=145..190, y=15..130 -->
+  <!-- Top row (A, B): x=20..145, y=15..52 (split at x=75) -->
+  <!-- Middle row (C): x=20..145, y=52..91 -->
+  <!-- Bottom row (D): x=20..145, y=91..130 -->
+  <g fill="none" stroke="#111" stroke-width="1.5">
+    <rect x="20" y="15" width="170" height="115"/>
+    <line x1="145" y1="15" x2="145" y2="130"/>
+    <line x1="75" y1="15" x2="75" y2="52"/>
+    <line x1="20" y1="52" x2="145" y2="52"/>
+    <line x1="20" y1="91" x2="145" y2="91"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-weight="bold" font-size="14" text-anchor="middle" fill="#111">
+    <text x="47.5" y="39">A</text>
+    <text x="110" y="39">B</text>
+    <text x="82.5" y="77">C</text>
+    <text x="82.5" y="116">D</text>
+    <text x="167.5" y="77">E</text>
+  </g>
+</svg>

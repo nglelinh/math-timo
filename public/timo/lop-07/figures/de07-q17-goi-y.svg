@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <rect width="360" height="220" fill="#ffffff" rx="8"/>
+  <polygon points="75,165 185,165 250,90 145,50 70,95" fill="#eff6ff" stroke="none"/>
+  <polyline points="70,95 75,165 185,165 250,90" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linejoin="round"/>
+  <line x1="70" y1="95" x2="135" y2="55" stroke="#1e293b" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="250" y1="90" x2="210" y2="55" stroke="#1e293b" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="185" y1="165" x2="265" y2="165" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <path d="M 159,165 A 26,26 0 0,1 202,145" fill="#fef3c7" fill-opacity="0.7" stroke="#2563eb" stroke-width="1.8"/>
+  <path d="M 207,140 A 33,33 0 0,1 218,165" fill="#fee2e2" fill-opacity="0.7" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="169" y="133" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#2563eb" text-anchor="middle">17x</text>
+  <text x="229" y="151" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#dc2626" text-anchor="start">x</text>
+  <text x="155" y="115" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#1e293b" text-anchor="middle">Đa giác đều n cạnh (n = ?)</text>
+</svg>

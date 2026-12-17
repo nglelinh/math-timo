@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 182" width="280" height="182">
+  <rect width="280" height="182" fill="#ffffff" rx="6"/>
+  <rect x="86" y="30" width="36" height="36" fill="#fef3c7" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="122" y="30" width="36" height="36" fill="#eff6ff" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="158" y="30" width="36" height="36" fill="#eff6ff" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="86" y="66" width="36" height="36" fill="#eff6ff" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="122" y="66" width="36" height="36" fill="#eff6ff" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="158" y="66" width="36" height="36" fill="#eff6ff" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="86" y="102" width="36" height="36" fill="#eff6ff" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="122" y="102" width="36" height="36" fill="#eff6ff" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="158" y="102" width="36" height="36" fill="#eff6ff" stroke="#1e293b" stroke-width="1.6"/>
+  <rect x="86" y="30" width="108" height="108" fill="none" stroke="#1e293b" stroke-width="2.2"/>
+  <text x="104" y="22" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="600" fill="#2563eb">2 cm</text>
+  <text x="72" y="52" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="600" fill="#2563eb">2 cm</text>
+  <text x="140" y="164" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#dc2626">Chu vi hình vuông lớn = ? cm</text>
+</svg>

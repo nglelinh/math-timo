@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 190" width="290" height="190">
+  <rect width="290" height="190" fill="#ffffff" rx="8"/>
+
+  <polygon points="75,140 165,140 220,85 185,30" fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="75" y1="140" x2="45" y2="95" stroke="#1e293b" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="185" y1="30" x2="120" y2="32" stroke="#1e293b" stroke-width="2" stroke-dasharray="5,4"/>
+  <path d="M 145,140 A 20,20 0 0,0 179,126" fill="#fef3c7" stroke="#dc2626" stroke-width="1.6"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#1e293b">
+    <text x="148" y="116" text-anchor="end" fill="#dc2626" font-weight="700">(6n + 42)°</text>
+    <text x="145" y="172" text-anchor="middle" fill="#2563eb" font-weight="600">Đa giác đều n cạnh (n max = ?)</text>
+  </g>
+
+</svg>

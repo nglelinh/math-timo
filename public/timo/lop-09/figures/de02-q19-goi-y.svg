@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 210" width="230" height="210">
+  <rect width="230" height="210" fill="#ffffff" rx="6"/>
+  <polygon points="115.0,27.0 154.0,37.5 182.5,66.0 193.0,105.0 182.5,144.0 154.0,172.5 115.0,183.0 76.0,172.5 47.5,144.0 37.0,105.0 47.5,66.0 76.0,37.5" fill="#eff6ff" stroke="#1e293b" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M 136.3,32.7 A 22 22 0 0 1 93.7,32.7" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#1e293b">
+    <text x="115.0" y="65.0" text-anchor="middle" fill="#dc2626">?</text>
+    <text x="115" y="110" text-anchor="middle" font-size="12" fill="#2563eb">12 cạnh đều</text>
+  </g>
+</svg>

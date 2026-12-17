@@ -226,6 +226,9 @@ D. 19
 **Câu 19.** By observing the pattern from left to right, what is the missing figure?  
 *Quan sát quy luật từ trái sang phải, tìm hình bị thiếu.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-01/figures/de03-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 $$\blacksquare,\; \blacktriangle,\; \bigstar,\; \blacktriangle,\; \blacksquare,\; \blacksquare,\; \blacktriangle,\; \bigstar,\; \blacktriangle,\; \blacksquare,\; \blacksquare,\; ?,\; \bigstar,\; \blacktriangle,\; \blacksquare$$
 
 A. ■  

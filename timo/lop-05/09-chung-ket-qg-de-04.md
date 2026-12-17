@@ -153,6 +153,9 @@ Given all the digits in that 4-digit number are all different, what is the numbe
 **Câu 19.** A big rectangle is formed by 2017 small squares with side length $$1\text{ cm}$$. What is the perimeter of that rectangle in $$\text{cm}$$?
 *Một hình chữ nhật lớn được ghép bởi 2017 hình vuông nhỏ có cạnh dài $$1\text{ cm}$$. Chu vi của hình chữ nhật đó là bao nhiêu $$\text{cm}$$?*
 
+![Hình gợi ý Câu 19](/public/timo/lop-05/figures/de09-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 ---
 
 **Câu 20.** How many right-angled triangle(s) is / are there in the figure below?

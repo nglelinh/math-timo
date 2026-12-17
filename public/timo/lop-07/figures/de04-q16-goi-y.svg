@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 225" width="380" height="225">
+  <rect width="380" height="225" fill="#ffffff" rx="8"/>
+  <text x="190.0" y="22" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" fill="#2563eb" text-anchor="middle">Khối lập phương cạnh 12 cắt thành các khối cạnh 1</text>
+  <polygon points="125,65 221,65 221,161 125,161" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="125,65 163,37 259,37 221,65" fill="#dbeafe" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="221,65 259,37 259,133 221,161" fill="#bfdbfe" stroke="#1e293b" stroke-width="2"/>
+  <line x1="141.0" y1="65" x2="141.0" y2="161" stroke="#dc2626" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <line x1="125" y1="81.0" x2="221" y2="81.0" stroke="#dc2626" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <line x1="157.0" y1="65" x2="157.0" y2="161" stroke="#dc2626" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <line x1="125" y1="97.0" x2="221" y2="97.0" stroke="#dc2626" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <line x1="173.0" y1="65" x2="173.0" y2="161" stroke="#dc2626" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <line x1="125" y1="113.0" x2="221" y2="113.0" stroke="#dc2626" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <line x1="189.0" y1="65" x2="189.0" y2="161" stroke="#dc2626" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <line x1="125" y1="129.0" x2="221" y2="129.0" stroke="#dc2626" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <line x1="205.0" y1="65" x2="205.0" y2="161" stroke="#dc2626" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <line x1="125" y1="145.0" x2="221" y2="145.0" stroke="#dc2626" stroke-width="0.9" stroke-dasharray="3,3"/>
+  <text x="113" y="117.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#1e293b" text-anchor="end">12</text>
+  <text x="190.0" y="198" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#dc2626" text-anchor="middle">Tổng diện tích bề mặt tăng thêm = ?</text>
+</svg>

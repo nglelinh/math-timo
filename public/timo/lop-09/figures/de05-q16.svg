@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 195" width="220" height="195">
+  <rect width="220" height="195" fill="#ffffff" rx="6"/>
+  <g stroke="#1e293b" stroke-width="1.6" fill="none" stroke-linejoin="round">
+    <!-- Regular Hexagon -->
+    <polygon points="70,175 150,175 190,105.7 150,36.4 70,36.4 30,105.7"/>
+    <!-- Regular Pentagon -->
+    <polygon points="70,175 150,175 174.7,98.9 110,51.9 45.3,98.9"/>
+    <!-- Square -->
+    <polygon points="70,175 150,175 150,95 70,95"/>
+    <!-- Equilateral Triangle -->
+    <polygon points="70,175 150,175 110,105.7"/>
+  </g>
+  <!-- Angle arcs at (70, 175) -->
+  <g stroke="#1e293b" stroke-width="1.2" fill="none">
+    <path d="M 55 149 A 30 30 0 0 1 60.7 146.5"/>
+    <path d="M 62 150.4 A 26 26 0 0 1 70 149"/>
+    <path d="M 70 153 A 22 22 0 0 1 81 156"/>
+  </g>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#1e293b" text-anchor="middle">
+    <text x="53" y="142">1</text>
+    <text x="64" y="144">2</text>
+    <text x="77" y="148">3</text>
+  </g>
+</svg>

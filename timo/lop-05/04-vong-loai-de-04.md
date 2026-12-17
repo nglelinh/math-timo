@@ -137,6 +137,9 @@ A. 63 &emsp; B. 71 &emsp; C. 77 &emsp; D. 78
 **Câu 17.** A square is formed by 128 rectangles that are $$2\text{ cm} \times 1\text{ cm}$$. Find the decrease in perimeter in $$\text{cm}$$ after the combination.
 *Một hình vuông được ghép bởi 128 hình chữ nhật có kích thước $$2\text{ cm} \times 1\text{ cm}$$. Hỏi chu vi của hình đã giảm đi bao nhiêu $$\text{cm}$$ sau khi ghép?*
 
+![Hình gợi ý Câu 17](/public/timo/lop-05/figures/de04-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 A. 640 &emsp; B. 832 &emsp; C. 768 &emsp; D. 704
 
 ---
@@ -152,6 +155,9 @@ A. 60 &emsp; B. 67 &emsp; C. 55 &emsp; D. 58
 
 **Câu 19.** Find the size of one angle in an equilateral triangle.
 *Tính số đo của một góc trong một tam giác đều.*
+
+![Hình gợi ý Câu 19](/public/timo/lop-05/figures/de04-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 
 A. $$90^\circ$$ &emsp; B. $$60^\circ$$ &emsp; C. $$45^\circ$$ &emsp; D. $$30^\circ$$
 

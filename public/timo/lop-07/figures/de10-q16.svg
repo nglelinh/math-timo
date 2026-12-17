@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" width="220" height="170">
+  <defs>
+    <pattern id="hatch16" width="7" height="7" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#555" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <!-- A(120,22), C(40,146), B(180,146) -->
+  <!-- F midpoint AC: (80, 84) -->
+  <!-- E midpoint AB: (150, 84) -->
+  <!-- D midpoint BC: (110, 146) -->
+  <!-- Intersection M of AD and FE: (115, 84) -->
+  <!-- Shaded triangles: A-M-E (120,22)-(115,84)-(150,84) and M-D-E (115,84)-(110,146)-(150,84) -->
+  <polygon points="120,22 115,84 150,84" fill="url(#hatch16)"/>
+  <polygon points="115,84 110,146 150,84" fill="url(#hatch16)"/>
+  <g fill="none" stroke="#111" stroke-width="1.6" stroke-linejoin="round">
+    <polygon points="120,22 40,146 180,146"/>
+    <line x1="80" y1="84" x2="150" y2="84"/>
+    <line x1="150" y1="84" x2="110" y2="146"/>
+    <line x1="120" y1="22" x2="110" y2="146"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="13" fill="#111">
+    <text x="120" y="16" text-anchor="middle">A</text>
+    <text x="32" y="152" text-anchor="end">C</text>
+    <text x="187" y="152" text-anchor="start">B</text>
+    <text x="72" y="86" text-anchor="end">F</text>
+    <text x="157" y="86" text-anchor="start">E</text>
+    <text x="110" y="162" text-anchor="middle">D</text>
+  </g>
+</svg>

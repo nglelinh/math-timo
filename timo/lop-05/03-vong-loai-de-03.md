@@ -144,6 +144,9 @@ A. 64 &emsp; B. 50 &emsp; C. 60 &emsp; D. 54
 **Câu 17.** Combine 9 identical squares of side length $$2\text{ cm}$$ to get a bigger square. Find the perimeter of the big square in $$\text{cm}$$.
 *Ghép 9 hình vuông y hệt nhau, mỗi hình có cạnh $$2\text{ cm}$$ để được một hình vuông lớn. Tìm chu vi của hình vuông lớn theo $$\text{cm}$$.*
 
+![Hình gợi ý Câu 17](/public/timo/lop-05/figures/de03-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 A. 36 &emsp; B. 48 &emsp; C. 24 &emsp; D. 18
 
 ---
@@ -159,6 +162,9 @@ A. 82 &emsp; B. 85 &emsp; C. 77 &emsp; D. 90
 
 **Câu 19.** What is sum of interior angles of a square?
 *Tổng số đo các góc trong một hình vuông là bao nhiêu?*
+
+![Hình gợi ý Câu 19](/public/timo/lop-05/figures/de03-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 
 A. 360 &emsp; B. 180 &emsp; C. 270 &emsp; D. 90
 

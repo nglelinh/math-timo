@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 150" width="295" height="150">
+  <rect width="295" height="150" fill="#ffffff" rx="6"/>
+  <polygon points="110.4,55.6 35.0,115.0 259.0,115.0" fill="#eff6ff" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M 129.0,63.0 A 20 20 0 0 1 94.7,68.0" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b">
+    <text x="62.7" y="83.3" text-anchor="end">3</text>
+    <text x="194.7" y="83.3">5</text>
+    <text x="147.0" y="133.0" text-anchor="middle">7</text>
+    <text x="114.4" y="89.6" text-anchor="middle" fill="#dc2626" font-size="13">?</text>
+  </g>
+</svg>

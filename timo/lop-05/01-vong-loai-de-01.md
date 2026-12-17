@@ -137,6 +137,9 @@ A. 14 &emsp; B. 15 &emsp; C. 17 &emsp; D. 19
 **Câu 17.** A big cube is formed by 8 identical cubes with side length $$10\text{ cm}$$. Find the side length of the big cube in $$\text{cm}$$?
 *Một khối lập phương lớn được tạo ra bằng cách ghép 8 khối lập phương giống nhau có cạnh dài $$10\text{ cm}$$. Tìm độ dài cạnh của khối lập phương lớn theo $$\text{cm}$$.*
 
+![Hình gợi ý Câu 17](/public/timo/lop-05/figures/de01-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 A. $$30\text{ cm}$$ &emsp; B. $$40\text{ cm}$$ &emsp; C. $$80\text{ cm}$$ &emsp; D. $$20\text{ cm}$$
 
 ---

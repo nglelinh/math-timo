@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" width="340" height="210">
+  <rect width="340" height="210" fill="#ffffff" rx="8"/>
+  <rect x="80.0" y="62.5" width="180" height="105" fill="#eff6ff" stroke="#1e293b" stroke-width="2" rx="2"/>
+  <text x="170.0" y="52.5" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#1e293b" text-anchor="middle">a (nguyên)</text>
+  <text x="68.0" y="119.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#1e293b" text-anchor="end">b (nguyên)</text>
+  <text x="170.0" y="120.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#dc2626" text-anchor="middle">S = a × b = ? giá trị</text>
+  <text x="170.0" y="24" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#2563eb" text-anchor="middle">Chu vi P = 2(a + b) = 34 cm</text>
+</svg>

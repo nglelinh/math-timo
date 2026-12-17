@@ -126,6 +126,9 @@ A. 30 &emsp; B. 28 &emsp; C. 24 &emsp; D. 20
 **Câu 16.** The volume of a cube is $$27\text{ cm}^3$$. Find its surface area in $$\text{cm}^2$$.
 *Thể tích của một hình lập phương là $$27\text{ cm}^3$$. Tính diện tích toàn phần của hình đó theo $$\text{cm}^2$$.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-05/figures/de05-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 A. 54 &emsp; B. 12 &emsp; C. 36 &emsp; D. 18
 
 ---
@@ -133,12 +136,18 @@ A. 54 &emsp; B. 12 &emsp; C. 36 &emsp; D. 18
 **Câu 17.** Given a rectangle with integral side lengths. Its perimeter is 100. What is the minimum value of its area?
 *Cho một hình chữ nhật có độ dài cạnh là số nguyên. Chu vi của hình là 100. Hỏi diện tích nhỏ nhất của hình chữ nhật là bao nhiêu?*
 
+![Hình gợi ý Câu 17](/public/timo/lop-05/figures/de05-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 A. 50 &emsp; B. 99 &emsp; C. 49 &emsp; D. 25
 
 ---
 
 **Câu 18.** A pyramid has 1002 vertices, how many faces does this pyramid have?
 *Một hình chóp có 1002 đỉnh, hỏi hình chóp đó có bao nhiêu mặt?*
+
+![Hình gợi ý Câu 18](/public/timo/lop-05/figures/de05-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 
 A. 1001 &emsp; B. 501 &emsp; C. 502 &emsp; D. 1002
 
@@ -155,6 +164,9 @@ A. 28 &emsp; B. 14 &emsp; C. 20 &emsp; D. 16
 
 **Câu 20.** At most how many lines can be formed by using 18 points on a plane?
 *Có thể tạo được nhiều nhất bao nhiêu đường thẳng từ 18 điểm trong mặt phẳng?*
+
+![Hình gợi ý Câu 20](/public/timo/lop-05/figures/de05-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 A. 171 &emsp; B. 153 &emsp; C. 136 &emsp; D. 120
 

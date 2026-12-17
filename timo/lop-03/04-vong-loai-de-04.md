@@ -132,11 +132,17 @@ A. 15 &emsp; B. 23 &emsp; C. 24 &emsp; D. 26
 
 *Một hình lăng trụ có 36 cạnh, hỏi hình lăng trụ đó có bao nhiêu mặt?*
 
+![Hình gợi ý Câu 17](/public/timo/lop-03/figures/de04-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 A. 12 &emsp; B. 14 &emsp; C. 34 &emsp; D. 36
 
 **18.** A square whose sides are 10cm long is cut into 25 small squares of side length 2cm. What is the difference in perimeters between 25 small squares and the larger square in centimeter?
 
 *Một hình vuông có cạnh 10cm được cắt thành 25 hình vuông nhỏ cạnh 2cm. Hỏi hiệu chu vi của 25 hình vuông nhỏ và hình vuông lớn bằng bao nhiêu centimet?*
+
+![Hình gợi ý Câu 18](/public/timo/lop-03/figures/de04-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 
 A. 32 &emsp; B. 50 &emsp; C. 96 &emsp; D. 160
 

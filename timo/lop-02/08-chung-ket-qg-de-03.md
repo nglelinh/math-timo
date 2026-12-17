@@ -87,8 +87,14 @@ $$12,\ 21,\ 30,\ 39,\ 48,\ \dots$$
 **Câu 17.** A prism has 8 vertices, how many face(s) does this prism have?
 *Một hình lăng trụ có 8 đỉnh, hỏi hình lăng trụ này có bao nhiêu mặt?*
 
+![Hình gợi ý Câu 17](/public/timo/lop-02/figures/de08-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 **Câu 18.** It is known as the lengths of shorter sides for a right-angled triangle are $$6\text{ cm}$$ and $$8\text{ cm}$$ respectively. Find the length of the longest side.
 *Biết độ dài hai cạnh ngắn hơn của một tam giác vuông lần lượt là $$6\text{ cm}$$ và $$8\text{ cm}$$. Tìm độ dài cạnh dài nhất.*
+
+![Hình gợi ý Câu 18](/public/timo/lop-02/figures/de08-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 
 **Câu 19.** At least how many squares can be seen if viewing the figure below from side?
 *Có ít nhất bao nhiêu hình vuông có thể nhìn thấy nếu nhìn hình dưới đây từ bên cạnh?*

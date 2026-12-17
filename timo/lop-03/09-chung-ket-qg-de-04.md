@@ -113,10 +113,14 @@ $$21,\ 33,\ 45,\ 57,\ 69,\ \dots$$
 
 *Một hình chóp có 2017 mặt, hỏi hình chóp đó có bao nhiêu đỉnh?*
 
+![Hình gợi ý Câu 17](/public/timo/lop-03/figures/de09-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 **18.** At most how many right angle(s) could a pentagon (5-sided polygon) contain?
 
 *Một hình ngũ giác (đa giác 5 cạnh) có thể chứa nhiều nhất bao nhiêu góc vuông?*
 
+![Hình gợi ý Câu 18](/public/timo/lop-03/figures/de09-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 **19.** At least how many square(s) can be seen if observing the figure from the right-hand side?
 
 *Có thể nhìn thấy ít nhất bao nhiêu hình vuông nếu quan sát hình dưới đây từ phía bên phải?*
@@ -126,6 +130,9 @@ $$21,\ 33,\ 45,\ 57,\ 69,\ \dots$$
 **20.** At most how many triangles are formed by drawing 5 straight lines on a plane?
 
 *Vẽ 5 đường thẳng trên một mặt phẳng thì tạo được nhiều nhất bao nhiêu hình tam giác?*
+
+![Hình gợi ý Câu 20](/public/timo/lop-03/figures/de09-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 ---
 

@@ -103,6 +103,9 @@ $$6\ \text{____}\ 4\ \text{____}\ 3\ \text{____}\ 2 = 29$$
 **Câu 18.** The lengths of two sides for a triangle are $$6\text{ cm}$$ and $$10\text{ cm}$$ respectively and all lengths are integers. Find the maximum length of the other side.
 *Độ dài hai cạnh của một hình tam giác lần lượt là $$6\text{ cm}$$ và $$10\text{ cm}$$, biết độ dài các cạnh đều là số nguyên. Tìm độ dài lớn nhất có thể của cạnh còn lại.*
 
+![Hình gợi ý Câu 18](/public/timo/lop-02/figures/de07-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
+
 **Câu 19.** At least how many squares can be seen if viewing the figure below from side?
 *Có ít nhất bao nhiêu hình vuông có thể nhìn thấy nếu nhìn hình dưới đây từ bên cạnh?*
 
@@ -110,6 +113,9 @@ $$6\ \text{____}\ 4\ \text{____}\ 3\ \text{____}\ 2 = 29$$
 
 **Câu 20.** At most how many pieces can be formed by using 4 lines to cut a circle?
 *Có nhiều nhất bao nhiêu mảnh có thể tạo ra khi dùng 4 đường thẳng cắt một hình tròn?*
+
+![Hình gợi ý Câu 20](/public/timo/lop-02/figures/de07-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 ---
 

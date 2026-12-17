@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <rect width="240" height="200" fill="#ffffff" rx="6"/>
+  <!-- Square side 150 from (55,25) to (205,175) -->
+  <!-- Shaded region: square minus quarter-circle centered at (205,175) with r=150 -->
+  <path d="M 55,25 L 205,25 A 150,150 0 0 0 55,175 Z" fill="#60a5fa"/>
+  <rect x="55" y="25" width="150" height="150" fill="none" stroke="#1e3a8a" stroke-width="1.5"/>
+  <path d="M 205,25 A 150,150 0 0 0 55,175" fill="none" stroke="#1e3a8a" stroke-width="1.5"/>
+  <text x="45" y="104" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-style="italic" fill="#0f172a">14cm</text>
+</svg>

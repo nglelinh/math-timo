@@ -92,6 +92,9 @@ permalink: /timo/lop-04/09-chung-ket-qg-de-04/
 19. A big square is formed by 36 small squares with side length 5 cm. What is the perimeter of the big square in centimeter?  
     *Một hình vuông lớn được ghép từ 36 hình vuông nhỏ có cạnh dài 5 cm. Hỏi chu vi của hình vuông lớn là bao nhiêu cm?*
 
+    ![Hình gợi ý Câu 19](/public/timo/lop-04/figures/de09-q19-goi-y.svg)
+    *Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 20. How many right-angled triangle(s) is / are there in the figure below?  
     *Hỏi có bao nhiêu tam giác vuông trong hình dưới đây?*
 

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 190" width="300" height="190">
+  <rect width="300" height="190" fill="#ffffff" rx="8"/>
+
+  <polygon points="55,150 235,150 55,35" fill="#eff6ff" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="68.00,150.00 68.00,137.00 55.00,137.00" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#1e293b">
+    <text x="45" y="96" text-anchor="end" font-weight="600">12 cm</text>
+    <text x="155" y="84" text-anchor="start" fill="#dc2626" font-weight="700" font-size="15">?</text>
+    <text x="115" y="124" text-anchor="middle" fill="#2563eb" font-weight="600">S = 96 cm²</text>
+  </g>
+
+</svg>

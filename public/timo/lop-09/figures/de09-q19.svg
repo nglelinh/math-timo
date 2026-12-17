@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 120" width="280" height="120">
+  <rect width="280" height="120" fill="#ffffff" rx="6"/>
+  <polygon points="30,90 250,90 105,25" fill="none" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#1e293b" text-anchor="middle">
+    <text x="58" y="54">3</text>
+    <text x="185" y="50">5</text>
+    <text x="140" y="108">7</text>
+  </g>
+</svg>

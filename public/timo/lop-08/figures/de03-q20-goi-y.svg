@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 180" width="310" height="180">
+  <rect width="310" height="180" fill="#ffffff" rx="8"/>
+
+  <polygon points="50,135 215,135 260,45 95,45" fill="#eff6ff" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="95" y1="45" x2="95" y2="135" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <polyline points="105.00,135.00 105.00,125.00 95.00,125.00" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#1e293b">
+    <text x="155" y="154" text-anchor="middle" font-style="italic" font-weight="600">a ∈ ℤ⁺</text>
+    <text x="64" y="88" text-anchor="end" font-style="italic" font-weight="600">b ∈ ℤ⁺</text>
+    <text x="102" y="96" text-anchor="start" fill="#2563eb" font-style="italic">h</text>
+    <text x="175" y="95" text-anchor="middle" fill="#2563eb" font-weight="700">S = 2020</text>
+    <text x="155" y="172" text-anchor="middle" fill="#dc2626" font-weight="700">Chu vi nhỏ nhất P min = ?</text>
+  </g>
+
+</svg>

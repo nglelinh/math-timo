@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" width="320" height="210">
+  <rect width="320" height="210" fill="#ffffff" rx="8"/>
+  <line x1="48.8" y1="22" x2="48.8" y2="184" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="70.5" y1="22" x2="70.5" y2="184" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="92.2" y1="22" x2="92.2" y2="184" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="113.8" y1="22" x2="113.8" y2="184" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="135.5" y1="22" x2="135.5" y2="184" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="157.2" y1="22" x2="157.2" y2="184" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="178.8" y1="22" x2="178.8" y2="184" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="200.5" y1="22" x2="200.5" y2="184" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="222.2" y1="22" x2="222.2" y2="184" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="243.8" y1="22" x2="243.8" y2="184" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="265.5" y1="22" x2="265.5" y2="184" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="287.2" y1="22" x2="287.2" y2="184" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="38" y1="184.0" x2="298" y2="184.0" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="38" y1="164.9" x2="298" y2="164.9" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="38" y1="145.9" x2="298" y2="145.9" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="38" y1="126.8" x2="298" y2="126.8" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="38" y1="107.8" x2="298" y2="107.8" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="38" y1="88.7" x2="298" y2="88.7" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="38" y1="69.6" x2="298" y2="69.6" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="38" y1="50.6" x2="298" y2="50.6" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="38" y1="31.5" x2="298" y2="31.5" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="32" y1="164.9" x2="306" y2="164.9" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="308,164.9 301,161.4 301,168.4" fill="#475569"/>
+  <text x="310" y="168.9" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-style="italic" fill="#475569">x</text>
+  <line x1="178.8" y1="190" x2="178.8" y2="14" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="178.8,12 175.3,19 182.3,19" fill="#475569"/>
+  <text x="185.8" y="18" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-style="italic" fill="#475569">y</text>
+  <text x="168.8" y="178.9" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748b">O</text>
+  <polygon points="70.5,126.8 200.5,50.6 265.5,126.8" fill="#eff6ff" fill-opacity="0.75" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="70.5" cy="126.8" r="3.5" fill="#dc2626"/>
+  <circle cx="200.5" cy="50.6" r="3.5" fill="#dc2626"/>
+  <circle cx="265.5" cy="126.8" r="3.5" fill="#dc2626"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#1e293b" font-weight="600">
+    <text x="70.5" y="142.8" text-anchor="middle">A(-5, 2)</text>
+    <text x="200.5" y="42.6" text-anchor="middle">B(1, 6)</text>
+    <text x="265.5" y="142.8" text-anchor="middle">C(4, 2)</text>
+    <text x="168.0" y="112.8" text-anchor="middle" fill="#dc2626" font-size="13" font-weight="700">S = ?</text>
+  </g>
+
+</svg>

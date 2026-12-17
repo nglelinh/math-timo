@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 96" width="580" height="96">
+  <rect width="580" height="96" fill="#ffffff"/>
+  <style>
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 600; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #475569; font-weight: 500; }
+    .lbl-q { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; fill: #dc2626; font-weight: 700; }
+    .lbl-blue { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #2563eb; font-weight: 700; }
+    .lbl-green { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #059669; font-weight: 700; }
+  </style>
+
+  <rect x="28.0" y="38" width="20" height="20" fill="#1e293b" rx="2"/>
+  <polygon points="74.0,37 63.0,57 85.0,57" fill="#1e293b"/>
+  <polygon points="110.0,36.0 112.9,44.0 121.4,44.3 114.8,49.5 117.1,57.7 110.0,53.0 102.9,57.7 105.2,49.5 98.6,44.3 107.1,44.0" fill="#1e293b"/>
+  <polygon points="146.0,37 135.0,57 157.0,57" fill="#1e293b"/>
+  <rect x="172.0" y="38" width="20" height="20" fill="#1e293b" rx="2"/>
+  <rect x="208.0" y="38" width="20" height="20" fill="#1e293b" rx="2"/>
+  <polygon points="254.0,37 243.0,57 265.0,57" fill="#1e293b"/>
+  <polygon points="290.0,36.0 292.9,44.0 301.4,44.3 294.8,49.5 297.1,57.7 290.0,53.0 282.9,57.7 285.2,49.5 278.6,44.3 287.1,44.0" fill="#1e293b"/>
+  <polygon points="326.0,37 315.0,57 337.0,57" fill="#1e293b"/>
+  <rect x="352.0" y="38" width="20" height="20" fill="#1e293b" rx="2"/>
+  <rect x="388.0" y="38" width="20" height="20" fill="#1e293b" rx="2"/>
+  <rect x="421.0" y="34" width="26" height="28" fill="#fef3c7" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,2" rx="4"/>
+  <text x="434.0" y="53" text-anchor="middle" class="lbl-q">?</text>
+  <polygon points="470.0,36.0 472.9,44.0 481.4,44.3 474.8,49.5 477.1,57.7 470.0,53.0 462.9,57.7 465.2,49.5 458.6,44.3 467.1,44.0" fill="#1e293b"/>
+  <polygon points="506.0,37 495.0,57 517.0,57" fill="#1e293b"/>
+  <rect x="532.0" y="38" width="20" height="20" fill="#1e293b" rx="2"/>
+</svg>

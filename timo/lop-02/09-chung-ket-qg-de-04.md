@@ -94,8 +94,14 @@ $$21,\ 33,\ 45,\ 57,\ 69,\ \dots$$
 **Câu 17.** A prism has 7 faces, how many vertice(s) does this prism have?
 *Một hình lăng trụ có 7 mặt, hỏi hình lăng trụ này có bao nhiêu đỉnh?*
 
+![Hình gợi ý Câu 17](/public/timo/lop-02/figures/de09-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 **Câu 18.** At most how many right angle(s) could a triangle contain?
 *Một hình tam giác có thể có nhiều nhất bao nhiêu góc vuông?*
+
+![Hình gợi ý Câu 18](/public/timo/lop-02/figures/de09-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 
 **Câu 19.** At least how many squares can be seen if viewing the figure below from top?
 *Có ít nhất bao nhiêu hình vuông có thể nhìn thấy nếu nhìn hình dưới đây từ phía trên?*
@@ -104,6 +110,9 @@ $$21,\ 33,\ 45,\ 57,\ 69,\ \dots$$
 
 **Câu 20.** At most how many triangles are there by drawing 4 straight lines on a plane?
 *Khi vẽ 4 đường thẳng trên một mặt phẳng, có thể tạo ra nhiều nhất bao nhiêu hình tam giác?*
+
+![Hình gợi ý Câu 20](/public/timo/lop-02/figures/de09-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 ---
 

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 175" width="310" height="175">
+  <rect width="310" height="175" fill="#ffffff" rx="6"/>
+  <line x1="55" y1="115" x2="255" y2="65" stroke="#1e293b" stroke-width="2"/>
+  <line x1="103" y1="97" x2="107" y2="108" stroke="#2563eb" stroke-width="1.8"/>
+  <line x1="203" y1="72" x2="207" y2="83" stroke="#2563eb" stroke-width="1.8"/>
+  <circle cx="55" cy="115" r="4.5" fill="#2563eb"/>
+  <circle cx="155" cy="90" r="4.5" fill="#dc2626"/>
+  <circle cx="255" cy="65" r="4.5" fill="#2563eb"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1e293b">
+    <text x="55" y="138" text-anchor="middle">A(2 + x, y)</text>
+    <text x="155" y="74" text-anchor="middle" fill="#dc2626">M(3, 4)</text>
+    <text x="255" y="49" text-anchor="middle">B(-2, x)</text>
+    <text x="155" y="160" text-anchor="middle" fill="#dc2626" font-size="13">Trung điểm M  |  y = ?</text>
+  </g>
+</svg>

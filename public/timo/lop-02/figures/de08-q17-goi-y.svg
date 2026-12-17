@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <rect width="360" height="220" fill="#ffffff"/>
+  <style>
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 600; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #475569; font-weight: 500; }
+    .lbl-q { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; fill: #dc2626; font-weight: 700; }
+    .lbl-blue { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #2563eb; font-weight: 700; }
+    .lbl-green { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #059669; font-weight: 700; }
+  </style>
+
+  <polygon points="155,42 255,42 255,122 155,122" fill="#eff6ff" fill-opacity="0.5" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <line x1="120" y1="72" x2="155" y2="42" stroke-width="2" stroke="#1e293b"/>
+  <line x1="220" y1="72" x2="255" y2="42" stroke-width="2" stroke="#1e293b"/>
+  <line x1="220" y1="152" x2="255" y2="122" stroke-width="2" stroke="#1e293b"/>
+  <line x1="120" y1="152" x2="155" y2="122" stroke-width="2" stroke-dasharray="4,3" stroke="#94a3b8"/>
+  <polygon points="120,72 220,72 220,152 120,152" fill="#eff6ff" fill-opacity="0.6" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="120.0" cy="72.0" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="220.0" cy="72.0" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="220.0" cy="152.0" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="120.0" cy="152.0" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="155.0" cy="42.0" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="255.0" cy="42.0" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="255.0" cy="122.0" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+  <circle cx="155.0" cy="122.0" r="4.5" fill="#dc2626" stroke="#ffffff" stroke-width="1.2"/>
+  <text x="180.0" y="24" text-anchor="middle" class="lbl-blue">Hình lăng trụ có 8 đỉnh</text>
+  <text x="180.0" y="202" text-anchor="middle" class="lbl-q">Số mặt = ?</text>
+</svg>

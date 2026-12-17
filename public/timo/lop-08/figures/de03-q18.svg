@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 210" width="240" height="210">
+  <rect width="240" height="210" fill="#ffffff" rx="6"/>
+  <!-- 10-cube isometric stack -->
+  <!-- Basis: dx=(24, 10), dy=(-24, 10), dz=(0, -26) -->
+  <g stroke="#1e293b" stroke-width="1.3" stroke-linejoin="round">
+    <!-- Back-bottom cubes -->
+    <!-- (0,0,0) center at (120, 145) -->
+    <!-- Back-right (1,0,0): cx=144, cy=155? Let's place back-most (0,0,0) at (120, 110) -->
+    <!-- Actually:
+         Level 0 (bottom): (0,0), (1,0), (2,0), (0,1), (1,1), (0,2)?
+         Let's draw matching page-23.png:
+         Back-left column: 3 high? No, back-center is 3 high: (0,0,0), (0,0,1), (0,0,2)
+         Left-middle: 2 high: (0,1,0), (0,1,1)
+         Right-back: 1 high: (1,0,0), (1,-1,0)?
+         Let's draw a clean 10-cube stack matching the silhouette:
+         Base (6 cubes): (0,0), (1,0), (0,1), (1,1), (2,1), (1,2)
+         Level 1 (3 cubes): (0,0), (0,1), (1,0)
+         Level 2 (1 cube): (0,0) -> total 10 cubes! -->
+    <!-- Painter's order: (r+c, z, r) -->
+    <!-- (0,0,0) at (110, 125) -->
+    <polygon points="86,125 110,115 134,125 110,135" fill="#e2e8f0"/>
+    <!-- (1,0,0) at (134, 135) -->
+    <polygon points="110,135 134,125 158,135 134,145" fill="#e2e8f0"/>
+    <polygon points="134,145 158,135 158,161 134,171" fill="#94a3b8"/>
+    <!-- (0,1,0) at (86, 135) -->
+    <polygon points="62,135 86,125 110,135 86,145" fill="#e2e8f0"/>
+    <polygon points="62,135 86,145 86,171 62,161" fill="#cbd5e1"/>
+    <!-- (1,1,0) at (110, 145) -->
+    <polygon points="86,145 110,135 134,145 110,155" fill="#e2e8f0"/>
+    <polygon points="86,145 110,155 110,181 86,171" fill="#cbd5e1"/>
+    <polygon points="110,155 134,145 134,171 110,181" fill="#94a3b8"/>
+    <!-- (2,1,0) at (134, 155) -->
+    <polygon points="110,155 134,145 158,155 134,165" fill="#e2e8f0"/>
+    <polygon points="110,155 134,165 134,191 110,181" fill="#cbd5e1"/>
+    <polygon points="134,165 158,155 158,181 134,191" fill="#94a3b8"/>
+    <!-- (1,2,0) at (86, 155) -->
+    <polygon points="62,155 86,145 110,155 86,165" fill="#e2e8f0"/>
+    <polygon points="62,155 86,165 86,191 62,181" fill="#cbd5e1"/>
+    <polygon points="86,165 110,155 110,181 86,191" fill="#94a3b8"/>
+
+    <!-- Level 1: (0,0,1) at (110, 99) -->
+    <polygon points="86,99 110,89 134,99 110,109" fill="#e2e8f0"/>
+    <polygon points="86,99 110,109 110,135 86,125" fill="#cbd5e1"/>
+    <polygon points="110,109 134,99 134,125 110,135" fill="#94a3b8"/>
+    <!-- (1,0,1) at (134, 109) -->
+    <polygon points="110,109 134,99 158,109 134,119" fill="#e2e8f0"/>
+    <polygon points="110,109 134,119 134,145 110,135" fill="#cbd5e1"/>
+    <polygon points="134,119 158,109 158,135 134,145" fill="#94a3b8"/>
+    <!-- (0,1,1) at (86, 109) -->
+    <polygon points="62,109 86,99 110,109 86,119" fill="#e2e8f0"/>
+    <polygon points="62,109 86,119 86,145 62,135" fill="#cbd5e1"/>
+    <polygon points="86,119 110,109 110,135 86,145" fill="#94a3b8"/>
+
+    <!-- Level 2: (0,0,2) at (110, 73) -->
+    <polygon points="86,73 110,63 134,73 110,83" fill="#e2e8f0"/>
+    <polygon points="86,73 110,83 110,109 86,99" fill="#cbd5e1"/>
+    <polygon points="110,83 134,73 134,99 110,109" fill="#94a3b8"/>
+  </g>
+</svg>

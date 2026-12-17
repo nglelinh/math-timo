@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 215" width="380" height="215">
+  <rect width="380" height="215" fill="#ffffff" rx="8"/>
+  <circle cx="72" cy="95" r="34" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+  <line x1="72" y1="95" x2="106" y2="95" stroke="#2563eb" stroke-width="1.8"/>
+  <text x="89" y="89" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" font-style="normal" fill="#2563eb" text-anchor="middle">21</text>
+  <circle cx="152" cy="95" r="34" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+  <text x="152" y="146" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" font-style="normal" fill="#1e293b" text-anchor="middle">2 đường tròn (r = 21)</text>
+  <text x="204" y="100" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" fill="#2563eb" text-anchor="middle">→</text>
+  <rect x="232" y="50" width="90" height="32" fill="#ecfdf5" stroke="#1e293b" stroke-width="1.8"/>
+  <rect x="232" y="90" width="90" height="32" fill="#ecfdf5" stroke="#1e293b" stroke-width="1.8"/>
+  <rect x="232" y="130" width="90" height="32" fill="#ecfdf5" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="277" y="110" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" fill="#dc2626" text-anchor="middle">S max = ?</text>
+  <text x="190.0" y="195" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" font-style="normal" fill="#1e293b" text-anchor="middle">3 hình chữ nhật bằng nhau (cạnh nguyên, π = 22/7)</text>
+</svg>

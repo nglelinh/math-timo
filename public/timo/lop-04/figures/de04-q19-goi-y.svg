@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260">
+  <rect width="360" height="260" fill="#ffffff"/>
+  <style>
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 600; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #475569; font-weight: 500; }
+    .lbl-q { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; fill: #dc2626; font-weight: 700; }
+    .lbl-blue { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #2563eb; font-weight: 700; }
+    .lbl-green { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #059669; font-weight: 700; }
+  </style>
+
+  <rect x="85" y="28" width="25" height="25" fill="#fef3c7"/>
+  <rect x="85" y="28" width="150" height="150" fill="#eff6ff" fill-opacity="0.45" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="110" y1="28" x2="110" y2="178" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="85" y1="53" x2="235" y2="53" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="135" y1="28" x2="135" y2="178" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="85" y1="78" x2="235" y2="78" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="160" y1="28" x2="160" y2="178" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="85" y1="103" x2="235" y2="103" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="185" y1="28" x2="185" y2="178" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="85" y1="128" x2="235" y2="128" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="210" y1="28" x2="210" y2="178" stroke="#64748b" stroke-width="1.2"/>
+  <line x1="85" y1="153" x2="235" y2="153" stroke="#64748b" stroke-width="1.2"/>
+  <rect x="85" y="28" width="25" height="25" fill="#fef3c7" fill-opacity="0.7" stroke="#2563eb" stroke-width="2"/>
+  <line x1="85" y1="20" x2="110" y2="20" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="97.5" y="15" text-anchor="middle" class="lbl-blue">P = 40cm</text>
+  <text x="249" y="103.0" class="lbl-sm">6 × 6 = 36 ô</text>
+  <text x="180.0" y="212" text-anchor="middle" class="lbl-q">Chu vi hình vuông lớn = ? cm</text>
+</svg>

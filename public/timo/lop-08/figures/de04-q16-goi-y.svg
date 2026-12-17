@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" width="360" height="190">
+  <rect width="360" height="190" fill="#ffffff" rx="8"/>
+
+  <!-- Triangle ABC right at B -->
+  <polygon points="45,145 145,145 45,75" fill="#eff6ff" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="56.00,145.00 56.00,134.00 45.00,134.00" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <!-- Triangle FED right at E -->
+  <polygon points="215,145 315,145 215,75" fill="#ecfdf5" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="226.00,145.00 226.00,134.00 215.00,134.00" fill="none" stroke="#1e293b" stroke-width="1.4"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#1e293b">
+    <text x="38" y="158" text-anchor="end" font-weight="700">B</text>
+    <text x="42" y="67" text-anchor="end" font-weight="700">A</text>
+    <text x="150" y="158" text-anchor="start" font-weight="700">C</text>
+    <text x="36" y="114" text-anchor="end" fill="#2563eb" font-weight="600">5</text>
+    <text x="95" y="162" text-anchor="middle" fill="#2563eb" font-weight="600">12</text>
+
+    <text x="208" y="158" text-anchor="end" font-weight="700">E</text>
+    <text x="212" y="67" text-anchor="end" font-weight="700">F</text>
+    <text x="320" y="158" text-anchor="start" font-weight="700">D</text>
+    <text x="180" y="112" text-anchor="middle" font-weight="700" font-size="15">∽</text>
+    <text x="275" y="34" text-anchor="middle" fill="#dc2626" font-weight="700">DF / EF = ?</text>
+  </g>
+
+</svg>

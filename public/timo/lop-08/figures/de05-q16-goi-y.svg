@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 190" width="300" height="190">
+  <rect width="300" height="190" fill="#ffffff" rx="8"/>
+
+  <!-- Accurate 9-12-15 triangle with base 15 from (45, 145) to (255, 145) -->
+  <!-- x_top = 45 + 210*(9^2/15^2) = 45 + 75.6 = 120.6; y_top = 145 - 210*(9*12/225) = 145 - 100.8 = 44.2 -->
+  <polygon points="45,145 255,145 120.6,44.2" fill="#eff6ff" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#1e293b" font-weight="600">
+    <text x="74" y="88" text-anchor="end">9</text>
+    <text x="198" y="88" text-anchor="start">12</text>
+    <text x="150" y="164" text-anchor="middle">15</text>
+    <text x="138" y="118" text-anchor="middle" fill="#dc2626" font-weight="700" font-size="14">S = ?</text>
+  </g>
+
+</svg>

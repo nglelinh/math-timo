@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 345 175" width="345" height="175">
+  <rect width="345" height="175" fill="#ffffff" rx="6"/>
+  <rect x="65" y="45" width="160" height="95" fill="#eff6ff" stroke="#1e293b" stroke-width="1.8"/>
+  <polyline points="73.0,45.0 73.0,53.0 65.0,53.0" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <polyline points="217.0,140.0 217.0,132.0 225.0,132.0" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b">
+    <text x="145" y="158" text-anchor="middle">a (nguyên dương)</text>
+    <text x="234" y="96">b (nguyên dương)</text>
+    <text x="145" y="97" text-anchor="middle" fill="#2563eb" font-size="14">S = 528</text>
+    <text x="145" y="26" text-anchor="middle" fill="#dc2626" font-size="13">Chu vi nhỏ nhất = ?</text>
+  </g>
+</svg>

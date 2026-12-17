@@ -121,6 +121,9 @@ permalink: /timo/lop-05/06-chung-ket-qg-de-01/
 **Câu 19.** A cube with side length 9 is divided into cubes with side length 3. By how much does the surface area increase?
 *Một hình lập phương có độ dài cạnh là 9 được chia thành các hình lập phương nhỏ có cạnh là 3. Hỏi diện tích toàn phần tăng thêm bao nhiêu?*
 
+![Hình gợi ý Câu 19](/public/timo/lop-05/figures/de06-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 ---
 
 **Câu 20.** How many rectangle(s) with `*` is / are there in the figure below?

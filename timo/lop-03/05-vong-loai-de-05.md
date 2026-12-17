@@ -132,6 +132,9 @@ A. 11 &emsp; B. 12 &emsp; C. 13 &emsp; D. 14
 
 *Cạnh của một hình vuông bằng 5. Tính chu vi hình vuông đó.*
 
+![Hình gợi ý Câu 17](/public/timo/lop-03/figures/de05-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 A. 20 &emsp; B. 25 &emsp; C. 15 &emsp; D. 30
 
 **18.** At least how many squares can be seen if observing this figure from the side?
@@ -153,6 +156,9 @@ A. 6 &emsp; B. 7 &emsp; C. 8 &emsp; D. 9
 **20.** At most how many lines can be formed by using 6 points on a plane?
 
 *Có nhiều nhất bao nhiêu đường thẳng có thể tạo bởi 6 điểm trên một mặt phẳng?*
+
+![Hình gợi ý Câu 20](/public/timo/lop-03/figures/de05-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 A. 10 &emsp; B. 11 &emsp; C. 12 &emsp; D. 15
 

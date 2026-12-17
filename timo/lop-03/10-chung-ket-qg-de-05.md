@@ -132,6 +132,8 @@ $$26,\ 33,\ 40,\ 47,\ 54,\ \dots$$
 
 *Một hình lăng trụ có 150 cạnh, hỏi hình lăng trụ đó có bao nhiêu mặt?*
 
+![Hình gợi ý Câu 19](/public/timo/lop-03/figures/de10-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 **20.** How many rectangles are there in the figure below?
 
 *Có bao nhiêu hình chữ nhật trong hình dưới đây?*

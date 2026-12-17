@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 200" width="290" height="200">
+  <rect width="290" height="200" fill="#ffffff" rx="8"/>
+
+  <polygon points="145.0,36.0 207.0,98.0 101.2,141.8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="188.8,54.2 145.0,160.0 83.0,98.0" fill="none" stroke="#059669" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <circle cx="145.0" cy="36.0" r="4" fill="#dc2626"/>
+  <circle cx="188.8" cy="54.2" r="4" fill="#dc2626"/>
+  <circle cx="207.0" cy="98.0" r="4" fill="#dc2626"/>
+  <circle cx="188.8" cy="141.8" r="4" fill="#dc2626"/>
+  <circle cx="145.0" cy="160.0" r="4" fill="#dc2626"/>
+  <circle cx="101.2" cy="141.8" r="4" fill="#dc2626"/>
+  <circle cx="83.0" cy="98.0" r="4" fill="#dc2626"/>
+  <circle cx="101.2" cy="54.2" r="4" fill="#dc2626"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">
+    <text x="145" y="20" font-weight="600">8 điểm không thẳng hàng</text>
+    <text x="145" y="188" fill="#dc2626" font-weight="700">Số tam giác = ?</text>
+  </g>
+
+</svg>

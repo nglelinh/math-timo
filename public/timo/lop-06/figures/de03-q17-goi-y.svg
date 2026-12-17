@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 210" width="380" height="210">
+  <rect width="380" height="210" fill="#ffffff" rx="8"/>
+  <text x="190.0" y="24" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#2563eb" text-anchor="middle">6 hình vuông bằng nhau (S = 16 cm² mỗi hình)</text>
+  <rect x="124.0" y="52" width="132" height="88" fill="#eff6ff" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="168.0" y1="52" x2="168.0" y2="140" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <line x1="212.0" y1="52" x2="212.0" y2="140" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <line x1="124.0" y1="96" x2="256.0" y2="96" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <text x="146.0" y="79.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="normal" font-style="normal" fill="#1e293b" text-anchor="middle">16</text>
+  <text x="190.0" y="178" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#dc2626" text-anchor="middle">Tổng chu vi giảm đi nhiều nhất: ? cm</text>
+</svg>

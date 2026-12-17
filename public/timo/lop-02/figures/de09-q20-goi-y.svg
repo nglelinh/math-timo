@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <rect width="360" height="220" fill="#ffffff"/>
+  <style>
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 600; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #475569; font-weight: 500; }
+    .lbl-q { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; fill: #dc2626; font-weight: 700; }
+    .lbl-blue { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #2563eb; font-weight: 700; }
+    .lbl-green { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #059669; font-weight: 700; }
+  </style>
+
+  <rect x="45" y="16" width="270" height="160" rx="10" fill="#eff6ff" fill-opacity="0.4" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="65" y1="60" x2="295" y2="115" stroke="#2563eb" stroke-width="2"/>
+  <line x1="75" y1="145" x2="285" y2="45" stroke="#059669" stroke-width="2"/>
+  <line x1="130" y1="25" x2="215" y2="165" stroke="#1e293b" stroke-width="2"/>
+  <line x1="230" y1="25" x2="145" y2="165" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="180" y="202" text-anchor="middle" class="lbl-q">4 đường thẳng → Số tam giác tối đa = ?</text>
+</svg>

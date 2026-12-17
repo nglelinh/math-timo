@@ -169,6 +169,9 @@ $$1\ \text{__}\ 1\ \text{__}\ 2\ \text{__}\ 3\ \text{__}\ 4 = 12$$
 **Câu 17.** How many sides does a rectangle have?
 *Một hình chữ nhật có bao nhiêu cạnh?*
 
+![Hình gợi ý Câu 17](/public/timo/lop-02/figures/de03-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 - A. 3
 - B. 6
 - C. 4
@@ -196,6 +199,9 @@ $$1\ \text{__}\ 1\ \text{__}\ 2\ \text{__}\ 3\ \text{__}\ 4 = 12$$
 
 **Câu 20.** At most how many lines can be formed by using 4 points on a plane?
 *Có nhiều nhất bao nhiêu đường thẳng có thể tạo thành từ 4 điểm trên một mặt phẳng?*
+
+![Hình gợi ý Câu 20](/public/timo/lop-02/figures/de03-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 - A. 3
 - B. 4

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 210" width="210" height="210">
+  <rect width="210" height="210" fill="#ffffff" rx="6"/>
+  <g stroke="#1e293b" stroke-width="1.6" fill="none">
+    <rect x="15" y="15" width="180" height="180"/>
+    <line x1="51" y1="15" x2="51" y2="195"/>
+    <line x1="87" y1="15" x2="87" y2="195"/>
+    <line x1="123" y1="15" x2="123" y2="195"/>
+    <line x1="159" y1="15" x2="159" y2="195"/>
+    <line x1="15" y1="51" x2="195" y2="51"/>
+    <line x1="15" y1="87" x2="195" y2="87"/>
+    <line x1="15" y1="123" x2="195" y2="123"/>
+    <line x1="15" y1="159" x2="195" y2="159"/>
+  </g>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" fill="#1e293b" text-anchor="middle" dominant-baseline="central">
+    <!-- Row 1 -->
+    <text x="33" y="33">1</text>
+    <text x="69" y="33">2</text>
+    <text x="105" y="33">3</text>
+    <text x="141" y="33">4</text>
+    <!-- Row 3 -->
+    <text x="69" y="105">3</text>
+    <text x="177" y="105">1</text>
+    <!-- Row 4 -->
+    <text x="33" y="141">5</text>
+    <text x="141" y="141">3</text>
+    <!-- Row 5 -->
+    <text x="33" y="177" font-family="Georgia, serif" font-style="italic">X</text>
+    <text x="105" y="177">5</text>
+    <text x="177" y="177">2</text>
+  </g>
+</svg>
