@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 140" width="320" height="140">
+  <!-- Triangle B(30,110), D(150,110), C(270,110), A(220,25) -->
+  <g fill="none" stroke="#111" stroke-width="1.8" stroke-linejoin="round">
+    <polygon points="30,110 270,110 220,25"/>
+    <line x1="150" y1="110" x2="220" y2="25"/>
+  </g>
+  <!-- Tick marks on BD, DA, DC -->
+  <line x1="90" y1="104" x2="90" y2="116" stroke="#111" stroke-width="1.6"/>
+  <line x1="210" y1="104" x2="210" y2="116" stroke="#111" stroke-width="1.6"/>
+  <line x1="180" y1="64" x2="190" y2="71" stroke="#111" stroke-width="1.6"/>
+  <!-- Points -->
+  <circle cx="30" cy="110" r="3" fill="#111"/>
+  <circle cx="150" cy="110" r="3" fill="#111"/>
+  <circle cx="270" cy="110" r="3" fill="#111"/>
+  <circle cx="220" cy="25" r="3" fill="#111"/>
+  <g font-family="serif" font-size="14" fill="#111">
+    <text x="228" y="24">A</text>
+    <text x="22" y="128" text-anchor="middle">B</text>
+    <text x="150" y="128" text-anchor="middle">D</text>
+    <text x="278" y="128" text-anchor="middle">C</text>
+  </g>
+</svg>

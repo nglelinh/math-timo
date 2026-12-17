@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 175" width="320" height="175">
+  <!-- Triangle ABC: A=(130,30), B=(40,145), C=(280,145) -->
+  <!-- P midpoint of AB: (85, 87.5) -->
+  <!-- Q on BC with BQ:QC = 6:5 -> Q = 40 + 240 * 6/11 = 170.9, y=145 -->
+  <polygon points="130,30 40,145 280,145" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="85" y1="87.5" x2="170.9" y2="145" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="130" y1="30" x2="170.9" y2="145" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="130" y="22" font-family="system-ui, sans-serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">A</text>
+  <text x="34" y="158" font-family="system-ui, sans-serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="end">B</text>
+  <text x="284" y="158" font-family="system-ui, sans-serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="start">C</text>
+  <text x="74" y="84" font-family="system-ui, sans-serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="end">P</text>
+  <text x="171" y="162" font-family="system-ui, sans-serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">Q</text>
+</svg>

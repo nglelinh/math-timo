@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 155" width="180" height="155">
+  <rect width="180" height="155" fill="#ffffff" rx="6"/>
+  <!-- Isosceles right triangle ABC: B(45, 125), A(45, 30), C(140, 125), D(92.5, 77.5) -->
+  <g stroke="#0f172a" stroke-width="1.6" fill="none" stroke-linejoin="round">
+    <polygon points="45,30 45,125 140,125"/>
+    <line x1="45" y1="125" x2="92.5" y2="77.5"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="13" fill="#0f172a">
+    <text x="36" y="26">A</text>
+    <text x="33" y="140">B</text>
+    <text x="142" y="140">C</text>
+    <text x="98" y="74">D</text>
+  </g>
+</svg>

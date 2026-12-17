@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 140" width="240" height="140">
+  <rect width="240" height="140" fill="#ffffff" rx="6"/>
+  <!-- Right triangle 24-32-40 (scaled x4.2: 100.8, 134.4, 168) -->
+  <!-- Base from (36, 108) to (204, 108) [len 168]. Top vertex: x = 36 + 168*(24^2/40^2) = 36 + 60.48 = 96.48, y = 108 - 168*(24*32/40^2) = 108 - 80.64 = 27.36 -->
+  <polygon points="36,108 204,108 96.48,27.36" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
+  <g font-family="system-ui, sans-serif" font-size="13" fill="#0f172a">
+    <text x="58" y="64" text-anchor="end">24</text>
+    <text x="158" y="64" text-anchor="start">32</text>
+    <text x="120" y="126" text-anchor="middle">40</text>
+  </g>
+</svg>
