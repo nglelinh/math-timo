@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" width="200" height="220">
+  <rect width="200" height="220" fill="#ffffff"/>
+  <g stroke="#0f172a" stroke-width="1.8" fill="none">
+    <!-- Row 1: col 2 -->
+    <rect x="65" y="15" width="35" height="35"/>
+    <!-- Row 2-3: col 1 (r2), col 2 (r2,r3), col 3-4 (tall 2x1 each) -->
+    <rect x="30" y="50" width="35" height="35"/>
+    <rect x="65" y="50" width="35" height="35"/>
+    <rect x="65" y="85" width="35" height="35"/>
+    <rect x="100" y="50" width="35" height="70"/>
+    <rect x="135" y="50" width="35" height="70"/>
+    <!-- Row 4: col 1..4 -->
+    <rect x="30" y="120" width="35" height="35"/>
+    <rect x="65" y="120" width="35" height="35"/>
+    <rect x="100" y="120" width="35" height="35"/>
+    <rect x="135" y="120" width="35" height="35"/>
+    <!-- Row 5: col 2..4 -->
+    <rect x="65" y="155" width="35" height="35"/>
+    <rect x="100" y="155" width="35" height="35"/>
+    <rect x="135" y="155" width="35" height="35"/>
+  </g>
+</svg>

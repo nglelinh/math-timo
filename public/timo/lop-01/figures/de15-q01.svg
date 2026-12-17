@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 175" width="460" height="175">
+  <rect width="460" height="175" fill="#ffffff"/>
+  <rect x="30" y="62" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <polygon points="44.0,69.5 38.1,80.5 49.9,80.5" fill="#111827"/>
+  <text x="44.0" y="155" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#111827">1st group</text>
+  <rect x="100" y="48" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="128" y="48" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="100" y="76" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="128" y="76" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <polygon points="114.0,55.5 108.2,66.5 119.8,66.5" fill="#111827"/>
+  <polygon points="142.0,55.5 136.2,66.5 147.8,66.5" fill="#111827"/>
+  <polygon points="114.0,83.5 108.2,94.5 119.8,94.5" fill="#111827"/>
+  <text x="128.0" y="155" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#111827">2nd group</text>
+  <rect x="195" y="34" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="223" y="34" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="251" y="34" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="195" y="62" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="223" y="62" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="251" y="62" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="195" y="90" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="223" y="90" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="251" y="90" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <polygon points="209.0,41.5 203.2,52.5 214.8,52.5" fill="#111827"/>
+  <polygon points="237.0,41.5 231.2,52.5 242.8,52.5" fill="#111827"/>
+  <polygon points="265.0,41.5 259.1,52.5 270.9,52.5" fill="#111827"/>
+  <polygon points="237.0,69.5 231.2,80.5 242.8,80.5" fill="#111827"/>
+  <polygon points="209.0,97.5 203.2,108.5 214.8,108.5" fill="#111827"/>
+  <text x="237.0" y="155" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#111827">3rd group</text>
+  <rect x="315" y="20" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="343" y="20" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="371" y="20" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="399" y="20" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="315" y="48" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="343" y="48" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="371" y="48" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="399" y="48" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="315" y="76" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="343" y="76" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="371" y="76" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="399" y="76" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="315" y="104" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="343" y="104" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="371" y="104" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <rect x="399" y="104" width="28" height="28" fill="none" stroke="#9ca3af" stroke-width="1.2"/>
+  <polygon points="329.0,27.5 323.1,38.5 334.9,38.5" fill="#111827"/>
+  <polygon points="357.0,27.5 351.1,38.5 362.9,38.5" fill="#111827"/>
+  <polygon points="385.0,27.5 379.1,38.5 390.9,38.5" fill="#111827"/>
+  <polygon points="413.0,27.5 407.1,38.5 418.9,38.5" fill="#111827"/>
+  <polygon points="385.0,55.5 379.1,66.5 390.9,66.5" fill="#111827"/>
+  <polygon points="357.0,83.5 351.1,94.5 362.9,94.5" fill="#111827"/>
+  <polygon points="329.0,111.5 323.1,122.5 334.9,122.5" fill="#111827"/>
+  <text x="371.0" y="155" font-family="sans-serif" font-size="13" text-anchor="middle" fill="#111827">4th group</text>
+</svg>

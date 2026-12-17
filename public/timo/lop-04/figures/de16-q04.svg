@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 140" width="430" height="140">
+  <rect width="430" height="140" fill="#ffffff"/>
+  <g stroke="#0f172a" stroke-width="1.8" fill="none" stroke-linejoin="round">
+    <polygon points="75,32 108,70 75,108 42,70"/>
+    <polygon points="215,32 248,70 215,108 182,70"/>
+    <polygon points="355,32 388,70 355,108 322,70"/>
+  </g>
+  <g font-family="sans-serif" font-size="14" font-weight="700" fill="#0f172a" text-anchor="middle">
+    <text x="75" y="23">21</text><text x="75" y="128">3</text><text x="24" y="75">119</text><text x="126" y="75">17</text>
+    <text x="215" y="23">36</text><text x="215" y="128">4</text><text x="164" y="75">162</text><text x="266" y="75">18</text>
+    <text x="355" y="23">55</text><text x="355" y="128">5</text><text x="306" y="75" fill="#dc2626">?</text><text x="406" y="75">13</text>
+  </g>
+</svg>

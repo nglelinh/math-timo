@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 120" width="290" height="120">
+<rect width="290" height="120" fill="#ffffff" rx="6"/>
+<rect x="40" y="60" width="34" height="34" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.6"/>
+<rect x="74" y="60" width="34" height="34" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.6"/>
+<rect x="108" y="60" width="34" height="34" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.6"/>
+<rect x="142" y="60" width="34" height="34" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.6"/>
+<rect x="176" y="60" width="34" height="34" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.6"/>
+<rect x="210" y="60" width="34" height="34" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.6"/>
+<text x="142" y="50" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#475569">6 × 3 = 18 cm</text>
+<text x="32" y="81.0" text-anchor="end" font-family="system-ui, sans-serif" font-size="12" fill="#475569">3 cm</text>
+</svg>

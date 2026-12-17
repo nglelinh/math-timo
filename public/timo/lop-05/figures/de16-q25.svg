@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 230" width="250" height="230">
+<rect width="250" height="230" fill="#ffffff" rx="6"/>
+<line x1="45" y1="200" x2="77" y2="200" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="77" y1="200" x2="109" y2="200" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="109" y1="200" x2="141" y2="200" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="141" y1="200" x2="173" y2="200" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="173" y1="200" x2="205" y2="200" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="77" y1="168" x2="109" y2="168" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="173" y1="168" x2="205" y2="168" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="45" y1="136" x2="77" y2="136" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="77" y1="136" x2="109" y2="136" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="109" y1="136" x2="141" y2="136" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="141" y1="136" x2="173" y2="136" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="173" y1="136" x2="205" y2="136" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="45" y1="104" x2="77" y2="104" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="77" y1="104" x2="109" y2="104" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="109" y1="104" x2="141" y2="104" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="141" y1="104" x2="173" y2="104" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="173" y1="104" x2="205" y2="104" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="141" y1="72" x2="173" y2="72" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="141" y1="40" x2="173" y2="40" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="173" y1="40" x2="205" y2="40" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="45" y1="200" x2="45" y2="168" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="45" y1="168" x2="45" y2="136" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="45" y1="136" x2="45" y2="104" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="77" y1="200" x2="77" y2="168" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="77" y1="168" x2="77" y2="136" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="77" y1="136" x2="77" y2="104" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="109" y1="200" x2="109" y2="168" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="109" y1="168" x2="109" y2="136" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="109" y1="136" x2="109" y2="104" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="141" y1="200" x2="141" y2="168" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="141" y1="168" x2="141" y2="136" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="141" y1="136" x2="141" y2="104" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="141" y1="104" x2="141" y2="72" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="141" y1="72" x2="141" y2="40" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="173" y1="200" x2="173" y2="168" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="173" y1="168" x2="173" y2="136" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="173" y1="136" x2="173" y2="104" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="173" y1="104" x2="173" y2="72" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="173" y1="72" x2="173" y2="40" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="205" y1="200" x2="205" y2="168" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="205" y1="168" x2="205" y2="136" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="205" y1="136" x2="205" y2="104" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="205" y1="104" x2="205" y2="72" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="205" y1="72" x2="205" y2="40" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="45" cy="200" r="3.5" fill="#1e293b"/>
+<text x="33" y="214" font-family="system-ui, sans-serif" font-size="13" font-weight="700" font-style="italic" fill="#1e293b">A</text>
+<circle cx="205" cy="40" r="3.5" fill="#1e293b"/>
+<text x="213" y="36" font-family="system-ui, sans-serif" font-size="13" font-weight="700" font-style="italic" fill="#1e293b">B</text>
+<line x1="51" y1="210" x2="71" y2="210" stroke="#1e293b" stroke-width="1.2"/>
+<polygon points="71,207 76,210 71,213" fill="#1e293b"/>
+<line x1="35" y1="194" x2="35" y2="174" stroke="#1e293b" stroke-width="1.2"/>
+<polygon points="32,174 35,169 38,174" fill="#1e293b"/>
+</svg>
