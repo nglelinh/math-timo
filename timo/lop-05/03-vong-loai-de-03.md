@@ -253,7 +253,7 @@ A. 12 &emsp; B. 7 &emsp; C. 19 &emsp; D. 9
 <li><strong>B.</strong> Phần không tô đậm gồm hai tam giác vuông: \(\frac{10 \times 10}{2} + \frac{(10 + 8) \times 8}{2} = 50 + 72 = 122\).</li>
 <li><strong>D.</strong> Số cách đi là \(2 \times 2 + 3 \times 2 = 4 + 6 = 10\) cách.</li>
 <li><strong>B.</strong> Số cách chọn 3 học sinh từ 5 học sinh là \(\binom{5}{3} = \frac{5 \times 4}{2} = 10\) cách.</li>
-<li><strong>D.</strong> Giả sử cả 28 đồng đều là \\$1 thì tổng là \\$28. Số đồng \\$2 là \((37 - 28) : (2 - 1) = 9\) đồng.</li>
+<li><strong>D.</strong> Giả sử cả 28 đồng đều là \(\$1\) thì tổng là \(\$28\). Số đồng \(\$2\) là \((37 - 28) : (2 - 1) = 9\) đồng.</li>
 <li><strong>A.</strong> Các cặp có tổng bằng 24 là \((1,23), (2,22), \ldots, (11,13)\) gồm 11 cặp; số 12 và các số từ 24 đến 55 (32 số) không ghép cặp được. Trường hợp xấu nhất chọn 32 số từ 24–55, số 12, và 1 số từ mỗi cặp (11 số): \(32 + 1 + 11 = 44\) số. Lấy thêm 1 số nữa là \(44 + 1 = 45\) số.</li>
 <li><strong>C.</strong> Đếm số đường đi theo từng nút từ \(A\) đến \(B\) dọc theo các đoạn thẳng trên lưới, kết quả là 19 cách.</li>
 </ol>

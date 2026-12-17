@@ -367,7 +367,7 @@ D. Hình tròn có đường kính chéo (\)
 <li><strong>Câu 22 (A):</strong> Các số chẵn từ 13 đến 30 là \(14, 16, 18, 20, 22, 24, 26, 28, 30\), gồm 9 số.</li>
 <li><strong>Câu 23 (C):</strong> Tổng số tiền là \(1 + 2 + 5 = 8\) đô. Mua được nhiều nhất \(8 : 2 = 4\) chiếc xe.</li>
 <li><strong>Câu 24 (D):</strong> Hàng chục chọn từ \(\{1, 4, 8\}\) (3 cách), hàng đơn vị chọn từ \(\{0, 1, 4, 8\}\) (4 cách). Có \(3 \times 4 = 12\) số.</li>
-<li><strong>Câu 25 (C):</strong> Đường kính quay theo chiều kim đồng hồ mỗi bước \(45^\circ\): chéo (/), ngang (—), chéo (\), nên hình 4 là thẳng đứng (|).</li>
+<li><strong>Câu 25 (C):</strong> Đường kính quay theo chiều kim đồng hồ mỗi bước \(45^\circ\): chéo (/), ngang (—), chéo (&#92;), nên hình 4 là thẳng đứng (|).</li>
 </ul>
 
 </details>

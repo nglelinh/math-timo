@@ -39,7 +39,7 @@
 
     {% if site.data.timo_grades.grades.size > 0 %}
     <div class="sidebar-section sidebar-section-thtt">
-      <h4 class="sidebar-section-heading">{% if current_lang == 'en' %}Epsilon Magazine{% else %}Đề thi Toán TIMO{% endif %}</h4>
+      <h4 class="sidebar-section-heading">{% if current_lang == 'en' %}TIMO exams{% else %}Đề thi Toán TIMO{% endif %}</h4>
       <a class="sidebar-nav-item{% if page.url == '/timo/' %} active{% endif %}" href="{{ '/timo/' | relative_url }}">
         <span class="sidebar-nav-label">{% if current_lang == 'en' %}All issues{% else %}Tất cả các số{% endif %}</span>
       </a>
