@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 344 142" width="344" height="142">
+  <rect width="344" height="142" fill="#ffffff"/>
+  <style>.lbl{font-family:Arial,sans-serif;font-size:13px;fill:#111827;font-weight:600}</style>
+  <rect x="20" y="88" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <polygon points="31.0,93.5 25.5,104.5 36.5,104.5" fill="#111827"/>
+  <text x="31.0" y="130" text-anchor="middle" class="lbl">1st group</text>
+  <rect x="70" y="66" width="44" height="44" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <line x1="92" y1="66" x2="92" y2="110" stroke="#111827" stroke-width="1"/>
+  <line x1="70" y1="88" x2="114" y2="88" stroke="#111827" stroke-width="1"/>
+  <polygon points="81.0,71.5 75.5,82.5 86.5,82.5" fill="#111827"/>
+  <polygon points="81.0,93.5 75.5,104.5 86.5,104.5" fill="#111827"/>
+  <polygon points="103.0,93.5 97.5,104.5 108.5,104.5" fill="#111827"/>
+  <text x="92.0" y="130" text-anchor="middle" class="lbl">2nd group</text>
+  <rect x="142" y="44" width="66" height="66" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <line x1="164" y1="44" x2="164" y2="110" stroke="#111827" stroke-width="1"/>
+  <line x1="142" y1="66" x2="208" y2="66" stroke="#111827" stroke-width="1"/>
+  <line x1="186" y1="44" x2="186" y2="110" stroke="#111827" stroke-width="1"/>
+  <line x1="142" y1="88" x2="208" y2="88" stroke="#111827" stroke-width="1"/>
+  <polygon points="153.0,49.5 147.5,60.5 158.5,60.5" fill="#111827"/>
+  <polygon points="175.0,71.5 169.5,82.5 180.5,82.5" fill="#111827"/>
+  <polygon points="153.0,93.5 147.5,104.5 158.5,104.5" fill="#111827"/>
+  <polygon points="175.0,93.5 169.5,104.5 180.5,104.5" fill="#111827"/>
+  <polygon points="197.0,93.5 191.5,104.5 202.5,104.5" fill="#111827"/>
+  <text x="175.0" y="130" text-anchor="middle" class="lbl">3rd group</text>
+  <rect x="236" y="22" width="88" height="88" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <line x1="258" y1="22" x2="258" y2="110" stroke="#111827" stroke-width="1"/>
+  <line x1="236" y1="44" x2="324" y2="44" stroke="#111827" stroke-width="1"/>
+  <line x1="280" y1="22" x2="280" y2="110" stroke="#111827" stroke-width="1"/>
+  <line x1="236" y1="66" x2="324" y2="66" stroke="#111827" stroke-width="1"/>
+  <line x1="302" y1="22" x2="302" y2="110" stroke="#111827" stroke-width="1"/>
+  <line x1="236" y1="88" x2="324" y2="88" stroke="#111827" stroke-width="1"/>
+  <polygon points="247.0,27.5 241.5,38.5 252.5,38.5" fill="#111827"/>
+  <polygon points="269.0,49.5 263.5,60.5 274.5,60.5" fill="#111827"/>
+  <polygon points="291.0,71.5 285.5,82.5 296.5,82.5" fill="#111827"/>
+  <polygon points="247.0,93.5 241.5,104.5 252.5,104.5" fill="#111827"/>
+  <polygon points="269.0,93.5 263.5,104.5 274.5,104.5" fill="#111827"/>
+  <polygon points="291.0,93.5 285.5,104.5 296.5,104.5" fill="#111827"/>
+  <polygon points="313.0,93.5 307.5,104.5 318.5,104.5" fill="#111827"/>
+  <text x="280.0" y="130" text-anchor="middle" class="lbl">4th group</text>
+</svg>

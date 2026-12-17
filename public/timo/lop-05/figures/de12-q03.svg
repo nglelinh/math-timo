@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 510 130" width="510" height="130">
+<rect width="510" height="130" fill="#ffffff" rx="6"/>
+<polygon points="85,29 133,65 85,101 37,65" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<text x="85" y="70" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1e293b">60</text>
+<text x="85" y="21" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#1e293b">24</text>
+<text x="85" y="117" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#1e293b">78</text>
+<text x="29" y="69" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" fill="#1e293b">120</text>
+<text x="141" y="69" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" fill="#1e293b">18</text>
+<polygon points="255,29 303,65 255,101 207,65" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<text x="255" y="70" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1e293b">70</text>
+<text x="255" y="21" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#1e293b">39</text>
+<text x="255" y="117" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#1e293b">56</text>
+<text x="199" y="69" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" fill="#1e293b">165</text>
+<text x="311" y="69" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" fill="#1e293b">20</text>
+<polygon points="425,29 473,65 425,101 377,65" fill="none" stroke="#2563eb" stroke-width="1.8"/>
+<text x="425" y="70" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#1e293b">80</text>
+<text x="425" y="21" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#1e293b">54</text>
+<text x="425" y="117" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#1e293b">44</text>
+<text x="369" y="69" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" fill="#1e293b">?</text>
+<text x="481" y="69" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" fill="#1e293b">22</text>
+</svg>

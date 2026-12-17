@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 190" width="260" height="190">
+  <rect width="260" height="190" fill="#ffffff"/>
+  <polygon points="81,130 105,130 105,106 81,106" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="81,106 105,106 117,96 93,96" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="105,130 117,120 117,96 105,106" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="81,106 105,106 105,82 81,82" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="81,82 105,82 117,72 93,72" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="105,106 117,96 117,72 105,82" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="81,82 105,82 105,58 81,58" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="81,58 105,58 117,48 93,48" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="105,82 117,72 117,48 105,58" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="129,130 153,130 153,106 129,106" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="129,106 153,106 165,96 141,96" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="153,130 165,120 165,96 153,106" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="129,106 153,106 153,82 129,82" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="129,82 153,82 165,72 141,72" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="153,106 165,96 165,72 153,82" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="69,140 93,140 93,116 69,116" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="69,116 93,116 105,106 81,106" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="93,140 105,130 105,106 93,116" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="69,116 93,116 93,92 69,92" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="69,92 93,92 105,82 81,82" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="93,116 105,106 105,82 93,92" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="69,92 93,92 93,68 69,68" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="69,68 93,68 105,58 81,58" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="93,92 105,82 105,58 93,68" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="93,140 117,140 117,116 93,116" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="93,116 117,116 129,106 105,106" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="117,140 129,130 129,106 117,116" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="117,140 141,140 141,116 117,116" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="117,116 141,116 153,106 129,106" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="141,140 153,130 153,106 141,116" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="141,140 165,140 165,116 141,116" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="141,116 165,116 177,106 153,106" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="165,140 177,130 177,106 165,116" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="141,116 165,116 165,92 141,92" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="141,92 165,92 177,82 153,82" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="165,116 177,106 177,82 165,92" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="57,150 81,150 81,126 57,126" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="57,126 81,126 93,116 69,116" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="81,150 93,140 93,116 81,126" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="81,150 105,150 105,126 81,126" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="81,126 105,126 117,116 93,116" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="105,150 117,140 117,116 105,126" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="105,150 129,150 129,126 105,126" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="105,126 129,126 141,116 117,116" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="129,150 141,140 141,116 129,126" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="129,150 153,150 153,126 129,126" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="129,126 153,126 165,116 141,116" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="153,150 165,140 165,116 153,126" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="129,126 153,126 153,102 129,102" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="129,102 153,102 165,92 141,92" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="153,126 165,116 165,92 153,102" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="45,160 69,160 69,136 45,136" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="45,136 69,136 81,126 57,126" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="69,160 81,150 81,126 69,136" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="69,160 93,160 93,136 69,136" fill="#93c5fd" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="69,136 93,136 105,126 81,126" fill="#bfdbfe" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <polygon points="93,160 105,150 105,126 93,136" fill="#60a5fa" stroke="#0f172a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M225,165 L195,148" stroke="#dc2626" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="190,145 202,145 196,155" fill="#dc2626"/>
+  <text x="228" y="176" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#dc2626">Nhìn từ phải</text>
+</svg>

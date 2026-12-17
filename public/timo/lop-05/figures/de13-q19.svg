@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 175" width="280" height="175">
+<rect width="280" height="175" fill="#ffffff" rx="6"/>
+<g stroke="#1e293b" stroke-width="1.6" fill="none">
+<rect x="40" y="22" width="40" height="32"/>
+<rect x="80" y="22" width="40" height="32"/>
+<rect x="120" y="22" width="40" height="32"/>
+<rect x="160" y="22" width="40" height="32"/>
+<rect x="200" y="22" width="40" height="32"/>
+<rect x="40" y="54" width="40" height="32"/>
+<rect x="80" y="54" width="40" height="32"/>
+<rect x="120" y="54" width="40" height="32"/>
+<rect x="160" y="54" width="40" height="32"/>
+<rect x="200" y="54" width="40" height="32"/>
+<rect x="40" y="86" width="40" height="32"/>
+<rect x="80" y="86" width="40" height="32"/>
+<rect x="120" y="86" width="40" height="32"/>
+<rect x="160" y="86" width="40" height="32"/>
+<rect x="200" y="86" width="40" height="32"/>
+<rect x="40" y="118" width="40" height="32"/>
+<rect x="80" y="118" width="40" height="32"/>
+<rect x="120" y="118" width="40" height="32"/>
+<rect x="160" y="118" width="40" height="32"/>
+<rect x="200" y="118" width="40" height="32"/>
+</g>
+<text x="140.0" y="75.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e293b">*</text>
+</svg>

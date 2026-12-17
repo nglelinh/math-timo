@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 185" width="250" height="185">
+  <rect width="250" height="185" fill="#ffffff"/>
+  <defs><marker id="arr25" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/></marker></defs>
+  <line x1="40" y1="155" x2="40" y2="29" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="150" y1="155" x2="150" y2="29" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="205" y1="155" x2="205" y2="29" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="95" y1="155" x2="95" y2="71" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="40" y1="155" x2="205" y2="155" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="40" y1="113" x2="205" y2="113" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="40" y1="71" x2="205" y2="71" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="40" y1="29" x2="205" y2="29" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="26" y="170" font-family="sans-serif" font-size="14" font-style="italic" font-weight="700" fill="#0f172a">A</text>
+  <text x="213" y="27" font-family="sans-serif" font-size="14" font-style="italic" font-weight="700" fill="#0f172a">B</text>
+  <line x1="199" y1="19" x2="173" y2="19" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr25)"/>
+  <line x1="215" y1="35" x2="215" y2="61" stroke="#0f172a" stroke-width="1.5" marker-end="url(#arr25)"/>
+</svg>

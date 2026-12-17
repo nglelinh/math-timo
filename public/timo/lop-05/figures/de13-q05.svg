@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 165" width="500" height="165">
+<rect width="500" height="165" fill="#ffffff" rx="6"/>
+<circle cx="55" cy="128" r="5" fill="#1e293b"/>
+<text x="55" y="152" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#475569">1st Group</text>
+<circle cx="145" cy="113" r="5" fill="#1e293b"/>
+<circle cx="160" cy="113" r="5" fill="#1e293b"/>
+<circle cx="130" cy="113" r="5" fill="#1e293b"/>
+<circle cx="145" cy="128" r="5" fill="#1e293b"/>
+<circle cx="145" cy="98" r="5" fill="#1e293b"/>
+<text x="145" y="152" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#475569">2nd Group</text>
+<circle cx="255" cy="98" r="5" fill="#1e293b"/>
+<circle cx="270" cy="98" r="5" fill="#1e293b"/>
+<circle cx="240" cy="98" r="5" fill="#1e293b"/>
+<circle cx="255" cy="113" r="5" fill="#1e293b"/>
+<circle cx="255" cy="83" r="5" fill="#1e293b"/>
+<circle cx="285" cy="98" r="5" fill="#1e293b"/>
+<circle cx="225" cy="98" r="5" fill="#1e293b"/>
+<circle cx="255" cy="128" r="5" fill="#1e293b"/>
+<circle cx="255" cy="68" r="5" fill="#1e293b"/>
+<text x="255" y="152" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#475569">3rd Group</text>
+<circle cx="395" cy="83" r="5" fill="#1e293b"/>
+<circle cx="410" cy="83" r="5" fill="#1e293b"/>
+<circle cx="380" cy="83" r="5" fill="#1e293b"/>
+<circle cx="395" cy="98" r="5" fill="#1e293b"/>
+<circle cx="395" cy="68" r="5" fill="#1e293b"/>
+<circle cx="425" cy="83" r="5" fill="#1e293b"/>
+<circle cx="365" cy="83" r="5" fill="#1e293b"/>
+<circle cx="395" cy="113" r="5" fill="#1e293b"/>
+<circle cx="395" cy="53" r="5" fill="#1e293b"/>
+<circle cx="440" cy="83" r="5" fill="#1e293b"/>
+<circle cx="350" cy="83" r="5" fill="#1e293b"/>
+<circle cx="395" cy="128" r="5" fill="#1e293b"/>
+<circle cx="395" cy="38" r="5" fill="#1e293b"/>
+<text x="395" y="152" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#475569">4th Group</text>
+</svg>

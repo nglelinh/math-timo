@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 190" width="290" height="190">
+<rect width="290" height="190" fill="#ffffff" rx="6"/>
+<g stroke="#1e293b" stroke-width="1.6" fill="none">
+<rect x="37" y="20" width="36" height="30"/>
+<rect x="73" y="20" width="36" height="30"/>
+<rect x="109" y="20" width="36" height="30"/>
+<rect x="145" y="20" width="36" height="30"/>
+<rect x="181" y="20" width="36" height="30"/>
+<rect x="217" y="20" width="36" height="30"/>
+<rect x="37" y="50" width="36" height="30"/>
+<rect x="73" y="50" width="36" height="30"/>
+<rect x="109" y="50" width="36" height="30"/>
+<rect x="145" y="50" width="36" height="30"/>
+<rect x="181" y="50" width="36" height="30"/>
+<rect x="217" y="50" width="36" height="30"/>
+<rect x="37" y="80" width="36" height="30"/>
+<rect x="73" y="80" width="36" height="30"/>
+<rect x="109" y="80" width="36" height="30"/>
+<rect x="145" y="80" width="36" height="30"/>
+<rect x="181" y="80" width="36" height="30"/>
+<rect x="217" y="80" width="36" height="30"/>
+<rect x="37" y="110" width="36" height="30"/>
+<rect x="73" y="110" width="36" height="30"/>
+<rect x="109" y="110" width="36" height="30"/>
+<rect x="145" y="110" width="36" height="30"/>
+<rect x="181" y="110" width="36" height="30"/>
+<rect x="217" y="110" width="36" height="30"/>
+<rect x="37" y="140" width="36" height="30"/>
+<rect x="73" y="140" width="36" height="30"/>
+<rect x="109" y="140" width="36" height="30"/>
+<rect x="145" y="140" width="36" height="30"/>
+<rect x="181" y="140" width="36" height="30"/>
+<rect x="217" y="140" width="36" height="30"/>
+</g>
+<text x="91.0" y="70.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e293b">*</text>
+<text x="163.0" y="70.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e293b">*</text>
+<text x="163.0" y="130.0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#1e293b">*</text>
+</svg>

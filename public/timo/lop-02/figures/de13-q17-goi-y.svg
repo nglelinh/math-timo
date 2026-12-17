@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" width="320" height="190">
+  <rect width="320" height="190" fill="#ffffff"/>
+  <style>.lbl-b{font-family:Arial,sans-serif;font-size:12px;fill:#2563eb;font-weight:700}</style>
+  <line x1="220.2" y1="56.4" x2="179.1" y2="68.3" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="220.2" y1="138.4" x2="179.1" y2="150.3" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="220.2" y1="56.4" x2="220.2" y2="138.4" stroke="#64748b" stroke-width="1.4"/>
+  <line x1="179.1" y1="68.3" x2="120.9" y2="68.3" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="179.1" y1="150.3" x2="120.9" y2="150.3" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="179.1" y1="68.3" x2="179.1" y2="150.3" stroke="#64748b" stroke-width="1.4"/>
+  <line x1="120.9" y1="68.3" x2="79.8" y2="56.4" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="120.9" y1="150.3" x2="79.8" y2="138.4" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="120.9" y1="68.3" x2="120.9" y2="150.3" stroke="#64748b" stroke-width="1.4"/>
+  <line x1="79.8" y1="56.4" x2="79.8" y2="39.6" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="79.8" y1="138.4" x2="79.8" y2="121.6" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="79.8" y1="56.4" x2="79.8" y2="138.4" stroke="#64748b" stroke-width="1.4"/>
+  <line x1="79.8" y1="39.6" x2="120.9" y2="27.7" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="79.8" y1="121.6" x2="120.9" y2="109.7" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <line x1="79.8" y1="39.6" x2="79.8" y2="121.6" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <line x1="120.9" y1="27.7" x2="179.1" y2="27.7" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="120.9" y1="109.7" x2="179.1" y2="109.7" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <line x1="120.9" y1="27.7" x2="120.9" y2="109.7" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <line x1="179.1" y1="27.7" x2="220.2" y2="39.6" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="179.1" y1="109.7" x2="220.2" y2="121.6" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <line x1="179.1" y1="27.7" x2="179.1" y2="109.7" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <line x1="220.2" y1="39.6" x2="220.2" y2="56.4" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="220.2" y1="121.6" x2="220.2" y2="138.4" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="220.2" y1="39.6" x2="220.2" y2="121.6" stroke="#64748b" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="150" y="176" text-anchor="middle" class="lbl-b">24 cạnh → đáy 8 cạnh → 8 mặt bên + 2 đáy = 10 mặt</text>
+</svg>

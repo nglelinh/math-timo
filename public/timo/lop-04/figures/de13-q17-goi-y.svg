@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 175" width="300" height="175">
+  <rect width="300" height="175" fill="#ffffff" rx="6"/>
+  <rect x="65" y="25" width="170" height="95" fill="#dbeafe" fill-opacity="0.45" stroke="#1e293b" stroke-width="2"/>
+  <text x="150" y="78" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#1e293b">Diện tích = 180</text>
+  <text x="150" y="142" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#475569">Hai cạnh là số nguyên gần nhau nhất: 12 × 15</text>
+  <text x="150" y="162" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#dc2626">Chu vi nhỏ nhất = ?</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170" width="320" height="170">
+<rect width="320" height="170" fill="#ffffff" rx="6"/>
+<polygon points="222.0,85.0 213.7,116.0 191.0,138.7 160.0,147.0 129.0,138.7 106.3,116.0 98.0,85.0 106.3,54.0 129.0,31.3 160.0,23.0 191.0,31.3 213.7,54.0" fill="#f8fafc" stroke="#1e293b" stroke-width="1.6"/>
+<text x="160" y="89" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#475569">n = 12 (Tổng = 1800°)</text>
+</svg>
