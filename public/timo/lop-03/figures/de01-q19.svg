@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 140" width="220" height="140">
+  <!-- Front face -->
+  <polygon points="35,45 155,45 155,115 35,115" fill="#dbeafe" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Top face -->
+  <polygon points="35,45 65,20 185,20 155,45" fill="#eff6ff" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Right face -->
+  <polygon points="155,45 185,20 185,90 155,115" fill="#bfdbfe" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+</svg>

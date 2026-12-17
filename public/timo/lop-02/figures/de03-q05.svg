@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 175" width="560" height="175">
+  <defs>
+    <g id="otimes">
+      <circle cx="0" cy="0" r="6" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+      <line x1="-4.2" y1="-4.2" x2="4.2" y2="4.2" stroke="#1e293b" stroke-width="1.1"/>
+      <line x1="-4.2" y1="4.2" x2="4.2" y2="-4.2" stroke="#1e293b" stroke-width="1.1"/>
+    </g>
+  </defs>
+  <!-- 1st Group -->
+  <g transform="translate(20,68)">
+    <rect x="0" y="0" width="22" height="22" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+    <use href="#otimes" x="11" y="11"/>
+    <text x="11" y="88" font-family="serif" font-size="13" text-anchor="middle" fill="#1e293b">1st Group</text>
+  </g>
+  <!-- 2nd Group -->
+  <g transform="translate(80,46)">
+    <rect x="22" y="0" width="22" height="22" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+    <rect x="0" y="22" width="22" height="22" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+    <rect x="22" y="22" width="22" height="22" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+    <rect x="44" y="22" width="22" height="22" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+    <rect x="22" y="44" width="22" height="22" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+    <use href="#otimes" x="33" y="11"/><use href="#otimes" x="11" y="33"/><use href="#otimes" x="33" y="33"/><use href="#otimes" x="55" y="33"/><use href="#otimes" x="33" y="55"/>
+    <text x="33" y="110" font-family="serif" font-size="13" text-anchor="middle" fill="#1e293b">2nd Group</text>
+  </g>
+  <!-- 3rd Group -->
+  <g transform="translate(185,24)">
+    <rect x="44" y="0" width="22" height="66" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+    <rect x="0" y="44" width="110" height="22" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+    <rect x="44" y="44" width="22" height="66" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+    <line x1="22" y1="44" x2="22" y2="66" stroke="#1e293b" stroke-width="1.1"/>
+    <line x1="88" y1="44" x2="88" y2="66" stroke="#1e293b" stroke-width="1.1"/>
+    <line x1="44" y1="22" x2="66" y2="22" stroke="#1e293b" stroke-width="1.1"/>
+    <line x1="44" y1="88" x2="66" y2="88" stroke="#1e293b" stroke-width="1.1"/>
+    <use href="#otimes" x="55" y="11"/><use href="#otimes" x="11" y="55"/><use href="#otimes" x="55" y="55"/><use href="#otimes" x="99" y="55"/><use href="#otimes" x="55" y="99"/>
+    <text x="55" y="132" font-family="serif" font-size="13" text-anchor="middle" fill="#1e293b">3rd Group</text>
+  </g>
+  <!-- 4th Group -->
+  <g transform="translate(340,6)">
+    <rect x="66" y="0" width="22" height="132" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+    <rect x="0" y="66" width="154" height="22" fill="none" stroke="#1e293b" stroke-width="1.1"/>
+    <line x1="22" y1="66" x2="22" y2="88" stroke="#1e293b" stroke-width="1.1"/>
+    <line x1="44" y1="66" x2="44" y2="88" stroke="#1e293b" stroke-width="1.1"/>
+    <line x1="110" y1="66" x2="110" y2="88" stroke="#1e293b" stroke-width="1.1"/>
+    <line x1="132" y1="66" x2="132" y2="88" stroke="#1e293b" stroke-width="1.1"/>
+    <line x1="66" y1="22" x2="88" y2="22" stroke="#1e293b" stroke-width="1.1"/>
+    <line x1="66" y1="44" x2="88" y2="44" stroke="#1e293b" stroke-width="1.1"/>
+    <line x1="66" y1="110" x2="88" y2="110" stroke="#1e293b" stroke-width="1.1"/>
+    <use href="#otimes" x="77" y="11"/><use href="#otimes" x="77" y="33"/><use href="#otimes" x="77" y="121"/>
+    <use href="#otimes" x="11" y="77"/><use href="#otimes" x="55" y="77"/><use href="#otimes" x="77" y="77"/><use href="#otimes" x="99" y="77"/><use href="#otimes" x="143" y="77"/>
+    <text x="77" y="154" font-family="serif" font-size="13" text-anchor="middle" fill="#1e293b">4th Group</text>
+  </g>
+</svg>

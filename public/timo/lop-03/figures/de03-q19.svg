@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 150" width="260" height="150">
+  <!-- 3D cube stack: 5 rows deep (back-right to front-left), heights 1, 2, 3, 3, 2 -->
+  <g stroke="#1e293b" stroke-width="1.3" stroke-linejoin="round">
+    <!-- Helper: isometric-like oblique projection: dx=16, dy=-10 per depth step, size=28 -->
+    <!-- Back-most row (depth 4, height 2): x=0..4 -->
+    <polygon points="84,42 112,42 112,70 84,70" fill="#e2e8f0"/>
+    <polygon points="84,42 100,32 128,32 112,42" fill="#f8fafc"/>
+    <polygon points="112,42 128,32 128,60 112,70" fill="#cbd5e1"/>
+    <!-- Depth 3, height 3 -->
+    <polygon points="68,24 96,24 96,52 68,52" fill="#e2e8f0"/>
+    <polygon points="68,24 84,14 112,14 96,24" fill="#f8fafc"/>
+    <polygon points="96,24 112,14 112,42 96,52" fill="#cbd5e1"/>
+    <!-- Depth 2, height 3 -->
+    <polygon points="52,34 80,34 80,62 52,62" fill="#e2e8f0"/>
+    <polygon points="52,34 68,24 96,24 80,34" fill="#f8fafc"/>
+    <polygon points="80,34 96,24 96,52 80,62" fill="#cbd5e1"/>
+    <!-- Depth 1, height 2 -->
+    <polygon points="36,72 64,72 64,100 36,100" fill="#e2e8f0"/>
+    <polygon points="36,72 52,62 80,62 64,72" fill="#f8fafc"/>
+    <polygon points="64,72 80,62 80,90 64,100" fill="#cbd5e1"/>
+    <polygon points="92,72 120,72 120,100 92,100" fill="#e2e8f0"/>
+    <polygon points="92,72 108,62 136,62 120,72" fill="#f8fafc"/>
+    <polygon points="120,72 136,62 136,90 120,100" fill="#cbd5e1"/>
+    <!-- Front row (depth 0, height 1): 4 cubes -->
+    <polygon points="20,110 48,110 48,138 20,138" fill="#e2e8f0"/>
+    <polygon points="20,110 36,100 64,100 48,110" fill="#f8fafc"/>
+    <polygon points="48,110 76,110 76,138 48,138" fill="#e2e8f0"/>
+    <polygon points="48,110 64,100 92,100 76,110" fill="#f8fafc"/>
+    <polygon points="76,110 104,110 104,138 76,138" fill="#e2e8f0"/>
+    <polygon points="76,110 92,100 120,100 104,110" fill="#f8fafc"/>
+    <polygon points="104,110 132,110 132,138 104,138" fill="#e2e8f0"/>
+    <polygon points="104,110 120,100 148,100 132,110" fill="#f8fafc"/>
+    <polygon points="132,110 148,100 148,128 132,138" fill="#cbd5e1"/>
+    <!-- Right side depth stairs -->
+    <polygon points="148,100 164,90 164,118 148,128" fill="#cbd5e1"/>
+    <polygon points="164,90 180,80 180,108 164,118" fill="#cbd5e1"/>
+    <polygon points="180,80 196,70 196,98 180,108" fill="#cbd5e1"/>
+    <polygon points="196,70 212,60 212,88 196,98" fill="#cbd5e1"/>
+    <!-- Top faces on right side -->
+    <polygon points="120,100 136,90 164,90 148,100" fill="#f8fafc"/>
+    <polygon points="136,90 152,80 180,80 164,90" fill="#f8fafc"/>
+    <polygon points="152,80 168,70 196,70 180,80" fill="#f8fafc"/>
+    <polygon points="168,70 184,60 212,60 196,70" fill="#f8fafc"/>
+  </g>
+</svg>

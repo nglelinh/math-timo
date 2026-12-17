@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 140" width="280" height="140">
+  <!-- Scale: 1cm = 16px. Left square: 96x96 (x=60..156, y=22..118), Right square: 64x64 (x=156..220, y=54..118) -->
+  <rect x="60" y="22" width="96" height="96" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <rect x="156" y="54" width="64" height="64" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <!-- Shaded region: (60,118) -> (156,22) -> (156,54) -> (220,54) -> (60,118) -->
+  <polygon points="60,118 156,22 156,54 220,54" fill="#94a3b8" fill-opacity="0.7" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1e293b">
+    <text x="52" y="74" text-anchor="end">6 cm</text>
+    <text x="228" y="90" text-anchor="start">4 cm</text>
+  </g>
+</svg>

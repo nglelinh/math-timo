@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 140" width="220" height="140">
+  <rect width="220" height="140" fill="#ffffff"/>
+  <defs>
+    <g id="cube9">
+      <polygon points="0,0 28,0 28,28 0,28" fill="#f8fafc" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round"/>
+      <polygon points="0,0 11,-11 39,-11 28,0" fill="#e2e8f0" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round"/>
+      <polygon points="28,0 39,-11 39,17 28,28" fill="#cbd5e1" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <!-- Back layer -->
+  <use href="#cube9" x="48" y="82"/><use href="#cube9" x="76" y="82"/><use href="#cube9" x="104" y="82"/><use href="#cube9" x="132" y="82"/>
+  <use href="#cube9" x="48" y="54"/>
+  <!-- Front layer -->
+  <use href="#cube9" x="37" y="93"/><use href="#cube9" x="65" y="93"/><use href="#cube9" x="93" y="93"/><use href="#cube9" x="121" y="93"/>
+</svg>

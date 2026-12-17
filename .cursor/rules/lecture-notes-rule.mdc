@@ -1,0 +1,19 @@
+---
+alwaysApply: true
+---
+
+Viết bài giảng cho khoá tự học song ngữ Việt – Anh dành cho sinh viên đại học Việt Nam. Đọc `PLAN.md` và `AGENTS.md` trước khi viết.
+
+Văn phong: tiếng Việt tự nhiên, trực tiếp, đúng thuật ngữ; không văn hoa, không quảng cáo. Bản tiếng Anh dịch sát nghĩa, cùng cấu trúc.
+
+Mỗi bài: mục tiêu học tập, động lực ngắn, kiến thức cần nhớ, định nghĩa, định lý, chứng minh, ví dụ tính tay từng bước (số liệu đã kiểm tra bằng Python/SymPy), Minh hoạ, video ngắn (nếu có), bài tập có đáp án trong `<details>`, tóm tắt.
+
+Quy ước:
+- Tệp `contents/{vi,en}/chapterCC/_posts/YYYY-MM-DD-CC_LL_Ten_Bai.md`; front matter có `chapter: 'CC'`, `order`, `lang`, `categories: [chapterCC]`, `lesson_type`, `excerpt`. Bản vi và en cùng `chapter` và `order`.
+- Tiêu đề mục `##`, `###` không gõ số: layout tự đánh số 1., 1.1 (không kèm số bài).
+- Định nghĩa, định lý, bổ đề, chứng minh trong `<div class="textbook-definition|textbook-theorem|textbook-lemma|textbook-proof" markdown="1">`, dòng đầu là nhãn in đậm; chứng minh tự kết thúc bằng ∎.
+- Công thức `$...$` (inline) và `$$...$$` (hiển thị). Không dùng `|` trần trong bảng markdown: dùng `\lvert`, `\rvert`, `\mid`.
+- Công cụ tương tác gọi là "Minh hoạ", nhúng bằng `{% include interactive-frame.html %}`; reel nhúng bằng `{% include reel.html %}`.
+- Không đưa dữ liệu sinh viên vào kho.
+
+Xem bài mẫu `contents/vi/chapter00/_posts/` để chép cú pháp từng khối.

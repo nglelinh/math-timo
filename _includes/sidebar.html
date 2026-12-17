@@ -1,0 +1,70 @@
+<!-- Target for toggling the sidebar `.sidebar-checkbox` is for regular
+     styles, `#sidebar-checkbox` for behavior. -->
+<input type="checkbox" class="sidebar-checkbox" id="sidebar-checkbox">
+
+{% comment %}
+  Chapters come from chapter index pages (layout: page, `chapter`, `lang`).
+  Lessons come from posts with the same `lang` and `chapter`, sorted by `order`
+  (date only breaks ties). Chapter numbers may be "01" (pages) or 1 (posts): compare with `plus: 0`.
+  Optional grouping into parts: _data/course_parts.yml (see the comment in that file).
+{% endcomment %}
+{% assign current_lang = page.lang | default: site.default_lang %}
+{% comment %} Indexes are precomputed once per build by _plugins/site_indexes.rb; fall back to the full scan if absent. {% endcomment %}
+{% assign chapter_pages = site.data.chapter_pages_by_lang[current_lang] %}
+{% unless chapter_pages %}{% assign chapter_pages = site.pages | where: "lang", current_lang | where: "layout", "page" | sort: "chapter" %}{% endunless %}
+{% assign lang_posts = site.data.lang_posts_by_lang[current_lang] %}
+{% unless lang_posts %}{% assign lang_posts = site.posts | where: "lang", current_lang %}{% endunless %}
+{% assign page_chapter_key = "" %}
+{% if page.chapter %}{% assign page_chapter_key = page.chapter | plus: 0 | append: "" %}{% endif %}
+
+<!-- Toggleable sidebar -->
+<div class="sidebar" id="sidebar">
+  <div class="sidebar-close-row"><label for="sidebar-checkbox" class="sidebar-close" role="button" tabindex="0" title="{% if page.lang == 'en' %}Close menu{% else %}Đóng menu{% endif %}" aria-label="{% if page.lang == 'en' %}Close menu{% else %}Đóng menu{% endif %}"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13"/></svg></label></div>
+  <div class="sidebar-item">
+    <p>{% if page.lang %}{{ site.t[page.lang].description }}{% else %}{{ site.description }}{% endif %}</p>
+  </div>
+
+  <nav class="sidebar-nav" aria-label="{% t chapters %}">
+    <a class="sidebar-nav-item{% if page.title == 'Home' %} active{% endif %}" href="{{ '/' | absolute_url }}">
+      <span class="sidebar-nav-label">{% t home %}</span>
+    </a>
+
+    <div class="sidebar-section">
+      <h4 class="sidebar-section-heading">{% t chapters %}</h4>
+
+      {% assign chapters_cache = site.data.chapter_sidebar_html[current_lang] %}
+      {% if page_chapter_key == "" and chapters_cache %}{{ chapters_cache }}{% else %}{% include sidebar-chapters.html %}{% endif %}
+    </div>
+
+
+    {% if site.data.timo_grades.grades.size > 0 %}
+    <div class="sidebar-section sidebar-section-thtt">
+      <h4 class="sidebar-section-heading">{% if current_lang == 'en' %}Epsilon Magazine{% else %}Đề thi Toán TIMO{% endif %}</h4>
+      <a class="sidebar-nav-item{% if page.url == '/timo/' %} active{% endif %}" href="{{ '/timo/' | relative_url }}">
+        <span class="sidebar-nav-label">{% if current_lang == 'en' %}All issues{% else %}Tất cả các số{% endif %}</span>
+      </a>
+      {% assign timo_all = site.data.timo_sidebar.all %}
+      {% assign page_timo_key = page.grade_slug | append: "" %}
+      {% assign timo_pos = site.data.timo_sidebar.offsets[page_timo_key] %}
+      {% if timo_all == nil %}
+        {% for grade in site.data.timo_grades.grades %}
+          {% assign grade_key = grade.slug | append: "" %}
+          {% assign in_grade = false %}
+          {% if page.url contains '/timo/' and page_timo_key == grade_key %}{% assign in_grade = true %}{% endif %}
+          {% include sidebar-timo-grade.html grade=grade in_grade=in_grade %}
+        {% endfor %}
+      {% elsif page.url contains '/timo/' and timo_pos %}
+        {% assign timo_grade = site.data.timo_grades_by_grade[page_timo_key] %}
+        {% assign timo_end = timo_pos[0] | plus: timo_pos[1] %}
+        {{ timo_all | slice: 0, timo_pos[0] }}{% include sidebar-timo-grade.html grade=timo_grade in_grade=true %}{{ timo_all | slice: timo_end, 1000000000 }}
+      {% else %}
+        {{ timo_all }}
+      {% endif %}
+    </div>
+    {% endif %}
+  </nav>
+
+  <div class="sidebar-item">
+    <p>&copy; {{ site.time | date: '%Y' }} {{ site.title }}</p>
+  </div>
+</div>

@@ -1,0 +1,61 @@
+# Jekyll build output
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Ruby / Bundler
+.bundle/
+vendor/
+Gemfile.lock
+
+# ── Private data: NEVER commit ──────────────────────────────────────
+# Grades, attendance, student codes, class lists. Keep them in a
+# year folder (e.g. 2026/) or private/ — both are ignored here.
+/20[0-9][0-9]/
+private/
+*.xlsx
+*.xls
+
+# ── Large or generated media ────────────────────────────────────────
+# Raw recordings and render output. Final compressed reels go in
+# public/videos/reels/ and ARE committed.
+/media/
+manim/**/media/
+manim/reels/_parts/
+__pycache__/
+*.pyc
+
+# Explainers (Svelte/Vite) tooling; built bundles go in public/js/
+explainers/node_modules/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Notes and drafts that are not part of the course
+.obsidian/
+material/
+materials/
+.sisyphus/
+tmp/
+temp/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Logs and secrets
+*.log
+.env
+.env.*
+*.env
+.dev.vars
+.wrangler/

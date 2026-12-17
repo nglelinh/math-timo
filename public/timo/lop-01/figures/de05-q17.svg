@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" width="220" height="170">
+  <rect width="220" height="170" fill="#ffffff"/>
+  <defs>
+    <g id="cube5">
+      <polygon points="0,0 32,0 32,32 0,32" fill="#f8fafc" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round"/>
+      <polygon points="0,0 12,-12 44,-12 32,0" fill="#e2e8f0" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round"/>
+      <polygon points="32,0 44,-12 44,20 32,32" fill="#cbd5e1" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <!-- Back row -->
+  <use href="#cube5" x="62" y="102"/><use href="#cube5" x="94" y="102"/><use href="#cube5" x="126" y="102"/>
+  <use href="#cube5" x="62" y="70"/><use href="#cube5" x="126" y="70"/>
+  <use href="#cube5" x="62" y="38"/><use href="#cube5" x="126" y="38"/>
+  <!-- Front row -->
+  <use href="#cube5" x="50" y="114"/><use href="#cube5" x="82" y="114"/><use href="#cube5" x="114" y="114"/>
+  <use href="#cube5" x="50" y="82"/><use href="#cube5" x="82" y="82"/><use href="#cube5" x="114" y="82"/>
+</svg>

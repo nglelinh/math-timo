@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" width="320" height="180">
+  <!-- Right view shows 3x3 = 9 squares -->
+  <g stroke="#1e293b" stroke-width="1.4" stroke-linejoin="round">
+    <!-- Left front tower 3 high -->
+    <rect x="40" y="120" width="35" height="35" fill="#f8fafc"/>
+    <rect x="40" y="85" width="35" height="35" fill="#f8fafc"/>
+    <rect x="40" y="50" width="35" height="35" fill="#f8fafc"/>
+    <polygon points="40,50 60,35 95,35 75,50" fill="#f1f5f9"/>
+    <polygon points="75,50 95,35 95,70 75,85" fill="#cbd5e1"/>
+    <polygon points="75,85 95,70 95,105 75,120" fill="#cbd5e1"/>
+    <polygon points="75,120 95,105 95,140 75,155" fill="#cbd5e1"/>
+    <!-- Middle blocks -->
+    <rect x="75" y="120" width="35" height="35" fill="#f8fafc"/>
+    <rect x="110" y="120" width="35" height="35" fill="#f8fafc"/>
+    <polygon points="110,120 130,105 165,105 145,120" fill="#f1f5f9"/>
+    <rect x="145" y="120" width="35" height="35" fill="#f8fafc"/>
+    <polygon points="145,120 165,105 200,105 180,120" fill="#f1f5f9"/>
+    <polygon points="180,120 200,105 200,140 180,155" fill="#cbd5e1"/>
+    <!-- Back-right 3 high -->
+    <rect x="180" y="85" width="35" height="35" fill="#f8fafc"/>
+    <rect x="180" y="50" width="35" height="35" fill="#f8fafc"/>
+    <polygon points="180,50 200,35 235,35 215,50" fill="#f1f5f9"/>
+    <polygon points="215,50 235,35 235,70 215,85" fill="#cbd5e1"/>
+    <polygon points="215,85 235,70 235,105 215,120" fill="#cbd5e1"/>
+    <!-- Front-right extensions -->
+    <rect x="180" y="120" width="35" height="35" fill="#f8fafc"/>
+    <polygon points="215,120 235,105 235,140 215,155" fill="#cbd5e1"/>
+    <polygon points="180,120 200,105 235,105 215,120" fill="#f1f5f9"/>
+  </g>
+</svg>

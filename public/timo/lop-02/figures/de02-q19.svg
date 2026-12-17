@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 150" width="160" height="150">
+  <g transform="translate(26,15)" stroke="#1e293b" stroke-width="2" fill="none">
+    <line x1="36" y1="0" x2="72" y2="0"/>
+    <line x1="0" y1="36" x2="108" y2="36"/>
+    <line x1="0" y1="72" x2="108" y2="72"/>
+    <line x1="36" y1="108" x2="72" y2="108"/>
+    <line x1="0" y1="36" x2="0" y2="72"/>
+    <line x1="36" y1="0" x2="36" y2="108"/>
+    <line x1="72" y1="0" x2="72" y2="108"/>
+    <line x1="108" y1="36" x2="108" y2="72"/>
+    <!-- Dots at vertices -->
+    <g fill="#1e293b" stroke="none">
+      <circle cx="36" cy="0" r="3"/><circle cx="72" cy="0" r="3"/>
+      <circle cx="0" cy="36" r="3"/><circle cx="36" cy="36" r="3"/><circle cx="72" cy="36" r="3"/><circle cx="108" cy="36" r="3"/>
+      <circle cx="0" cy="72" r="3"/><circle cx="36" cy="72" r="3"/><circle cx="72" cy="72" r="3"/><circle cx="108" cy="72" r="3"/>
+      <circle cx="36" cy="108" r="3"/><circle cx="72" cy="108" r="3"/>
+    </g>
+  </g>
+</svg>

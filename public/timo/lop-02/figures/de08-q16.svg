@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 100" width="220" height="100">
+  <g transform="translate(20,14)" fill="none" stroke="#1e293b" stroke-width="1.3">
+    <!-- Row 1: cols 0..4 (5 cells) -->
+    <rect x="0" y="0" width="36" height="36"/><rect x="36" y="0" width="36" height="36"/><rect x="72" y="0" width="36" height="36"/><rect x="108" y="0" width="36" height="36"/><rect x="144" y="0" width="36" height="36"/>
+    <!-- Row 2: cols 0..3 (4 cells) -->
+    <rect x="0" y="36" width="36" height="36"/><rect x="36" y="36" width="36" height="36"/><rect x="72" y="36" width="36" height="36"/><rect x="108" y="36" width="36" height="36"/>
+  </g>
+</svg>

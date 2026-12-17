@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" width="200" height="150">
+  <g stroke="#1e293b" stroke-width="1.4" stroke-linejoin="round">
+    <!-- Back stack (height 3, right-back) -->
+    <polygon points="80,25 110,25 110,55 80,55" fill="#e2e8f0"/>
+    <polygon points="80,25 96,14 126,14 110,25" fill="#f8fafc"/>
+    <polygon points="110,25 126,14 126,44 110,55" fill="#cbd5e1"/>
+    <!-- Middle-back -->
+    <polygon points="80,55 110,55 110,85 80,85" fill="#e2e8f0"/>
+    <polygon points="110,55 126,44 126,74 110,85" fill="#cbd5e1"/>
+    <!-- Middle-front-left (height 2) -->
+    <polygon points="50,66 80,66 80,96 50,96" fill="#e2e8f0"/>
+    <polygon points="50,66 66,55 96,55 80,66" fill="#f8fafc"/>
+    <polygon points="80,66 96,55 96,85 80,96" fill="#cbd5e1"/>
+    <!-- Front-left (height 1) -->
+    <polygon points="34,107 64,107 64,137 34,137" fill="#e2e8f0"/>
+    <polygon points="34,107 50,96 80,96 64,107" fill="#f8fafc"/>
+    <!-- Front-center (height 1) -->
+    <polygon points="64,107 94,107 94,137 64,137" fill="#e2e8f0"/>
+    <polygon points="64,107 80,96 110,96 94,107" fill="#f8fafc"/>
+    <polygon points="94,107 110,96 110,126 94,137" fill="#cbd5e1"/>
+    <!-- Right-back (height 1) -->
+    <polygon points="110,96 140,96 140,126 110,126" fill="#e2e8f0"/>
+    <polygon points="110,96 126,85 156,85 140,96" fill="#f8fafc"/>
+    <polygon points="140,96 156,85 156,115 140,126" fill="#cbd5e1"/>
+    <!-- Right-mid (height 2) -->
+    <polygon points="110,66 140,66 140,96 110,96" fill="#e2e8f0"/>
+    <polygon points="110,66 126,55 156,55 140,66" fill="#f8fafc"/>
+    <polygon points="140,66 156,55 156,85 140,96" fill="#cbd5e1"/>
+  </g>
+</svg>

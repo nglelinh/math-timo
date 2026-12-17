@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 150" width="260" height="150">
+  <rect width="260" height="150" fill="#ffffff"/>
+  <defs>
+    <g id="cube3">
+      <polygon points="0,0 36,0 36,36 0,36" fill="#f8fafc" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round"/>
+      <polygon points="0,0 14,-14 50,-14 36,0" fill="#e2e8f0" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round"/>
+      <polygon points="36,0 50,-14 50,22 36,36" fill="#cbd5e1" stroke="#1f2937" stroke-width="1.8" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <!-- Back-top cubes (behind col 2 and col 4) -->
+  <use href="#cube3" x="90" y="48"/>
+  <use href="#cube3" x="162" y="48"/>
+  <!-- Front row of 4 cubes -->
+  <use href="#cube3" x="40" y="98"/>
+  <use href="#cube3" x="76" y="98"/>
+  <use href="#cube3" x="112" y="98"/>
+  <use href="#cube3" x="148" y="98"/>
+</svg>

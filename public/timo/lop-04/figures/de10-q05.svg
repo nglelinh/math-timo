@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 120" width="360" height="120">
+  <g fill="#64748b" stroke="#475569" stroke-width="1">
+    <!-- 1st Group: 1 circle -->
+    <circle cx="45" cy="52" r="10"/>
+    <!-- 2nd Group: 3 circles -->
+    <circle cx="135" cy="40" r="10"/>
+    <circle cx="123" cy="60" r="10"/>
+    <circle cx="147" cy="60" r="10"/>
+    <!-- 3rd Group: 6 circles -->
+    <circle cx="255" cy="24" r="10"/>
+    <circle cx="243" cy="44" r="10"/>
+    <circle cx="267" cy="44" r="10"/>
+    <circle cx="231" cy="64" r="10"/>
+    <circle cx="255" cy="64" r="10"/>
+    <circle cx="279" cy="64" r="10"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">
+    <text x="45" y="98">1st Group</text>
+    <text x="135" y="98">2nd Group</text>
+    <text x="255" y="98">3rd Group</text>
+  </g>
+</svg>

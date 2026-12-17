@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">
+  <rect width="220" height="220" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="2" fill="none">
+    <!-- Center 3x3 -->
+    <rect x="65" y="65" width="30" height="30"/><rect x="95" y="65" width="30" height="30"/><rect x="125" y="65" width="30" height="30"/>
+    <rect x="65" y="95" width="30" height="30"/><rect x="95" y="95" width="30" height="30"/><rect x="125" y="95" width="30" height="30"/>
+    <rect x="65" y="125" width="30" height="30"/><rect x="95" y="125" width="30" height="30"/><rect x="125" y="125" width="30" height="30"/>
+    <!-- 4 arms -->
+    <rect x="95" y="35" width="30" height="30"/>
+    <rect x="95" y="155" width="30" height="30"/>
+    <rect x="35" y="95" width="30" height="30"/>
+    <rect x="155" y="95" width="30" height="30"/>
+  </g>
+</svg>

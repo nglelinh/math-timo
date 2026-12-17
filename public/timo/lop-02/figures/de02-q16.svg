@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 160" width="180" height="160">
+  <g fill="none" stroke="#1e293b" stroke-width="1.4" transform="translate(26,16)">
+    <!-- Row 1: cols 0,1,2,3 -->
+    <rect x="0" y="0" width="32" height="32"/><rect x="32" y="0" width="32" height="32"/>
+    <rect x="64" y="0" width="32" height="32"/><rect x="96" y="0" width="32" height="32"/>
+    <!-- Row 2: col 0, col 3 -->
+    <rect x="0" y="32" width="32" height="32"/><rect x="96" y="32" width="32" height="32"/>
+    <!-- Row 3: col 0, col 2 -->
+    <rect x="0" y="64" width="32" height="32"/><rect x="64" y="64" width="32" height="32"/>
+    <!-- Row 4: col 1, col 2 -->
+    <rect x="32" y="96" width="32" height="32"/><rect x="64" y="96" width="32" height="32"/>
+  </g>
+</svg>

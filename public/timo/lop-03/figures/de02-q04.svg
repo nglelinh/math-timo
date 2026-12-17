@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 170" width="560" height="170">
+  <defs>
+    <g id="arr-up"><circle cx="0" cy="0" r="8" fill="#1e293b"/><path d="M0,4 L0,-4 M-3,-1 L0,-4 L3,-1" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="arr-down"><circle cx="0" cy="0" r="8" fill="#1e293b"/><path d="M0,-4 L0,4 M-3,1 L0,4 L3,1" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="arr-right"><circle cx="0" cy="0" r="8" fill="#1e293b"/><path d="M-4,0 L4,0 M1,-3 L4,0 L1,3" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="arr-left"><circle cx="0" cy="0" r="8" fill="#1e293b"/><path d="M4,0 L-4,0 M-1,-3 L-4,0 L-1,3" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+  </defs>
+  <!-- Group 1: 2x2 -->
+  <g transform="translate(15,52)">
+    <rect x="0" y="0" width="56" height="56" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+    <line x1="28" y1="0" x2="28" y2="56" stroke="#94a3b8"/><line x1="0" y1="28" x2="56" y2="28" stroke="#94a3b8"/>
+    <use href="#arr-up" x="14" y="14"/><use href="#arr-down" x="42" y="14"/>
+    <use href="#arr-up" x="14" y="42"/><use href="#arr-down" x="42" y="42"/>
+  </g>
+  <!-- Group 2: 3x3 -->
+  <g transform="translate(90,38)">
+    <rect x="0" y="0" width="84" height="84" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+    <line x1="28" y1="0" x2="28" y2="84" stroke="#94a3b8"/><line x1="56" y1="0" x2="56" y2="84" stroke="#94a3b8"/>
+    <line x1="0" y1="28" x2="84" y2="28" stroke="#94a3b8"/><line x1="0" y1="56" x2="84" y2="56" stroke="#94a3b8"/>
+    <use href="#arr-up" x="14" y="14"/><use href="#arr-right" x="42" y="14"/><use href="#arr-down" x="70" y="14"/>
+    <use href="#arr-up" x="14" y="42"/><use href="#arr-left" x="42" y="42"/><use href="#arr-down" x="70" y="42"/>
+    <use href="#arr-up" x="14" y="70"/><use href="#arr-right" x="42" y="70"/><use href="#arr-down" x="70" y="70"/>
+  </g>
+  <!-- Group 3: 4x4 -->
+  <g transform="translate(195,24)">
+    <rect x="0" y="0" width="112" height="112" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+    <line x1="28" y1="0" x2="28" y2="112" stroke="#94a3b8"/><line x1="56" y1="0" x2="56" y2="112" stroke="#94a3b8"/><line x1="84" y1="0" x2="84" y2="112" stroke="#94a3b8"/>
+    <line x1="0" y1="28" x2="112" y2="28" stroke="#94a3b8"/><line x1="0" y1="56" x2="112" y2="56" stroke="#94a3b8"/><line x1="0" y1="84" x2="112" y2="84" stroke="#94a3b8"/>
+    <use href="#arr-up" x="14" y="14"/><use href="#arr-right" x="42" y="14"/><use href="#arr-right" x="70" y="14"/><use href="#arr-down" x="98" y="14"/>
+    <use href="#arr-up" x="14" y="42"/><use href="#arr-left" x="42" y="42"/><use href="#arr-left" x="70" y="42"/><use href="#arr-down" x="98" y="42"/>
+    <use href="#arr-up" x="14" y="70"/><use href="#arr-right" x="42" y="70"/><use href="#arr-right" x="70" y="70"/><use href="#arr-down" x="98" y="70"/>
+    <use href="#arr-up" x="14" y="98"/><use href="#arr-left" x="42" y="98"/><use href="#arr-left" x="70" y="98"/><use href="#arr-down" x="98" y="98"/>
+  </g>
+  <!-- Group 4: 5x5 -->
+  <g transform="translate(330,10)">
+    <rect x="0" y="0" width="140" height="140" fill="none" stroke="#1e293b" stroke-width="1.2"/>
+    <line x1="28" y1="0" x2="28" y2="140" stroke="#94a3b8"/><line x1="56" y1="0" x2="56" y2="140" stroke="#94a3b8"/><line x1="84" y1="0" x2="84" y2="140" stroke="#94a3b8"/><line x1="112" y1="0" x2="112" y2="140" stroke="#94a3b8"/>
+    <line x1="0" y1="28" x2="140" y2="28" stroke="#94a3b8"/><line x1="0" y1="56" x2="140" y2="56" stroke="#94a3b8"/><line x1="0" y1="84" x2="140" y2="84" stroke="#94a3b8"/><line x1="0" y1="112" x2="140" y2="112" stroke="#94a3b8"/>
+    <use href="#arr-up" x="14" y="14"/><use href="#arr-right" x="42" y="14"/><use href="#arr-right" x="70" y="14"/><use href="#arr-right" x="98" y="14"/><use href="#arr-down" x="126" y="14"/>
+    <use href="#arr-up" x="14" y="42"/><use href="#arr-left" x="42" y="42"/><use href="#arr-left" x="70" y="42"/><use href="#arr-left" x="98" y="42"/><use href="#arr-down" x="126" y="42"/>
+    <use href="#arr-up" x="14" y="70"/><use href="#arr-right" x="42" y="70"/><use href="#arr-right" x="70" y="70"/><use href="#arr-right" x="98" y="70"/><use href="#arr-down" x="126" y="70"/>
+    <use href="#arr-up" x="14" y="98"/><use href="#arr-left" x="42" y="98"/><use href="#arr-left" x="70" y="98"/><use href="#arr-left" x="98" y="98"/><use href="#arr-down" x="126" y="98"/>
+    <use href="#arr-up" x="14" y="126"/><use href="#arr-right" x="42" y="126"/><use href="#arr-right" x="70" y="126"/><use href="#arr-right" x="98" y="126"/><use href="#arr-down" x="126" y="126"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 44" width="320" height="44">
+  <defs>
+    <polygon id="star21" points="0,-12 3.5,-4 12,-4 5,1.5 7.5,10 0,5 -7.5,10 -5,1.5 -12,-4 -3.5,-4" fill="#1e293b"/>
+  </defs>
+  <use href="#star21" x="25" y="22"/>
+  <use href="#star21" x="58" y="22"/>
+  <use href="#star21" x="91" y="22"/>
+  <use href="#star21" x="124" y="22"/>
+  <use href="#star21" x="157" y="22"/>
+  <use href="#star21" x="190" y="22"/>
+  <use href="#star21" x="223" y="22"/>
+  <use href="#star21" x="256" y="22"/>
+  <use href="#star21" x="289" y="22"/>
+</svg>

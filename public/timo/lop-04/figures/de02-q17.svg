@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190">
+  <!-- Helper isometric cube: dx=26, dy=15, dz=30 -->
+  <g stroke="#1e293b" stroke-width="1.3" stroke-linejoin="round">
+    <!-- Cube (0,0,0) back-left bottom -->
+    <polygon points="75,65 101,50 127,65 101,80" fill="#f1f5f9"/>
+    <polygon points="75,65 101,80 101,110 75,95" fill="#e2e8f0"/>
+    <polygon points="101,80 127,65 127,95 101,110" fill="#cbd5e1"/>
+    <!-- Cube (1,0,0) back-mid -->
+    <polygon points="101,50 127,35 153,50 127,65" fill="#f1f5f9"/>
+    <polygon points="127,65 153,50 153,80 127,95" fill="#cbd5e1"/>
+    <!-- Cube (2,0,0) back-right -->
+    <polygon points="127,65 153,50 179,65 153,80" fill="#f1f5f9"/>
+    <polygon points="153,80 179,65 179,95 153,110" fill="#cbd5e1"/>
+    <polygon points="127,65 153,80 153,110 127,95" fill="#e2e8f0"/>
+    <!-- Cube (0,0,1) back-left top -->
+    <polygon points="75,35 101,20 127,35 101,50" fill="#f8fafc"/>
+    <polygon points="75,35 101,50 101,80 75,65" fill="#e2e8f0"/>
+    <polygon points="101,50 127,35 127,65 101,80" fill="#cbd5e1"/>
+    <!-- Cube (0,1,0) mid-left -->
+    <polygon points="49,80 75,65 101,80 75,95" fill="#f8fafc"/>
+    <polygon points="49,80 75,95 75,125 49,110" fill="#e2e8f0"/>
+    <polygon points="75,95 101,80 101,110 75,125" fill="#cbd5e1"/>
+    <!-- Cube (0,2,0) front-left -->
+    <polygon points="49,110 75,95 101,110 75,125" fill="#f8fafc"/>
+    <polygon points="49,110 75,125 75,155 49,140" fill="#e2e8f0"/>
+    <polygon points="75,125 101,110 101,140 75,155" fill="#cbd5e1"/>
+    <!-- Cube (1,2,0) front-right -->
+    <polygon points="75,125 101,110 127,125 101,140" fill="#f8fafc"/>
+    <polygon points="75,125 101,140 101,170 75,155" fill="#e2e8f0"/>
+    <polygon points="101,140 127,125 127,155 101,170" fill="#cbd5e1"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+{% comment %}
+  "Minh hoạ": a standalone interactive HTML page shown in an iframe.
+  Usage: {% include interactive-frame.html path="interactives/chapter00/sample.html" title="..." description="..." height="480px" %}
+  path is relative to the site root. description and height (default 560px) are optional.
+  Keep each page self-contained (no polyfill.io or other third-party loaders).
+{% endcomment %}
+{% assign frame_lang = page.lang | default: site.default_lang %}
+<div class="interactive-frame">
+  <div class="interactive-frame-head">
+    <div class="interactive-frame-title">{{ include.title }}</div>
+    {% if include.description %}<div class="interactive-frame-desc">{{ include.description }}</div>{% endif %}
+  </div>
+  <iframe src="{{ '/' | append: include.path | relative_url }}" title="{{ include.title | escape }}" loading="lazy" style="height: {{ include.height | default: '560px' }};"></iframe>
+  <div class="interactive-frame-foot">
+    <a href="{{ '/' | append: include.path | relative_url }}" target="_blank" rel="noopener noreferrer">{{ site.t[frame_lang].open_interactive }}</a>
+  </div>
+</div>

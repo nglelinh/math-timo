@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160">
+  <rect width="240" height="160" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="3" fill="none">
+    <!-- Left column (3 squares) -->
+    <rect x="45" y="20" width="40" height="40"/>
+    <rect x="45" y="60" width="40" height="40"/>
+    <rect x="45" y="100" width="40" height="40"/>
+    <!-- Middle square -->
+    <rect x="85" y="60" width="70" height="40"/>
+    <!-- Right column (3 squares) -->
+    <rect x="155" y="20" width="40" height="40"/>
+    <rect x="155" y="60" width="40" height="40"/>
+    <rect x="155" y="100" width="40" height="40"/>
+  </g>
+</svg>

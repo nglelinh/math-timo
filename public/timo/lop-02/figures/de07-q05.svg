@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 185" width="600" height="185">
+  <defs>
+    <g id="k7">
+      <line x1="-4" y1="-4" x2="4" y2="4" stroke="#1e293b" stroke-width="1"/>
+      <line x1="-4" y1="4" x2="4" y2="-4" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="0" cy="-4.5" r="0.9" fill="#1e293b"/><circle cx="0" cy="4.5" r="0.9" fill="#1e293b"/>
+      <circle cx="-4.5" cy="0" r="0.9" fill="#1e293b"/><circle cx="4.5" cy="0" r="0.9" fill="#1e293b"/>
+    </g>
+    <g id="cell7">
+      <rect x="-10" y="-10" width="20" height="20" fill="#ffffff" stroke="#1e293b" stroke-width="0.9"/>
+      <use href="#k7" x="0" y="0"/>
+    </g>
+  </defs>
+  <!-- Group 1 -->
+  <g transform="translate(30,78)">
+    <use href="#cell7" x="0" y="0"/>
+    <text x="0" y="92" font-family="serif" font-size="12" text-anchor="middle" fill="#1e293b">1st Group</text>
+  </g>
+  <!-- Group 2 -->
+  <g transform="translate(105,78)">
+    <use href="#cell7" x="0" y="-20"/><use href="#cell7" x="-20" y="0"/><use href="#cell7" x="20" y="0"/><use href="#cell7" x="0" y="20"/>
+    <text x="0" y="92" font-family="serif" font-size="12" text-anchor="middle" fill="#1e293b">2nd Group</text>
+  </g>
+  <!-- Group 3 -->
+  <g transform="translate(220,78)">
+    <use href="#cell7" x="0" y="-40"/>
+    <use href="#cell7" x="-20" y="-20"/><use href="#cell7" x="20" y="-20"/>
+    <use href="#cell7" x="-40" y="0"/><use href="#cell7" x="0" y="0"/><use href="#cell7" x="40" y="0"/>
+    <use href="#cell7" x="-20" y="20"/><use href="#cell7" x="20" y="20"/>
+    <use href="#cell7" x="0" y="40"/>
+    <text x="0" y="92" font-family="serif" font-size="12" text-anchor="middle" fill="#1e293b">3rd Group</text>
+  </g>
+  <!-- Group 4 -->
+  <g transform="translate(380,78)">
+    <use href="#cell7" x="0" y="-60"/>
+    <use href="#cell7" x="-20" y="-40"/><use href="#cell7" x="20" y="-40"/>
+    <use href="#cell7" x="-40" y="-20"/><use href="#cell7" x="0" y="-20"/><use href="#cell7" x="40" y="-20"/>
+    <use href="#cell7" x="-60" y="0"/><use href="#cell7" x="-20" y="0"/><use href="#cell7" x="20" y="0"/><use href="#cell7" x="60" y="0"/>
+    <use href="#cell7" x="-40" y="20"/><use href="#cell7" x="0" y="20"/><use href="#cell7" x="40" y="20"/>
+    <use href="#cell7" x="-20" y="40"/><use href="#cell7" x="20" y="40"/>
+    <use href="#cell7" x="0" y="60"/>
+    <text x="0" y="92" font-family="serif" font-size="12" text-anchor="middle" fill="#1e293b">4th Group</text>
+  </g>
+</svg>

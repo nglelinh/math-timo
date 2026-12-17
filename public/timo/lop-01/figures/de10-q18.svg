@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 155" width="180" height="155">
+  <rect width="180" height="155" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="1.6" fill="none" stroke-linejoin="round">
+    <!-- Outer triangle -->
+    <polygon points="90,15 24,132 156,132"/>
+    <!-- Horizontal lines -->
+    <line x1="68" y1="54" x2="112" y2="54"/>
+    <line x1="46" y1="93" x2="134" y2="93"/>
+    <!-- Left-slanted lines -->
+    <line x1="68" y1="54" x2="112" y2="132"/>
+    <line x1="46" y1="93" x2="68" y2="132"/>
+    <!-- Right-slanted lines -->
+    <line x1="112" y1="54" x2="68" y2="132"/>
+    <line x1="134" y1="93" x2="112" y2="132"/>
+  </g>
+</svg>

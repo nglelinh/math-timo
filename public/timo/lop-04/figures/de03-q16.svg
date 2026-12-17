@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <g fill="none" stroke="#1e293b" stroke-width="2">
+    <!-- Left column (3 cells) -->
+    <rect x="15" y="15" width="50" height="50"/>
+    <rect x="15" y="65" width="50" height="50"/>
+    <rect x="15" y="115" width="50" height="50"/>
+    <!-- Middle column (2 cells: row 2 and 3) -->
+    <rect x="65" y="65" width="50" height="50"/>
+    <rect x="65" y="115" width="50" height="50"/>
+    <!-- Right column (3 cells) -->
+    <rect x="115" y="15" width="50" height="50"/>
+    <rect x="115" y="65" width="50" height="50"/>
+    <rect x="115" y="115" width="50" height="50"/>
+  </g>
+</svg>

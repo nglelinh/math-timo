@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 165" width="340" height="165">
+  <g fill="none" stroke="#1e293b" stroke-width="1.8">
+    <rect x="65" y="25" width="210" height="100"/>
+    <line x1="135" y1="25" x2="135" y2="125"/>
+    <line x1="205" y1="25" x2="205" y2="125"/>
+    <line x1="65" y1="75" x2="275" y2="75"/>
+    <!-- Up arrow -->
+    <line x1="50" y1="120" x2="50" y2="85"/>
+    <polyline points="45,92 50,85 55,92"/>
+    <!-- Right arrow -->
+    <line x1="72" y1="142" x2="107" y2="142"/>
+    <polyline points="100,137 107,142 100,147"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-style="italic" fill="#1e293b">
+    <text x="48" y="148">A</text>
+    <text x="282" y="22">B</text>
+  </g>
+</svg>

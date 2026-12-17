@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 170" width="260" height="170">
+  <rect width="260" height="170" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round">
+    <!-- Back-right cube -->
+    <polygon points="140,65 180,65 180,105 140,105" fill="#f1f5f9"/>
+    <polygon points="140,65 158,50 198,50 180,65" fill="#ffffff"/>
+    <polygon points="180,65 198,50 198,90 180,105" fill="#e2e8f0"/>
+    <!-- Front-left cube -->
+    <polygon points="50,85 90,85 90,125 50,125" fill="#f8fafc"/>
+    <polygon points="50,85 68,70 108,70 90,85" fill="#ffffff"/>
+    <polygon points="90,85 108,70 108,110 90,125" fill="#e2e8f0"/>
+    <!-- Middle-back top cube -->
+    <polygon points="90,45 130,45 130,85 90,85" fill="#f8fafc"/>
+    <polygon points="90,45 108,30 148,30 130,45" fill="#ffffff"/>
+    <polygon points="130,45 148,30 148,70 130,85" fill="#e2e8f0"/>
+    <!-- Front-middle bottom cube -->
+    <polygon points="90,105 130,105 130,145 90,145" fill="#f8fafc"/>
+    <polygon points="90,105 108,90 148,90 130,105" fill="#ffffff"/>
+    <polygon points="130,105 148,90 148,130 130,145" fill="#e2e8f0"/>
+    <!-- Front-right bottom cube -->
+    <polygon points="130,105 170,105 170,145 130,145" fill="#f8fafc"/>
+    <polygon points="130,105 148,90 188,90 170,105" fill="#ffffff"/>
+    <polygon points="170,105 188,90 188,130 170,145" fill="#e2e8f0"/>
+  </g>
+</svg>

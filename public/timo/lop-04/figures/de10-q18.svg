@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+  <!-- Equilateral triangle of side 180, height = 180*sqrt(3)/2 = 155.88 -->
+  <!-- Top: (120, 20), Bottom-Left: (30, 175.88), Bottom-Right: (210, 175.88) -->
+  <polygon points="120,20 30,175.9 210,175.9" fill="#f8fafc" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <g stroke="#1e293b" stroke-width="1.4">
+    <!-- Horizontal lines (t = 1/4, 2/4, 3/4) -->
+    <line x1="97.5" y1="59.0" x2="142.5" y2="59.0"/>
+    <line x1="75.0" y1="97.9" x2="165.0" y2="97.9"/>
+    <line x1="52.5" y1="136.9" x2="187.5" y2="136.9"/>
+    <!-- Parallel to left side -->
+    <line x1="142.5" y1="59.0" x2="75.0" y2="175.9"/>
+    <line x1="165.0" y1="97.9" x2="120.0" y2="175.9"/>
+    <line x1="187.5" y1="136.9" x2="165.0" y2="175.9"/>
+    <!-- Parallel to right side -->
+    <line x1="97.5" y1="59.0" x2="165.0" y2="175.9"/>
+    <line x1="75.0" y1="97.9" x2="120.0" y2="175.9"/>
+    <line x1="52.5" y1="136.9" x2="75.0" y2="175.9"/>
+  </g>
+</svg>

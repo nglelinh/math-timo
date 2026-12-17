@@ -1,0 +1,60 @@
+<head>
+  {% include mezon-gate.html %}
+  <link href="http://gmpg.org/xfn/11" rel="profile">
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+
+  <style>
+    .MathJax {
+      padding: 2em 0.3em;
+      overflow-x: auto;
+      overflow-y: hidden;
+    }
+  </style>
+  <!-- MathJax: $...$ inline, $$...$$ display. Config and macros: public/js/mathjax-config.js -->
+  <script src="{{ '/public/js/mathjax-config.js' | relative_url }}"></script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+  <title>
+    {% if page.title == "Home" %}
+      {% if page.lang %}{{ site.t[page.lang].title }}{% else %}{{ site.title }}{% endif %}
+    {% else %}
+      {{ page.title }} &middot; {% if page.lang %}{{ site.t[page.lang].title }}{% else %}{{ site.title }}{% endif %}
+    {% endif %}
+  </title>
+
+  <link rel="stylesheet" href="{{ site.baseurl }}/public/css/poole.css">
+  <link rel="stylesheet" href="{{ site.baseurl }}/public/css/syntax.css">
+  <link rel="stylesheet" href="{{ site.baseurl }}/public/css/lanyon.css">
+  <link rel="stylesheet" href="{{ site.baseurl }}/public/css/github-markdown.css">
+  <link rel="stylesheet" href="{{ site.baseurl }}/public/css/multilang.css">
+  <link rel="stylesheet" href="{{ site.baseurl }}/public/css/content-boxes.css">
+  <link rel="stylesheet" href="{{ site.baseurl }}/public/css/course.css">
+  <link rel="stylesheet" href="{{ site.baseurl }}/public/css/textbook.css">
+  <link rel="stylesheet" href="{{ site.baseurl }}/public/css/course-theme.css">
+  {% if page.url contains "/pi" or page.layout contains "pi" %}<link rel="stylesheet" href="{{ site.baseurl }}/public/css/thtt.css">{% endif %}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap">
+  <script src="{{ site.baseurl }}/public/js/textbook.js" defer></script>
+
+  <link rel="apple-touch-icon-precomposed" sizes="122x144" href="{{ '/public/logo.png' | absolute_url }}">
+  <link rel="shortcut icon" href="{{ '/public/logo.png' | absolute_url }}">
+
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="{{ '/atom.xml' | absolute_url }}">
+
+  {% if site.google_analytics_id and site.google_analytics_id != "" %}
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.google_analytics_id }}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '{{ site.google_analytics_id }}');
+  </script>
+  {% endif %}
+  {% if site.mezon_login.enabled %}<link rel="stylesheet" href="{{ site.baseurl }}/public/css/mezon-login.css">{% endif %}
+  {% if site.cloudflare_analytics_token and site.cloudflare_analytics_token != "" %}
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ site.cloudflare_analytics_token }}"}'></script>
+  {% endif %}
+</head>

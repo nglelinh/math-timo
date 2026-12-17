@@ -1,0 +1,69 @@
+---
+layout: default
+---
+
+{% comment %}
+  Chapter landing page (contents/{lang}/chapterXX/index.html) or a plain page.
+  Front matter: title, chapter ("XX"), lang. Optional: subtitle, summary,
+  posts_category (list posts of another category, e.g. "reference"; chapter "26" defaults to reference).
+  The page body (if any) is shown under the header; the lesson list is generated
+  from posts in the same language and chapter, sorted by `order`.
+{% endcomment %}
+{% assign current_lang = page.lang | default: site.default_lang %}
+
+{% if page.chapter %}
+  {% assign chapter_num = page.chapter | plus: 0 %}
+  {% assign chapter_key = chapter_num | append: "" %}
+  {% if page.posts_category %}
+    {% assign cat_name = page.posts_category %}
+  {% elsif page.chapter == "26" %}
+    {% assign cat_name = "reference" %}{% comment %} legacy: chapter 26 = reference/_posts {% endcomment %}
+  {% else %}
+    {% assign cat_name = page.chapter | prepend: "chapter" %}
+  {% endif %}
+  {% assign chapter_posts = "" | split: "" %}
+  {% for p in site.categories[cat_name] %}
+    {% if p.lang == current_lang or p.lang == nil %}{% assign chapter_posts = chapter_posts | push: p %}{% endif %}
+  {% endfor %}
+  {% assign chapter_posts = chapter_posts | sort: "date" | sort: "order" %}
+
+<article class="textbook-chapter-page">
+  <header class="textbook-chapter-header">
+    {% unless cat_name == "reference" %}<p class="textbook-chapter-label">{% t chapter_label %} {{ chapter_num }}</p>{% endunless %}
+    <h1 class="textbook-chapter-title">{{ page.title }}</h1>
+    {% if page.subtitle %}<p class="textbook-chapter-subtitle">{{ page.subtitle }}</p>{% endif %}
+  </header>
+
+  {% if page.summary %}
+  <div class="textbook-chapter-overview">{{ page.summary | markdownify }}</div>
+  {% endif %}
+
+  {{ content }}
+
+  {% if chapter_posts.size > 0 %}
+  <section class="textbook-toc">
+    <h2 class="textbook-toc-heading">{% t chapter_contents %}</h2>
+    <ol class="textbook-toc-list">
+      {% for post in chapter_posts %}
+      <li class="textbook-toc-item">
+        <span class="textbook-toc-number">{{ chapter_num }}.{{ post.order }}</span>
+        <div class="textbook-toc-body">
+          <a class="textbook-toc-link" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+          {% assign toc_excerpt = post.excerpt | strip_html | strip_newlines | strip %}
+          {% if toc_excerpt != "" %}<p class="textbook-toc-excerpt">{{ toc_excerpt | truncate: 160 }}</p>{% endif %}
+        </div>
+      </li>
+      {% endfor %}
+    </ol>
+  </section>
+  {% else %}
+  <div class="textbook-chapter-empty"><p>{% t chapter_empty %}</p></div>
+  {% endif %}
+</article>
+
+{% else %}
+<div class="page">
+  <h1 class="page-title">{{ page.title }}</h1>
+  {{ content }}
+</div>
+{% endif %}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 165" width="240" height="165">
+  <rect width="240" height="165" fill="#ffffff"/>
+  <defs>
+    <g id="cube8">
+      <polygon points="0,0 28,0 28,28 0,28" fill="#f8fafc" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round"/>
+      <polygon points="0,0 11,-11 39,-11 28,0" fill="#e2e8f0" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round"/>
+      <polygon points="28,0 39,-11 39,17 28,28" fill="#cbd5e1" stroke="#1f2937" stroke-width="1.6" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <!-- Back layer -->
+  <use href="#cube8" x="72" y="88"/><use href="#cube8" x="100" y="88"/><use href="#cube8" x="128" y="88"/>
+  <use href="#cube8" x="72" y="60"/><use href="#cube8" x="100" y="60"/>
+  <use href="#cube8" x="72" y="32"/>
+  <!-- Front layer -->
+  <use href="#cube8" x="61" y="99"/><use href="#cube8" x="89" y="99"/><use href="#cube8" x="117" y="99"/><use href="#cube8" x="145" y="99"/>
+  <use href="#cube8" x="33" y="71"/><use href="#cube8" x="61" y="71"/><use href="#cube8" x="89" y="71"/><use href="#cube8" x="117" y="71"/>
+</svg>

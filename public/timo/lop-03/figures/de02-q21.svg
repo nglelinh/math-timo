@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 200" width="380" height="200">
+  <defs>
+    <marker id="ah" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <polygon points="0 0, 7 3.5, 0 7" fill="#1e293b"/>
+    </marker>
+  </defs>
+  <!-- Nodes -->
+  <rect x="20" y="78" width="76" height="44" rx="6" fill="#eff6ff" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="58" y="105" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">School</text>
+  <rect x="152" y="16" width="84" height="40" rx="6" fill="#fef3c7" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="194" y="41" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">Restaurant</text>
+  <rect x="158" y="144" width="72" height="40" rx="6" fill="#dcfce7" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="194" y="169" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">Park</text>
+  <rect x="292" y="78" width="68" height="44" rx="6" fill="#fee2e2" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="326" y="105" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1e293b">Home</text>
+  <!-- School -> Restaurant (2 paths) -->
+  <path d="M96,88 Q120,55 150,40" fill="none" stroke="#1e293b" stroke-width="1.5" marker-end="url(#ah)"/>
+  <path d="M96,94 L150,48" fill="none" stroke="#1e293b" stroke-width="1.5" marker-end="url(#ah)"/>
+  <!-- Restaurant -> Home (2 paths) -->
+  <path d="M236,36 Q268,48 292,86" fill="none" stroke="#1e293b" stroke-width="1.5" marker-end="url(#ah)"/>
+  <path d="M236,46 L290,94" fill="none" stroke="#1e293b" stroke-width="1.5" marker-end="url(#ah)"/>
+  <!-- School -> Park (2 paths) -->
+  <path d="M96,108 L156,154" fill="none" stroke="#1e293b" stroke-width="1.5" marker-end="url(#ah)"/>
+  <path d="M96,116 Q120,148 156,164" fill="none" stroke="#1e293b" stroke-width="1.5" marker-end="url(#ah)"/>
+  <!-- Park -> Home (3 paths) -->
+  <path d="M230,154 L290,106" fill="none" stroke="#1e293b" stroke-width="1.5" marker-end="url(#ah)"/>
+  <path d="M230,162 Q265,144 294,114" fill="none" stroke="#1e293b" stroke-width="1.5" marker-end="url(#ah)"/>
+  <path d="M230,170 Q275,162 302,124" fill="none" stroke="#1e293b" stroke-width="1.5" marker-end="url(#ah)"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 130" width="340" height="130">
+  <circle cx="45.0" cy="82.0" r="11" fill="#888888"/>
+  <circle cx="145.0" cy="60.0" r="11" fill="#888888"/>
+  <circle cx="132.0" cy="82.0" r="11" fill="#888888"/>
+  <circle cx="158.0" cy="82.0" r="11" fill="#888888"/>
+  <circle cx="265.0" cy="38.0" r="11" fill="#888888"/>
+  <circle cx="252.0" cy="60.0" r="11" fill="#888888"/>
+  <circle cx="278.0" cy="60.0" r="11" fill="#888888"/>
+  <circle cx="239.0" cy="82.0" r="11" fill="#888888"/>
+  <circle cx="265.0" cy="82.0" r="11" fill="#888888"/>
+  <circle cx="291.0" cy="82.0" r="11" fill="#888888"/>
+  <text x="45" y="118" font-family="serif" font-size="14" text-anchor="middle" fill="#111111">1st Group</text>
+  <text x="145" y="118" font-family="serif" font-size="14" text-anchor="middle" fill="#111111">2nd Group</text>
+  <text x="265" y="118" font-family="serif" font-size="14" text-anchor="middle" fill="#111111">3rd Group</text>
+</svg>

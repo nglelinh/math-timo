@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <g fill="none" stroke="#1e293b" stroke-width="2">
+    <rect x="15" y="15" width="150" height="150"/>
+    <line x1="15" y1="135" x2="165" y2="135"/>
+    <line x1="45" y1="135" x2="45" y2="165"/>
+    <line x1="75" y1="135" x2="75" y2="165"/>
+    <line x1="105" y1="135" x2="105" y2="165"/>
+    <line x1="135" y1="135" x2="135" y2="165"/>
+  </g>
+</svg>

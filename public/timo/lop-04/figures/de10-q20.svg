@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170" width="320" height="170">
+  <!-- 4 rows x 6 cols grid -->
+  <g fill="#f8fafc" stroke="#1e293b" stroke-width="1.8">
+    <rect x="20" y="15" width="280" height="140"/>
+    <!-- Vertical lines (5 internal) -->
+    <line x1="66.67" y1="15" x2="66.67" y2="155"/>
+    <line x1="113.33" y1="15" x2="113.33" y2="155"/>
+    <line x1="160" y1="15" x2="160" y2="155"/>
+    <line x1="206.67" y1="15" x2="206.67" y2="155"/>
+    <line x1="253.33" y1="15" x2="253.33" y2="155"/>
+    <!-- Horizontal lines (3 internal) -->
+    <line x1="20" y1="50" x2="300" y2="50"/>
+    <line x1="20" y1="85" x2="300" y2="85"/>
+    <line x1="20" y1="120" x2="300" y2="120"/>
+  </g>
+</svg>

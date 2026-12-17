@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190">
+  <rect width="240" height="190" fill="#ffffff"/>
+  <g stroke="#334155" stroke-width="1.5" fill="none" stroke-linejoin="round">
+    <!-- Outer triangle: top(120,20), bl(30,170), br(210,170) -->
+    <polygon points="120,20 30,170 210,170"/>
+    <!-- Horizontal lines (y=70, y=120) -->
+    <line x1="90" y1="70" x2="150" y2="70"/>
+    <line x1="60" y1="120" x2="180" y2="120"/>
+    <!-- Parallel to left side -->
+    <line x1="150" y1="70" x2="90" y2="170"/>
+    <line x1="180" y1="120" x2="150" y2="170"/>
+    <!-- Parallel to right side -->
+    <line x1="90" y1="70" x2="150" y2="170"/>
+    <line x1="60" y1="120" x2="90" y2="170"/>
+  </g>
+</svg>

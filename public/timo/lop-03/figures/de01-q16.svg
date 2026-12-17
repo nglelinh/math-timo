@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 160" width="260" height="160">
+  <g stroke="#1e293b" stroke-width="2" fill="none">
+    <polygon points="160,20 30,135 230,135"/>
+    <line x1="90" y1="135" x2="184" y2="60"/>
+  </g>
+  <g fill="#1e293b">
+    <circle cx="160" cy="20" r="3.5"/>
+    <circle cx="30" cy="135" r="3.5"/>
+    <circle cx="230" cy="135" r="3.5"/>
+    <circle cx="90" cy="135" r="3.5"/>
+    <circle cx="184" cy="60" r="3.5"/>
+  </g>
+</svg>

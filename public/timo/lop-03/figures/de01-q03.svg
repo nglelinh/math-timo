@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 56" width="440" height="56">
+  <g fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round">
+    <!-- 1: Triangle -->
+    <polygon points="24,12 10,40 38,40"/>
+    <!-- 2: Square -->
+    <rect x="50" y="13" width="26" height="26"/>
+    <!-- 3: Circle -->
+    <circle cx="101" cy="26" r="13"/>
+    <!-- 4: Square -->
+    <rect x="126" y="13" width="26" height="26"/>
+    <!-- 5: Triangle -->
+    <polygon points="177,12 163,40 191,40"/>
+    <!-- 6: Square -->
+    <rect x="203" y="13" width="26" height="26"/>
+    <!-- 7: Circle -->
+    <circle cx="254" cy="26" r="13"/>
+    <!-- 8: Square -->
+    <rect x="279" y="13" width="26" height="26"/>
+    <!-- 9: Triangle -->
+    <polygon points="330,12 316,40 344,40"/>
+    <!-- 10: Square -->
+    <rect x="356" y="13" width="26" height="26"/>
+  </g>
+  <text x="396" y="34" font-family="serif" font-size="24" fill="#1e293b">...</text>
+</svg>

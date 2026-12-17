@@ -1,0 +1,12 @@
+---
+description: Manim reels in manim/reels (vertical 9:16 lesson videos)
+globs: manim/**
+---
+
+- Reel khoảng 3 phút, tiếng Việt tự nhiên, mô phỏng và chuyển động là chính; công thức chỉ xuất hiện ngắn ở cuối.
+- Kiểu glow-pen: `fx_glow.py` (nền tối, bảng màu phổ, `glow_dot`, `comet_trail`, `lit_path`, một `ValueTracker` cho mọi chuyển động, tốc độ đều theo độ dài cung, `TimedPulse` ở mốc đồng bộ). Khung, màu, phụ đề: `common.py`.
+- Chỉ dùng `Text` (Arial trên Mac). Không dùng `MathTex`, `Tex`, `Integer`, `DecimalNumber`: máy dựng không có LaTeX/dvisvgm.
+- Vùng an toàn |x| ≤ 4, −6,5 ≤ y ≤ 6,8. Kiểm tra số liệu bằng `assert` trong file reel.
+- Chỉ render, nén, lồng tiếng trên máy dựng của giảng viên. Bloom: chuỗi ffmpeg bắt đầu bằng `format=gbrp,`. Nền gradient: dither + grain, crf 22–24.
+- Phát hành bản không tiếng trước; lời dẫn trong `vo_scripts_<tên>.py` (6–10 đoạn có mốc giây) và `vo/narration.py`.
+- Không commit `media/`. Không in hay commit khoá API (`~/.config/gemini/tts.env`).

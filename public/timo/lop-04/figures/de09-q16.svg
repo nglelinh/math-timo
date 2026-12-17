@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 140" width="380" height="140">
+  <g fill="#f8fafc" stroke="#1e293b" stroke-width="2" stroke-linejoin="miter">
+    <!-- 3x6 full block -->
+    <rect x="20" y="15" width="290" height="108" fill="none" stroke="none"/>
+    <!-- Row 1 (7 cells) -->
+    <rect x="20" y="15" width="48" height="36"/>
+    <rect x="68" y="15" width="48" height="36"/>
+    <rect x="116" y="15" width="48" height="36"/>
+    <rect x="164" y="15" width="48" height="36"/>
+    <rect x="212" y="15" width="48" height="36"/>
+    <rect x="260" y="15" width="48" height="36"/>
+    <rect x="308" y="15" width="48" height="36"/>
+    <!-- Row 2 (7 cells) -->
+    <rect x="20" y="51" width="48" height="36"/>
+    <rect x="68" y="51" width="48" height="36"/>
+    <rect x="116" y="51" width="48" height="36"/>
+    <rect x="164" y="51" width="48" height="36"/>
+    <rect x="212" y="51" width="48" height="36"/>
+    <rect x="260" y="51" width="48" height="36"/>
+    <rect x="308" y="51" width="48" height="36"/>
+    <!-- Row 3 (6 cells) -->
+    <rect x="20" y="87" width="48" height="36"/>
+    <rect x="68" y="87" width="48" height="36"/>
+    <rect x="116" y="87" width="48" height="36"/>
+    <rect x="164" y="87" width="48" height="36"/>
+    <rect x="212" y="87" width="48" height="36"/>
+    <rect x="260" y="87" width="48" height="36"/>
+  </g>
+</svg>

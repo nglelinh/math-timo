@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 155" width="220" height="155">
+  <!-- Isometric cube helper: dx=26, dy=15, h=30 -->
+  <defs>
+    <g id="cube">
+      <polygon points="0,0 26,-15 52,0 26,15" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
+      <polygon points="0,0 26,15 26,45 0,30" fill="#ffffff" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
+      <polygon points="26,15 52,0 52,30 26,45" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <!-- Back row & columns (drawn back-to-front) -->
+  <!-- Back-left (x=0,y=1,z=0) and z=1 -->
+  <use href="#cube" x="32" y="75"/>
+  <use href="#cube" x="32" y="45"/>
+  <!-- Back-center (x=0,y=0,z=1) and z=2 -->
+  <use href="#cube" x="58" y="60"/>
+  <use href="#cube" x="58" y="30"/>
+  <!-- Top-most cube on back-center -->
+  <use href="#cube" x="84" y="15"/>
+  <!-- Right column (x=1,y=0,z=0) and z=1 -->
+  <use href="#cube" x="110" y="75"/>
+  <use href="#cube" x="110" y="45"/>
+  <!-- Front-center cube -->
+  <use href="#cube" x="58" y="60"/>
+</svg>

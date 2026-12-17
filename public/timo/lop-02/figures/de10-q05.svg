@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150" width="420" height="150">
+  <rect width="420" height="150" fill="#ffffff"/>
+  <g fill="#94a3b8" stroke="#64748b" stroke-width="1">
+    <!-- 1st Group: 1 circle -->
+    <circle cx="50" cy="80" r="12"/>
+    <!-- 2nd Group: 3 circles -->
+    <circle cx="155" cy="56" r="12"/>
+    <circle cx="141" cy="80" r="12"/>
+    <circle cx="169" cy="80" r="12"/>
+    <!-- 3rd Group: 6 circles -->
+    <circle cx="295" cy="32" r="12"/>
+    <circle cx="281" cy="56" r="12"/>
+    <circle cx="309" cy="56" r="12"/>
+    <circle cx="267" cy="80" r="12"/>
+    <circle cx="295" cy="80" r="12"/>
+    <circle cx="323" cy="80" r="12"/>
+  </g>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">
+    <text x="50" y="122">1st Group</text>
+    <text x="155" y="122">2nd Group</text>
+    <text x="295" y="122">3rd Group</text>
+  </g>
+</svg>

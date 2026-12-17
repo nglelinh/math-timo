@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160">
+  <rect width="640" height="160" fill="#ffffff"/>
+  <!-- Left scale -->
+  <g transform="translate(20,10)">
+    <polygon points="145,105 135,138 155,138" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+    <rect x="20" y="98" width="250" height="6" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+    <!-- Orange -->
+    <circle cx="55" cy="76" r="20" fill="#f97316" stroke="#c2410c" stroke-width="2"/>
+    <path d="M55,56 Q58,48 63,50" fill="none" stroke="#15803d" stroke-width="2.5"/>
+    <!-- Apple -->
+    <path d="M95,62 C82,58 76,72 80,86 C83,96 92,98 96,95 C100,98 109,96 112,86 C116,72 110,58 95,62 Z" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+    <path d="M96,62 Q98,52 103,50" fill="none" stroke="#78350f" stroke-width="2"/>
+    <ellipse cx="103" cy="54" rx="5" ry="3" fill="#22c55e" transform="rotate(-20 103 54)"/>
+    <!-- Mango -->
+    <path d="M205,72 C220,56 248,62 246,80 C244,96 220,100 202,90 C196,86 196,78 205,72 Z" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+    <ellipse cx="242" cy="68" rx="7" ry="3.5" fill="#22c55e" transform="rotate(25 242 68)"/>
+  </g>
+  <!-- Right scale -->
+  <g transform="translate(330,10)">
+    <polygon points="145,105 135,138 155,138" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+    <rect x="20" y="98" width="250" height="6" fill="#e5e7eb" stroke="#1f2937" stroke-width="2"/>
+    <!-- Apple -->
+    <path d="M65,62 C52,58 46,72 50,86 C53,96 62,98 66,95 C70,98 79,96 82,86 C86,72 80,58 65,62 Z" fill="#dc2626" stroke="#991b1b" stroke-width="2"/>
+    <path d="M66,62 Q68,52 73,50" fill="none" stroke="#78350f" stroke-width="2"/>
+    <ellipse cx="73" cy="54" rx="5" ry="3" fill="#22c55e" transform="rotate(-20 73 54)"/>
+    <!-- Two Oranges -->
+    <circle cx="200" cy="76" r="20" fill="#f97316" stroke="#c2410c" stroke-width="2"/>
+    <path d="M200,56 Q203,48 208,50" fill="none" stroke="#15803d" stroke-width="2.5"/>
+    <circle cx="238" cy="76" r="20" fill="#f97316" stroke="#c2410c" stroke-width="2"/>
+    <path d="M238,56 Q241,48 246,50" fill="none" stroke="#15803d" stroke-width="2.5"/>
+  </g>
+</svg>

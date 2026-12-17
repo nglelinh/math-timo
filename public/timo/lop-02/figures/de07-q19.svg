@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 150" width="180" height="150">
+  <defs>
+    <g id="c719">
+      <polygon points="0,0 18,-10 36,0 18,10" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="0,0 18,10 18,32 0,22" fill="#ffffff" stroke="#1e293b" stroke-width="1.2" stroke-linejoin="round"/>
+      <polygon points="18,10 36,0 36,22 18,32" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.2" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <!-- Back column of 3 + middle + front -->
+  <use href="#c719" x="72" y="88"/><use href="#c719" x="72" y="66"/><use href="#c719" x="72" y="44"/>
+  <use href="#c719" x="90" y="98"/><use href="#c719" x="108" y="88"/><use href="#c719" x="108" y="66"/>
+  <use href="#c719" x="54" y="98"/><use href="#c719" x="36" y="108"/>
+  <use href="#c719" x="90" y="76"/><use href="#c719" x="90" y="54"/>
+</svg>

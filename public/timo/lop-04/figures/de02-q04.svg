@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 190" width="650" height="190">
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="13" text-anchor="middle" dominant-baseline="central" fill="#1e293b">
+    <!-- 2x2 grid -->
+    <g transform="translate(20, 65)">
+      <rect x="0" y="0" width="60" height="60" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+      <line x1="30" y1="0" x2="30" y2="60" stroke="#1e293b" stroke-width="1"/>
+      <line x1="0" y1="30" x2="60" y2="30" stroke="#1e293b" stroke-width="1"/>
+      <text x="15" y="15">1</text><text x="45" y="15">2</text>
+      <text x="15" y="45">4</text><text x="45" y="45">3</text>
+    </g>
+    <!-- 3x3 grid -->
+    <g transform="translate(110, 50)">
+      <rect x="30" y="0" width="30" height="30" fill="#cbd5e1"/>
+      <rect x="0" y="30" width="30" height="30" fill="#cbd5e1"/>
+      <rect x="60" y="30" width="30" height="30" fill="#cbd5e1"/>
+      <rect x="30" y="60" width="30" height="30" fill="#cbd5e1"/>
+      <rect x="0" y="0" width="90" height="90" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+      <line x1="30" y1="0" x2="30" y2="90" stroke="#1e293b" stroke-width="1"/>
+      <line x1="60" y1="0" x2="60" y2="90" stroke="#1e293b" stroke-width="1"/>
+      <line x1="0" y1="30" x2="90" y2="30" stroke="#1e293b" stroke-width="1"/>
+      <line x1="0" y1="60" x2="90" y2="60" stroke="#1e293b" stroke-width="1"/>
+      <text x="15" y="15">1</text><text x="75" y="15">3</text>
+      <text x="45" y="45">9</text>
+      <text x="15" y="75">7</text><text x="75" y="75">5</text>
+    </g>
+    <!-- 4x4 grid -->
+    <g transform="translate(230, 35)">
+      <rect x="30" y="0" width="60" height="30" fill="#cbd5e1"/>
+      <rect x="0" y="30" width="30" height="60" fill="#cbd5e1"/>
+      <rect x="90" y="30" width="30" height="60" fill="#cbd5e1"/>
+      <rect x="30" y="90" width="60" height="30" fill="#cbd5e1"/>
+      <rect x="0" y="0" width="120" height="120" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+      <line x1="30" y1="0" x2="30" y2="120" stroke="#1e293b" stroke-width="1"/>
+      <line x1="60" y1="0" x2="60" y2="120" stroke="#1e293b" stroke-width="1"/>
+      <line x1="90" y1="0" x2="90" y2="120" stroke="#1e293b" stroke-width="1"/>
+      <line x1="0" y1="30" x2="120" y2="30" stroke="#1e293b" stroke-width="1"/>
+      <line x1="0" y1="60" x2="120" y2="60" stroke="#1e293b" stroke-width="1"/>
+      <line x1="0" y1="90" x2="120" y2="90" stroke="#1e293b" stroke-width="1"/>
+      <text x="15" y="15">1</text><text x="105" y="15">4</text>
+      <text x="45" y="45">13</text><text x="75" y="45">14</text>
+      <text x="45" y="75">16</text><text x="75" y="75">15</text>
+      <text x="15" y="105">10</text><text x="105" y="105">7</text>
+    </g>
+    <!-- 5x5 grid -->
+    <g transform="translate(385, 20)">
+      <rect x="30" y="0" width="90" height="30" fill="#cbd5e1"/>
+      <rect x="0" y="30" width="30" height="90" fill="#cbd5e1"/>
+      <rect x="60" y="30" width="30" height="30" fill="#cbd5e1"/>
+      <rect x="120" y="30" width="30" height="90" fill="#cbd5e1"/>
+      <rect x="30" y="60" width="30" height="30" fill="#cbd5e1"/>
+      <rect x="90" y="60" width="30" height="30" fill="#cbd5e1"/>
+      <rect x="60" y="90" width="30" height="30" fill="#cbd5e1"/>
+      <rect x="30" y="120" width="90" height="30" fill="#cbd5e1"/>
+      <rect x="0" y="0" width="150" height="150" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+      <line x1="30" y1="0" x2="30" y2="150" stroke="#1e293b" stroke-width="1"/>
+      <line x1="60" y1="0" x2="60" y2="150" stroke="#1e293b" stroke-width="1"/>
+      <line x1="90" y1="0" x2="90" y2="150" stroke="#1e293b" stroke-width="1"/>
+      <line x1="120" y1="0" x2="120" y2="150" stroke="#1e293b" stroke-width="1"/>
+      <line x1="0" y1="30" x2="150" y2="30" stroke="#1e293b" stroke-width="1"/>
+      <line x1="0" y1="60" x2="150" y2="60" stroke="#1e293b" stroke-width="1"/>
+      <line x1="0" y1="90" x2="150" y2="90" stroke="#1e293b" stroke-width="1"/>
+      <line x1="0" y1="120" x2="150" y2="120" stroke="#1e293b" stroke-width="1"/>
+      <text x="15" y="15">1</text><text x="135" y="15">5</text>
+      <text x="45" y="45">17</text><text x="105" y="45">19</text>
+      <text x="15" y="75" font-weight="bold">✘</text><text x="75" y="75">25</text>
+      <text x="45" y="105">23</text><text x="105" y="105">21</text>
+      <text x="15" y="135">13</text><text x="135" y="135">9</text>
+    </g>
+  </g>
+</svg>

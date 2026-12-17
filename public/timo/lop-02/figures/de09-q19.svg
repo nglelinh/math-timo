@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190">
+  <rect width="240" height="190" fill="#ffffff"/>
+  <g stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round">
+    <!-- Back-left bottom cube (behind) -->
+    <polygon points="60,85 100,85 100,125 60,125" fill="#f1f5f9"/>
+    <polygon points="100,85 118,70 118,110 100,125" fill="#e2e8f0"/>
+    <!-- Top cube on back-left -->
+    <polygon points="60,45 100,45 100,85 60,85" fill="#f8fafc"/>
+    <polygon points="60,45 78,30 118,30 100,45" fill="#ffffff"/>
+    <polygon points="100,45 118,30 118,70 100,85" fill="#e2e8f0"/>
+    <!-- Front-left cube -->
+    <polygon points="60,125 100,125 100,165 60,165" fill="#f8fafc"/>
+    <polygon points="60,125 78,110 118,110 100,125" fill="#ffffff"/>
+    <polygon points="100,125 118,110 118,150 100,165" fill="#e2e8f0"/>
+    <!-- Front-right cube -->
+    <polygon points="100,125 140,125 140,165 100,165" fill="#f8fafc"/>
+    <polygon points="100,125 118,110 158,110 140,125" fill="#ffffff"/>
+    <polygon points="140,125 158,110 158,150 140,165" fill="#e2e8f0"/>
+  </g>
+</svg>

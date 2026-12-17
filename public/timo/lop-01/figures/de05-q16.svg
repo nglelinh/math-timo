@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <rect width="180" height="180" fill="#ffffff"/>
+  <g stroke="#111827" stroke-width="2" fill="none">
+    <!-- Row 1: cols 2,3 -->
+    <rect x="58" y="26" width="32" height="32"/><rect x="90" y="26" width="32" height="32"/>
+    <!-- Row 2: cols 1,2,3,4 -->
+    <rect x="26" y="58" width="32" height="32"/><rect x="58" y="58" width="32" height="32"/>
+    <rect x="90" y="58" width="32" height="32"/><rect x="122" y="58" width="32" height="32"/>
+    <!-- Row 3: cols 1,2,3,4 -->
+    <rect x="26" y="90" width="32" height="32"/><rect x="58" y="90" width="32" height="32"/>
+    <rect x="90" y="90" width="32" height="32"/><rect x="122" y="90" width="32" height="32"/>
+    <!-- Row 4: cols 2,3 -->
+    <rect x="58" y="122" width="32" height="32"/><rect x="90" y="122" width="32" height="32"/>
+  </g>
+</svg>

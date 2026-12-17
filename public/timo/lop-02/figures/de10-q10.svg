@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 70" width="360" height="70">
+  <rect width="360" height="70" fill="#ffffff"/>
+  <g stroke="#334155" stroke-width="1.5" fill="#f8fafc">
+    <rect x="20" y="15" width="38" height="40"/>
+    <rect x="58" y="15" width="38" height="40"/>
+    <rect x="132" y="15" width="38" height="40"/>
+  </g>
+  <g font-family="Georgia, serif" font-size="20" font-style="italic" fill="#0f172a" text-anchor="middle" dominant-baseline="central">
+    <text x="39" y="35">A</text>
+    <text x="77" y="35">B</text>
+    <text x="151" y="35">A</text>
+  </g>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="22" fill="#0f172a" text-anchor="middle" dominant-baseline="central">
+    <text x="114" y="35">+</text>
+    <text x="189" y="35">=</text>
+    <text x="235" y="35">1</text>
+    <text x="268" y="35">0</text>
+    <text x="301" y="35">0</text>
+  </g>
+</svg>

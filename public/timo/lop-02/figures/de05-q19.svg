@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" width="180" height="120">
+  <defs>
+    <g id="c519">
+      <polygon points="0,0 22,-11 44,0 22,11" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="0,0 22,11 22,36 0,25" fill="#ffffff" stroke="#1e293b" stroke-width="1.3" stroke-linejoin="round"/>
+      <polygon points="22,11 44,0 44,25 22,36" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.3" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <!-- 2x2 base, front-left has height 2, back-right has height 1 -->
+  <use href="#c519" x="34" y="46"/>
+  <use href="#c519" x="78" y="46"/>
+  <use href="#c519" x="56" y="57"/>
+  <use href="#c519" x="56" y="32"/>
+  <use href="#c519" x="100" y="57"/>
+</svg>

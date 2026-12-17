@@ -1,0 +1,43 @@
+---
+layout: default
+---
+
+{% assign page_grade_key = page.grade_slug | append: "" %}
+{% if site.data.timo_grades_by_grade %}
+  {% assign grade_data = site.data.timo_grades_by_grade[page_grade_key] %}
+{% else %}
+  {% assign grade_data = site.data.timo_grades.grades | where: "slug", page.grade_slug | first %}
+{% endif %}
+
+<nav class="thtt-breadcrumb">
+  <a href="{{ '/timo/' | relative_url }}">Đề thi Toán TIMO</a> / <strong>{{ page.label | default: page.title }}</strong>
+</nav>
+
+<header class="thtt-issue-header">
+  {% if grade_data and grade_data.cover %}
+  <img class="thtt-issue-cover" src="{{ grade_data.cover | relative_url }}" alt="Bìa bộ đề Toán TIMO {{ page.label }}">
+  {% endif %}
+  <div>
+    <span class="thtt-issue-badge">{{ page.label }} &middot; {{ page.level_group }}</span>
+    <h1 style="margin: 6px 0 10px;">{{ page.title }}</h1>
+    {% if page.summary %}<p>{{ page.summary }}</p>{% endif %}
+    {% if grade_data and grade_data.articles %}
+    <h2 style="margin-top: 20px; font-size: 1.15rem;">Danh sách đề thi</h2>
+    <ul class="thtt-toc-list">
+      {% for art in grade_data.articles %}
+      <li class="thtt-toc-item">
+        <div>
+          <span class="thtt-toc-sec">{{ art.section }}</span>
+          <a class="thtt-toc-link" href="{{ art.url | relative_url }}">{{ art.title }}</a>
+        </div>
+        <span class="thtt-toc-pages">{{ art.pages }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+</header>
+
+<div class="thtt-body">
+  {{ content }}
+</div>

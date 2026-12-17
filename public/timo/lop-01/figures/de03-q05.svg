@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 155" width="540" height="155">
+  <rect width="540" height="155" fill="#ffffff"/>
+  <g transform="translate(30,50)">
+<rect x="0" y="0" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.4"/>
+<circle cx="13.0" cy="13.0" r="6" fill="none" stroke="#111827" stroke-width="1.4"/><circle cx="13.0" cy="13.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.2"/>
+</g>
+  <g transform="translate(110,38)">
+<rect x="0" y="0" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.4"/>
+<rect x="26" y="0" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.4"/>
+<circle cx="39.0" cy="13.0" r="6" fill="none" stroke="#111827" stroke-width="1.4"/><circle cx="39.0" cy="13.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.2"/>
+<rect x="0" y="26" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.4"/>
+<circle cx="13.0" cy="39.0" r="6" fill="none" stroke="#111827" stroke-width="1.4"/><circle cx="13.0" cy="39.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.2"/>
+</g>
+  <g transform="translate(210,26)">
+<rect x="0" y="0" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.4"/>
+<rect x="26" y="0" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.4"/>
+<circle cx="39.0" cy="13.0" r="6" fill="none" stroke="#111827" stroke-width="1.4"/><circle cx="39.0" cy="13.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.2"/>
+<rect x="52" y="0" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.4"/>
+<circle cx="65.0" cy="13.0" r="6" fill="none" stroke="#111827" stroke-width="1.4"/><circle cx="65.0" cy="13.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.2"/>
+<rect x="0" y="26" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.4"/>
+<circle cx="13.0" cy="39.0" r="6" fill="none" stroke="#111827" stroke-width="1.4"/><circle cx="13.0" cy="39.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.2"/>
+<rect x="0" y="52" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.4"/>
+<circle cx="13.0" cy="65.0" r="6" fill="none" stroke="#111827" stroke-width="1.4"/><circle cx="13.0" cy="65.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.2"/>
+</g>
+  <g transform="translate(350,14)">
+<rect x="0" y="0" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.4"/>
+<rect x="26" y="0" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.4"/>
+<circle cx="39.0" cy="13.0" r="6" fill="none" stroke="#111827" stroke-width="1.4"/><circle cx="39.0" cy="13.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.2"/>
+<rect x="52" y="0" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.4"/>
+<circle cx="65.0" cy="13.0" r="6" fill="none" stroke="#111827" stroke-width="1.4"/><circle cx="65.0" cy="13.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.2"/>
+<rect x="78" y="0" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.4"/>
+<circle cx="91.0" cy="13.0" r="6" fill="none" stroke="#111827" stroke-width="1.4"/><circle cx="91.0" cy="13.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.2"/>
+<rect x="0" y="26" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.4"/>
+<circle cx="13.0" cy="39.0" r="6" fill="none" stroke="#111827" stroke-width="1.4"/><circle cx="13.0" cy="39.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.2"/>
+<rect x="0" y="52" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.4"/>
+<circle cx="13.0" cy="65.0" r="6" fill="none" stroke="#111827" stroke-width="1.4"/><circle cx="13.0" cy="65.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.2"/>
+<rect x="0" y="78" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.4"/>
+<circle cx="13.0" cy="91.0" r="6" fill="none" stroke="#111827" stroke-width="1.4"/><circle cx="13.0" cy="91.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.2"/>
+</g>
+  <g font-family="serif" font-size="13" fill="#111827" text-anchor="middle">
+    <text x="43" y="138">1st Group / Hình 1</text>
+    <text x="136" y="138">2nd Group / Hình 2</text>
+    <text x="249" y="138">3rd Group / Hình 3</text>
+    <text x="402" y="138">4th Group / Hình 4</text>
+  </g>
+</svg>

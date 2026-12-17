@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 170" width="210" height="170">
+  <g fill="none" stroke="#1e293b" stroke-width="1.5">
+    <rect x="25" y="15" width="160" height="140"/>
+    <line x1="65" y1="15" x2="65" y2="155"/>
+    <line x1="105" y1="15" x2="105" y2="155"/>
+    <line x1="145" y1="15" x2="145" y2="155"/>
+    <line x1="25" y1="50" x2="185" y2="50"/>
+    <line x1="25" y1="85" x2="185" y2="85"/>
+    <line x1="25" y1="120" x2="185" y2="120"/>
+  </g>
+  <polygon points="85,59 78,74 92,74" fill="#1e293b"/>
+  <polygon points="125,94 118,109 132,109" fill="#1e293b"/>
+</svg>

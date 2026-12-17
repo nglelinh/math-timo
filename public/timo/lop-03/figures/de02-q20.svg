@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 44" width="480" height="44">
+  <defs>
+    <polygon id="td" points="0,-9 -9,9 9,9" fill="none" stroke="#1e293b" stroke-width="1.8" transform="scale(1,-1)"/>
+    <polygon id="tu" points="0,-9 -9,9 9,9" fill="#1e293b"/>
+    <circle id="co" cx="0" cy="0" r="9" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+    <circle id="cf" cx="0" cy="0" r="9" fill="#1e293b"/>
+  </defs>
+  <use href="#td" x="20" y="22"/><use href="#tu" x="48" y="22"/><use href="#co" x="76" y="22"/><use href="#cf" x="104" y="22"/>
+  <use href="#td" x="132" y="22"/><use href="#td" x="160" y="22"/><use href="#tu" x="188" y="22"/><use href="#co" x="216" y="22"/>
+  <use href="#td" x="244" y="22"/><use href="#tu" x="272" y="22"/><use href="#co" x="300" y="22"/><use href="#cf" x="328" y="22"/>
+  <use href="#td" x="356" y="22"/><use href="#td" x="384" y="22"/><use href="#tu" x="412" y="22"/>
+  <text x="435" y="28" font-family="serif" font-size="22" fill="#1e293b">...</text>
+</svg>

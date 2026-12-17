@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 50" width="540" height="50">
+  <g fill="none" stroke="#1e293b" stroke-width="2" stroke-linejoin="round">
+    <!-- Cycle 1: O O Δ O □ Δ □ -->
+    <circle cx="25" cy="25" r="9"/>
+    <circle cx="60" cy="25" r="9"/>
+    <polygon points="95,15 85,34 105,34"/>
+    <circle cx="130" cy="25" r="9"/>
+    <rect x="156" y="16" width="18" height="18"/>
+    <polygon points="200,15 190,34 210,34"/>
+    <rect x="226" y="16" width="18" height="18"/>
+    <!-- Cycle 2: O O Δ O □ Δ □ -->
+    <circle cx="270" cy="25" r="9"/>
+    <circle cx="305" cy="25" r="9"/>
+    <polygon points="340,15 330,34 350,34"/>
+    <circle cx="375" cy="25" r="9"/>
+    <rect x="401" y="16" width="18" height="18"/>
+    <polygon points="445,15 435,34 455,34"/>
+    <rect x="471" y="16" width="18" height="18"/>
+    <text x="510" y="25" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" fill="#1e293b" stroke="none" text-anchor="middle" dominant-baseline="central">…</text>
+  </g>
+</svg>

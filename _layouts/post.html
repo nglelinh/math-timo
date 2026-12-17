@@ -1,0 +1,113 @@
+---
+layout: default
+---
+
+{% assign current_lang = page.lang | default: site.default_lang %}
+{% assign chapter_slug = "" %}
+{% for cat in page.categories %}
+  {% if cat contains "chapter" %}{% assign chapter_slug = cat %}{% endif %}
+{% endfor %}
+{% if page.chapter and chapter_slug != "" %}
+  {% assign chapter_num = page.chapter | plus: 0 %}
+{% else %}
+  {% assign chapter_num = chapter_slug | remove: "chapter" | plus: 0 %}
+{% endif %}
+{% assign chapter_key = chapter_num | append: "" %}
+{% assign lesson_num = page.order | default: 1 %}
+
+<article
+  class="textbook-lesson post"
+  data-chapter="{{ chapter_num }}"
+  data-lesson="{{ lesson_num }}"
+  style="--tb-prefix: '{{ chapter_num }}.{{ lesson_num }}.'; counter-reset: tb-section 0 tb-subsection 0 tb-example 0 tb-equation 0 tb-figure 0;"
+>
+  <header class="textbook-chapter-header">
+    {% if chapter_slug != "" %}<p class="textbook-chapter-label">{% t chapter_label %} {{ chapter_num }}</p>{% endif %}
+    <h1 class="textbook-lesson-title">
+      {% if chapter_slug != "" %}{{ chapter_num }}.{{ lesson_num }} {% endif %}{{ page.title }}
+    </h1>
+  </header>
+
+  <div class="textbook-body">
+    {{ content }}
+  </div>
+</article>
+<script>
+  /* Đánh số mục: h2 = N., h3 = N.M, h4 = N.M.K (không có số bài). Số ghi cứng đầu tiêu đề được thay bằng số tự động. */
+  (function () {
+    var a = document.querySelector('.textbook-lesson');
+    if (!a) return;
+    var skipBox = '[data-demo],[data-tool],[class*="explainer"],[class*="demo"],.textbook-example,details';
+    var labelRe = /^\s*(Bài tập|Ví dụ|Định lý|Định nghĩa|Bổ đề|Hệ quả|Exercise|Example|Theorem|Lemma|Definition)\s*\d/i;
+    var numRe = /^[\s\u00a0]*(?:\d{1,2}(?:\.\d{1,2})+[.):]?|\d{1,2}[.):])[\s\u00a0]*/;
+    var c = [0, 0, 0];
+    /* Bỏ số ghi cứng ở đầu tiêu đề, kể cả khi số nằm trong <strong>/<span>/<a> */
+    function stripNum(h) {
+      var w = document.createTreeWalker(h, NodeFilter.SHOW_TEXT, null);
+      var n;
+      while ((n = w.nextNode())) {
+        if (!/\S/.test(n.nodeValue)) continue;
+        if (n.parentNode.closest && n.parentNode.closest('.katex, .MathJax, code')) return;
+        var v = n.nodeValue.replace(numRe, '');
+        if (v === n.nodeValue) return;
+        if (v === '' && n.parentNode !== h && n.parentNode.childNodes.length === 1) {
+          var par = n.parentNode; par.parentNode.removeChild(par);
+          var nx = h.firstChild;
+          if (nx && nx.nodeType === 3) nx.nodeValue = nx.nodeValue.replace(/^[\s\u00a0]+/, '');
+        } else { n.nodeValue = v.replace(/^[\s\u00a0]+/, ''); }
+        return;
+      }
+    }
+    var hs = a.querySelectorAll('.textbook-body h2, .textbook-body h3, .textbook-body h4');
+    for (var i = 0; i < hs.length; i++) {
+      var h = hs[i];
+      if (h.closest(skipBox) || labelRe.test(h.textContent)) continue;
+      var lv = +h.tagName.charAt(1) - 2;
+      if (lv > 0 && c[lv - 1] === 0) continue;
+      c[lv]++;
+      for (var k = lv + 1; k < 3; k++) c[k] = 0;
+      var n = c.slice(0, lv + 1);
+      if (lv === 0) n = [c[0]];
+      var t = n.join('.') + (lv === 0 ? '.' : '');
+      stripNum(h);
+      var sp = document.createElement('span');
+      sp.className = 'tb-num';
+      sp.textContent = t;
+      h.insertBefore(sp, h.firstChild);
+    }
+  })();
+</script>
+
+{% comment %} Previous / next lesson in the same chapter and language, by `order`. {% endcomment %}
+{% assign siblings_index = site.data.posts_by_lang_category[current_lang] %}
+{% if siblings_index %}
+  {% assign siblings = siblings_index[chapter_slug] | default: empty_posts %}
+{% else %}
+  {% assign siblings = "" | split: "" %}
+  {% for p in site.posts %}
+    {% if p.lang == current_lang and p.categories contains chapter_slug %}{% assign siblings = siblings | push: p %}{% endif %}
+  {% endfor %}
+  {% assign siblings = siblings | sort: "date" | sort: "order" %}
+{% endif %}
+{% assign prev_post = nil %}{% assign next_post = nil %}{% assign found = false %}
+{% for p in siblings %}
+  {% if found and next_post == nil %}{% assign next_post = p %}{% endif %}
+  {% if p.url == page.url %}{% assign found = true %}{% endif %}
+  {% unless found %}{% assign prev_post = p %}{% endunless %}
+{% endfor %}
+
+{% if prev_post or next_post %}
+<nav class="related lesson-nav">
+  <ul class="related-posts">
+    {% if prev_post %}<li><h2>← {% t previous_lesson %}</h2><h3><a href="{{ prev_post.url | relative_url }}">{{ chapter_num }}.{{ prev_post.order }} {{ prev_post.title }}</a></h3></li>{% endif %}
+    {% if next_post %}<li><h2>{% t next_lesson %} →</h2><h3><a href="{{ next_post.url | relative_url }}">{{ chapter_num }}.{{ next_post.order }} {{ next_post.title }}</a></h3></li>{% endif %}
+  </ul>
+</nav>
+{% endif %}
+
+{% if chapter_slug != "" %}
+  {% assign chapter_url = "/contents/" | append: current_lang | append: "/" | append: chapter_slug | append: "/" %}
+  <div class="back-to-chapter" style="margin-top: 20px; padding: 10px; background-color: #f8f9fa; border-left: 4px solid #007bff;">
+    <a href="{{ chapter_url | relative_url }}" style="text-decoration: none; color: #007bff; font-weight: bold;">← {% t back_to_chapter %}</a>
+  </div>
+{% endif %}

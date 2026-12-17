@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" width="320" height="190">
+  <g fill="none" stroke="#1e293b" stroke-width="2">
+    <rect x="80" y="30" width="160" height="110"/>
+    <line x1="160" y1="30" x2="160" y2="140"/>
+    <line x1="80" y1="85" x2="240" y2="85"/>
+    <!-- North arrow -->
+    <line x1="60" y1="135" x2="60" y2="95"/>
+    <polyline points="54,103 60,95 66,103"/>
+    <!-- East arrow -->
+    <line x1="85" y1="158" x2="125" y2="158"/>
+    <polyline points="117,152 125,158 117,164"/>
+  </g>
+  <g font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#1e293b">
+    <text x="245" y="25">School</text>
+    <text x="32" y="162">Home</text>
+    <text x="42" y="88" font-size="12" font-style="italic">North</text>
+    <text x="132" y="162" font-size="12" font-style="italic">East</text>
+  </g>
+</svg>
