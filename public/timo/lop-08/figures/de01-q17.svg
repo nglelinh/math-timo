@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" width="420" height="220">
+  <rect width="420" height="220" fill="#ffffff" rx="6"/>
+  <!-- Figure 1: Single unit cube -->
+  <g stroke="#1e293b" stroke-width="1.5" stroke-linejoin="round">
+    <!-- Top face -->
+    <polygon points="80,126 110,114 140,126 110,138" fill="#f1f5f9"/>
+    <!-- Left face -->
+    <polygon points="80,126 110,138 110,170 80,158" fill="#e2e8f0"/>
+    <!-- Right face -->
+    <polygon points="110,138 140,126 140,158 110,170" fill="#cbd5e1"/>
+  </g>
+  <text x="110" y="196" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#334155">Figure 1</text>
+
+  <!-- Figure 2: Isometric stack of unit cubes -->
+  <!-- Helper: dx=26, dy=11 for isometric axes; h=28 -->
+  <g stroke="#1e293b" stroke-width="1.4" stroke-linejoin="round">
+    <!-- Back cube (at grid (0,1,0) -> behind center) -->
+    <!-- Back-right cube at (1,0,0) -->
+    <!-- Let's draw back-to-front (painter's algorithm) -->
+    <!-- 1. Back-center base (x=0, y=-1, z=0) -> shifted (26, -11) from center (260, 148) => (286, 137) -->
+    <!-- Actually center base at (270, 148):
+         +x (right-down): (+26, +11)
+         +y (left-down): (-26, +11)
+         +z (up): (0, -28) -->
+    <!-- Back cube (-1, 0, 0) at (244, 137): -->
+    <polygon points="218,137 244,126 270,137 244,148" fill="#f1f5f9"/>
+    <polygon points="218,137 244,148 244,176 218,165" fill="#e2e8f0"/>
+    <polygon points="244,148 270,137 270,165 244,176" fill="#cbd5e1"/>
+
+    <!-- Back-right cube (0, -1, 0) at (296, 137): -->
+    <polygon points="270,137 296,126 322,137 296,148" fill="#f1f5f9"/>
+    <polygon points="270,137 296,148 296,176 270,165" fill="#e2e8f0"/>
+    <polygon points="296,148 322,137 322,165 296,176" fill="#cbd5e1"/>
+
+    <!-- Center column level 1 (0,0,0) at (270, 148) -->
+    <polygon points="244,148 270,137 296,148 270,159" fill="#f1f5f9"/>
+    <polygon points="244,148 270,159 270,187 244,176" fill="#e2e8f0"/>
+    <polygon points="270,159 296,148 296,176 270,187" fill="#cbd5e1"/>
+
+    <!-- Left cube (0, 1, 0) at (244, 159) -->
+    <polygon points="218,159 244,148 270,159 244,170" fill="#f1f5f9"/>
+    <polygon points="218,159 244,170 244,198 218,187" fill="#e2e8f0"/>
+    <polygon points="244,170 270,159 270,187 244,198" fill="#cbd5e1"/>
+
+    <!-- Right cube (1, 0, 0) at (296, 159) -->
+    <polygon points="270,159 296,148 322,159 296,170" fill="#f1f5f9"/>
+    <polygon points="270,159 296,170 296,198 270,187" fill="#e2e8f0"/>
+    <polygon points="296,170 322,159 322,187 296,198" fill="#cbd5e1"/>
+
+    <!-- Front-center cube (1, 1, 0) at (270, 170) -->
+    <polygon points="244,170 270,159 296,170 270,181" fill="#f1f5f9"/>
+    <polygon points="244,170 270,181 270,209 244,198" fill="#e2e8f0"/>
+    <polygon points="270,181 296,170 296,198 270,209" fill="#cbd5e1"/>
+
+    <!-- Center column level 2 (0,0,1) at (270, 120) -->
+    <polygon points="244,120 270,109 296,120 270,131" fill="#f1f5f9"/>
+    <polygon points="244,120 270,131 270,159 244,148" fill="#e2e8f0"/>
+    <polygon points="270,131 296,120 296,148 270,159" fill="#cbd5e1"/>
+
+    <!-- Center column level 3 (0,0,2) at (270, 92) -->
+    <polygon points="244,92 270,81 296,92 270,103" fill="#f1f5f9"/>
+    <polygon points="244,92 270,103 270,131 244,120" fill="#e2e8f0"/>
+    <polygon points="270,103 296,92 296,120 270,131" fill="#cbd5e1"/>
+
+    <!-- Top-most cube level 4 (0,0,3) at (270, 64) -->
+    <polygon points="244,64 270,53 296,64 270,75" fill="#f1f5f9"/>
+    <polygon points="244,64 270,75 270,103 244,92" fill="#e2e8f0"/>
+    <polygon points="270,75 296,64 296,92 270,103" fill="#cbd5e1"/>
+  </g>
+  <text x="270" y="216" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" fill="#334155">Figure 2</text>
+</svg>

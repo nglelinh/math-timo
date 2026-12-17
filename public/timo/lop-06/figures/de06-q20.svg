@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 155" width="260" height="155">
+  <rect width="260" height="155" fill="#ffffff" rx="6"/>
+  <polygon points="55,30 225,30 195,125 25,125" fill="#ffffff" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="55" y1="30" x2="105" y2="85" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="225" y1="30" x2="105" y2="85" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="195" y1="125" x2="105" y2="85" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="25" y1="125" x2="105" y2="85" stroke="#1e293b" stroke-width="1.4"/>
+  <text x="44" y="24" font-family="serif" font-size="13" font-style="italic" font-weight="bold" fill="#1e293b">A</text>
+  <text x="12" y="136" font-family="serif" font-size="13" font-style="italic" font-weight="bold" fill="#1e293b">B</text>
+  <text x="200" y="136" font-family="serif" font-size="13" font-style="italic" font-weight="bold" fill="#1e293b">C</text>
+  <text x="230" y="24" font-family="serif" font-size="13" font-style="italic" font-weight="bold" fill="#1e293b">D</text>
+  <text x="106" y="75" font-family="serif" font-size="13" font-style="italic" font-weight="bold" fill="#1e293b">P</text>
+</svg>

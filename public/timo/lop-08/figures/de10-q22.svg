@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 150" width="280" height="150">
+  <rect width="280" height="150" fill="#ffffff" rx="6"/>
+  <!-- Rectangle (30, 20) to (250, 130) -->
+  <g stroke="#0f172a" stroke-width="1.4" fill="none" stroke-linejoin="round">
+    <rect x="30" y="20" width="220" height="110"/>
+    <!-- TL to BR -->
+    <line x1="30" y1="20" x2="250" y2="130"/>
+    <!-- Bottom (85, 130) to TR (250, 20) -->
+    <line x1="85" y1="130" x2="250" y2="20"/>
+    <!-- BL (30, 130) to point on TL-BR at x=85 => y = 20 + 0.5*(85-30) = 47.5 -->
+    <line x1="30" y1="130" x2="85" y2="47.5"/>
+    <!-- BR (250, 130) to point on line 2 at x=167.5 => y = 130 - (110/165)*(167.5-85) = 75 -->
+    <line x1="250" y1="130" x2="167.5" y2="75"/>
+  </g>
+</svg>

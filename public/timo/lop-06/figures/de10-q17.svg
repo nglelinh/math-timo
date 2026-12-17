@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200">
+  <!-- Square ABFG: side 18 -> 108px, A=(60,165), B=(168,165), F=(168,57), G=(60,57) -->
+  <!-- Square BCDE: side 16 -> 96px, B=(168,165), C=(264,165), D=(264,69), E=(168,69) -->
+  <rect x="60" y="57" width="108" height="108" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <rect x="168" y="69" width="96" height="96" fill="none" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Shaded triangle CEG -->
+  <polygon points="264,165 168,69 60,57" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.8"/>
+  <!-- Labels -->
+  <text x="54" y="52" font-family="system-ui, sans-serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="end">G</text>
+  <text x="168" y="50" font-family="system-ui, sans-serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">F</text>
+  <text x="174" y="65" font-family="system-ui, sans-serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="start">E</text>
+  <text x="268" y="65" font-family="system-ui, sans-serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="start">D</text>
+  <text x="56" y="182" font-family="system-ui, sans-serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="end">A</text>
+  <text x="168" y="182" font-family="system-ui, sans-serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="middle">B</text>
+  <text x="268" y="182" font-family="system-ui, sans-serif" font-size="13" font-style="italic" fill="#0f172a" text-anchor="start">C</text>
+  <!-- Side lengths -->
+  <text x="52" y="115" font-family="system-ui, sans-serif" font-size="13" fill="#0f172a" text-anchor="end">18 cm</text>
+  <text x="272" y="121" font-family="system-ui, sans-serif" font-size="13" fill="#0f172a" text-anchor="start">16 cm</text>
+</svg>

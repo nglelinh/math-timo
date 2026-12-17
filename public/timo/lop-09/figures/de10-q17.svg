@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 185" width="240" height="185">
+  <rect width="240" height="185" fill="#ffffff" rx="6"/>
+  <!-- Coordinates: A(120,25), B(35,155), C(205,155) -->
+  <!-- D on BC with BD:DC = 2:1 -> D = (148.3, 155) -->
+  <!-- E on AC with CE:EA = 2:1 -> E = (148.3, 68.3) -->
+  <!-- P = intersection of AD and BE:
+       A=(120,25), D=(148.3,155)
+       B=(35,155), E=(148.3,68.3)
+       Using mass points: m_C=1, m_B=0.5, m_A=2 -> P = (2A + 0.5B + C)/3.5 = (132.1, 80.7) -->
+  <polygon points="148.3,68.3 205,155 148.3,155 132.1,80.7" fill="#cbd5e1"/>
+  <g stroke="#1e293b" stroke-width="1.6" fill="none" stroke-linejoin="round">
+    <polygon points="120,25 35,155 205,155"/>
+    <line x1="120" y1="25" x2="148.3" y2="155"/>
+    <line x1="35" y1="155" x2="148.3" y2="68.3"/>
+  </g>
+  <g font-family="Georgia, serif" font-size="13" font-style="italic" fill="#1e293b" text-anchor="middle">
+    <text x="120" y="18">A</text>
+    <text x="23" y="160">B</text>
+    <text x="217" y="160">C</text>
+    <text x="148.3" y="172">D</text>
+    <text x="160" y="66">E</text>
+    <text x="122" y="75">P</text>
+  </g>
+</svg>

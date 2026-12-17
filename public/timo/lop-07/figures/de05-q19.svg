@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" width="240" height="190">
+  <!-- Rectangle A(40,25), B(190,25), C(190,155), D(40,155) -->
+  <!-- E on AD: (40,75) -->
+  <!-- F midpoint of CE: (115, 115) -->
+  <!-- G midpoint of BF: (152.5, 70) -->
+  <!-- H midpoint of CG: (171.25, 112.5) -->
+  <!-- I midpoint of BH: (180.6, 68.75) -->
+  <g fill="none" stroke="#111" stroke-width="1.6" stroke-linejoin="round">
+    <rect x="40" y="25" width="150" height="130"/>
+    <line x1="40" y1="75" x2="190" y2="25"/>
+    <line x1="40" y1="75" x2="190" y2="155"/>
+    <line x1="190" y1="25" x2="115" y2="115"/>
+    <line x1="190" y1="155" x2="152.5" y2="70"/>
+    <line x1="190" y1="25" x2="171.25" y2="112.5"/>
+    <line x1="190" y1="155" x2="180.6" y2="68.75"/>
+  </g>
+  <g font-family="serif" font-style="italic" font-size="14" fill="#111">
+    <text x="34" y="18" text-anchor="end">A</text>
+    <text x="195" y="18" text-anchor="start">B</text>
+    <text x="195" y="170" text-anchor="start">C</text>
+    <text x="34" y="170" text-anchor="end">D</text>
+    <text x="31" y="79" text-anchor="end">E</text>
+    <text x="112" y="131" text-anchor="middle">F</text>
+    <text x="145" y="66" text-anchor="end">G</text>
+    <text x="167" y="128" text-anchor="end">H</text>
+    <text x="176" y="65" text-anchor="end">I</text>
+  </g>
+</svg>
