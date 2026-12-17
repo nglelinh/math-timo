@@ -50,13 +50,13 @@ $$50,\ 49,\ 47,\ 44,\ 40,\ \text{♫},\ \dots$$
 - C. 21
 - D. 16
 
-**Câu 5.** Each cupcake costs \\$2. Alice had \\$23 and she bought 7 cupcakes. How much money did she have left?
+**Câu 5.** Each cupcake costs 2 dollars. Alice had 23 dollars and she bought 7 cupcakes. How much money did she have left?
 *Mỗi cái bánh có giá 2 đô. Alice có 23 đô và cô bé mua 7 cái bánh. Hỏi khi đó cô bé còn lại bao nhiêu tiền?*
 
-- A. \\$14
-- B. \\$9
-- C. \\$21
-- D. \\$8
+- A. 14 dollars
+- B. 9 dollars
+- C. 21 dollars
+- D. 8 dollars
 
 ---
 

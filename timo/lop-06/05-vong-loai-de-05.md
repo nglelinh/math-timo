@@ -49,8 +49,8 @@ A. $$1^{\text{st}}$$ column &emsp; B. $$2^{\text{nd}}$$ column &emsp; C. $$3^{\t
 
 ---
 
-**Câu 5.** The original cost of a teddy bear is \\$200. If the marked price is \\$240, what is the profit margin in percentage?
-*Giá gốc của 1 chú gấu teddy là \\$200. Nếu giá niêm yết là \\$240 thì lợi nhuận là bao nhiêu phần trăm?*
+**Câu 5.** The original cost of a teddy bear is 200 dollars. If the marked price is 240 dollars, what is the profit margin in percentage?
+*Giá gốc của 1 chú gấu teddy là 200 đô. Nếu giá niêm yết là 240 đô thì lợi nhuận là bao nhiêu phần trăm?*
 
 A. 10% &emsp; B. 11% &emsp; C. 21% &emsp; D. 20%
 

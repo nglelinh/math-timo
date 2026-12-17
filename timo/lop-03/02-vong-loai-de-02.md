@@ -184,7 +184,7 @@ A. 46 &emsp; B. 51 &emsp; C. 50 &emsp; D. 25
 
 A. 5 &emsp; B. 9 &emsp; C. 12 &emsp; D. 10
 
-**22.** Candy has five coins worth 50 cents each, three \\$1 notes and two \\$2 notes. In how many different ways can she pay for a toy worth \\$3 without receiving change, given that \\$1 = 100 cents?
+**22.** Candy has five coins worth 50 cents each, three 1-dollar notes and two 2-dollar notes. In how many different ways can she pay for a toy worth 3 dollars without receiving change, given that 1 dollar = 100 cents?
 
 *Candy có năm xu 50 cent, ba tờ 1 đô và hai tờ 2 đô. Hỏi cô bé có bao nhiêu cách khác nhau để trả cho một món đồ chơi giá 3 đô mà không cần tiền trả lại, biết rằng 1 đô bằng 100 cents?*
 

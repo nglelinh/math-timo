@@ -134,7 +134,7 @@ $$7,\ 21,\ 36,\ 52,\ \underline{\quad}$$
 
 *Các số được chọn ra từ 80 số nguyên từ 1 đến 80. Hỏi cần chọn ngẫu nhiên ít nhất bao nhiêu số để chắc chắn có hai số mà hiệu là bội của 9?*
 
-**24.** Chris has 30 \\$1 coins, 20 \\$2 coins and 60 \\$5 coins. Each book costs \\$22 and \\$3 discount for every 3 books. At most how many book(s) can he buy?
+**24.** Chris has 30 1-dollar coins, 20 2-dollar coins and 60 5-dollar coins. Each book costs 22 dollars and 3 dollars discount for every 3 books. At most how many book(s) can he buy?
 
 *Chris có 30 đồng 1 đô, 20 đồng 2 đô và 60 đồng 5 đô. Mỗi quyển sách giá 22 đô và cứ mua 3 quyển được giảm 3 đô. Hỏi cậu bé có thể mua nhiều nhất bao nhiêu quyển sách?*
 

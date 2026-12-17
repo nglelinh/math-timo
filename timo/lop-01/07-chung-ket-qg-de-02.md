@@ -151,8 +151,8 @@ $$95,\; 84,\; 73,\; 62,\; 51,\; \dots$$
 
 ### Combinatorics / Tổ hợp
 
-**Câu 21.** Alice has five \\$5 coins. At most how many \\$2 coins can she exchange?  
-*Alice có 5 đồng xu \\$5. Hỏi cô ấy có thể đổi được nhiều nhất bao nhiêu đồng xu \\$2?*
+**Câu 21.** Alice has five 5-dollar coins. At most how many 2-dollar coins can she exchange?  
+*Alice có 5 đồng xu 5 đô. Hỏi cô ấy có thể đổi được nhiều nhất bao nhiêu đồng xu 2 đô?*
 
 ---
 
@@ -242,7 +242,7 @@ $$20191982,\quad 20192641,\quad 2019845,\quad 20099521$$
 <li><strong>Câu 18 (24):</strong> Hình 2 ghép từ 4 khối giống Hình 1, nên có \(4 \times 6 = 24\) khối lập phương.</li>
 <li><strong>Câu 19 (12):</strong> Cạnh trên (3 đoạn), cạnh đáy (3 đoạn), cạnh phải (3 đoạn), cạnh trái (1), đoạn thẳng đứng giữa (1), đoạn chéo (1): \(3 + 3 + 3 + 1 + 1 + 1 = 12\) đoạn thẳng.</li>
 <li><strong>Câu 20 (11):</strong> Đa giác có 11 đỉnh nên có \(11\) góc bên trong.</li>
-<li><strong>Câu 21 (12):</strong> Tổng số tiền là \(5 \times 5 = 25\) đô. Đổi được nhiều nhất \(25 : 2 = 12\) đồng xu \\$2 (dư \\$1).</li>
+<li><strong>Câu 21 (12):</strong> Tổng số tiền là \(5 \times 5 = 25\) đô. Đổi được nhiều nhất \(25 : 2 = 12\) đồng xu 2 đô (dư 1 đô).</li>
 <li><strong>Câu 22 (650):</strong> Chọn chữ số tận cùng chẵn nhỏ hơn hoặc chọn lớn nhất ở đầu: \(650\).</li>
 <li><strong>Câu 23 (42):</strong> Chọn 4 chữ số nhỏ nhất \(1, 2, 5, 7\); xếp \(1, 2\) ở hàng chục và \(5, 7\) ở hàng đơn vị: \(15 + 27 = 42\).</li>
 <li><strong>Câu 24 (3):</strong> Kết quả lần lượt là \(21, 6, 97, 113, 9, 10\). Có \(3\) số có 2 chữ số là \(21, 97, 10\).</li>

@@ -12,7 +12,7 @@ permalink: /timo/lop-09/05-vong-loai-de-05/
 
 ## Logical Thinking / Tư duy lô-gic
 
-**Câu 1.** Billy has some \\$1, \\$2 and \\$5 coins. The number of \\$1 coins is 12 times of that of \\$2 coins. Billy has \\$100 in total. Find the number of \\$5 coins.
+**Câu 1.** Billy has some 1-dollar, 2-dollar and 5-dollar coins. The number of 1-dollar coins is 12 times of that of 2-dollar coins. Billy has 100 dollars in total. Find the number of 5-dollar coins.
 *Billy có các đồng xu 1 đô, 2 đô và 5 đô. Số đồng xu 1 đô gấp 12 lần số đồng xu 2 đô. Tổng số tiền Billy có là 100 đô. Tìm số đồng xu 5 đô.*
 
 A. 2 &emsp; B. 4 &emsp; C. 5 &emsp; D. 6
@@ -230,7 +230,7 @@ A. 50 &emsp; B. 51 &emsp; C. 52 &emsp; D. 53
 </table>
 
 <ol>
-<li><strong>D.</strong> Gọi số đồng \\$2 là \(x\) (\(x \ge 1\)), số đồng \\$1 là \(12x\), số đồng \\$5 là \(z\) (\(z \ge 1\)). Ta có \(12x + 2x + 5z = 100 \Rightarrow 14x + 5z = 100\). Suy ra \(14x\) chia hết cho 5 \(\Rightarrow x = 5 \Rightarrow 70 + 5z = 100 \Rightarrow z = 6\).</li>
+<li><strong>D.</strong> Gọi số đồng 2 đô là \(x\) (\(x \ge 1\)), số đồng 1 đô là \(12x\), số đồng 5 đô là \(z\) (\(z \ge 1\)). Ta có \(12x + 2x + 5z = 100 \Rightarrow 14x + 5z = 100\). Suy ra \(14x\) chia hết cho 5 \(\Rightarrow x = 5 \Rightarrow 70 + 5z = 100 \Rightarrow z = 6\).</li>
 <li><strong>A.</strong> Trung bình cộng của 10 số lẻ liên tiếp là \(\frac{300}{10} = 30\), nên hai số ở giữa là 29 và 31. Số nhỏ nhất là \(29 - 2 \times 4 = 21\).</li>
 <li><strong>A.</strong> Trong lịch, \(b = a + 1\), \(c = a + 7\), \(d = a + 8\). Do đó \(4a + 16 = 40 \Rightarrow a = 6\) (thứ Tư). Vì ngày 6 tháng Ba là thứ Tư nên ngày 1 tháng Ba (trước đó 5 ngày) là thứ Sáu.</li>
 <li><strong>B.</strong> Hai số chính phương có 2 chữ số cách nhau \(10 - 1 = 9\) đơn vị là \(16 = 4^2\) và \(25 = 5^2\). Tổng của 10 số từ 16 đến 25 là \(\frac{(16 + 25) \times 10}{2} = 205\).</li>

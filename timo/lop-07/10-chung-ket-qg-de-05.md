@@ -27,8 +27,8 @@ permalink: /timo/lop-07/10-chung-ket-qg-de-05/
 
 ---
 
-**Câu 3.** There are some \\$1, \\$2 and \\$5 coins. The number of \\$1 coins is 12 times of that of \\$2 coins. The total value of coins is \\$100. Find the number of \\$5 coins.
-*Có một số đồng xu mệnh giá \\$1, \\$2 và \\$5. Số đồng xu \\$1 gấp 12 lần số đồng xu \\$2. Tổng giá trị của các đồng xu là \\$100. Tìm số đồng xu \\$5.*
+**Câu 3.** There are some 1-dollar, 2-dollar and 5-dollar coins. The number of 1-dollar coins is 12 times of that of 2-dollar coins. The total value of coins is 100 dollars. Find the number of 5-dollar coins.
+*Có một số đồng xu mệnh giá 1 đô, 2 đô và 5 đô. Số đồng xu 1 đô gấp 12 lần số đồng xu 2 đô. Tổng giá trị của các đồng xu là 100 đô. Tìm số đồng xu 5 đô.*
 
 ---
 
@@ -192,7 +192,7 @@ What is the number written by John?
 <ol>
 <li><strong>C.</strong> Vì có 4 phát biểu và chỉ có đúng 1 phát biểu đúng, nên có đúng 3 phát biểu sai. Do đó phát biểu C đúng.</li>
 <li><strong>216.</strong> Phân tích thừa số: \(21 = 3 \times 7\), \(24 = 2^3 \times 3\), \(36 = 2^2 \times 3^2\), \(38 = 2 \times 19\), \(65 = 5 \times 13\), \(77 = 7 \times 11\), \(95 = 5 \times 19\), \(143 = 11 \times 13\). Đưa \(36\) vào nhóm 1: để cân bằng lũy thừa của \(2, 3, 5, 7, 11, 13, 19\), nhóm 1 gồm \(36, 38, 65, 77\) (tổng \(36 + 38 + 65 + 77 = 216\)), nhóm 2 gồm \(21, 24, 95, 143\) (tích hai nhóm đều bằng \(2^3 \cdot 3^2 \cdot 5 \cdot 7 \cdot 11 \cdot 13 \cdot 19\)).</li>
-<li><strong>6.</strong> Gọi số đồng xu \\$2 là \(x\), số đồng xu \\$1 là \(12x\), số đồng xu \\$5 là \(y\). Ta có \(12x + 2x + 5y = 100 \Rightarrow 14x + 5y = 100\). Vì \(14x\) chia hết cho 5 nên \(x = 5\) (thử \(x = 0\) hoặc \(x = 10\) không hợp lý nếu có đủ 3 loại hoặc \(14x < 100\)), suy ra \(5y = 100 - 70 = 30 \Rightarrow y = 6\).</li>
+<li><strong>6.</strong> Gọi số đồng xu 2 đô là \(x\), số đồng xu 1 đô là \(12x\), số đồng xu 5 đô là \(y\). Ta có \(12x + 2x + 5y = 100 \Rightarrow 14x + 5y = 100\). Vì \(14x\) chia hết cho 5 nên \(x = 5\) (thử \(x = 0\) hoặc \(x = 10\) không hợp lý nếu có đủ 3 loại hoặc \(14x < 100\)), suy ra \(5y = 100 - 70 = 30 \Rightarrow y = 6\).</li>
 <li><strong>8521.</strong> Từ lần đoán 1 (`8921` đúng 3 vị trí) và lần đoán 3 (`3501` đúng 2 vị trí): hàng đơn vị là `1` (chung ở cả hai), và trong `3, 5, 0` có 1 chữ số đúng vị trí. Kết hợp lần đoán 2 (`4782` có 2 chữ số đúng nhưng sai vị trí): `8` và `2` đều có mặt ở `8921` đúng vị trí, nên số cần tìm là `8521` (khớp `8_21` với `8921`, `5` ở hàng trăm khớp `3501`, `8` và `2` sai vị trí ở `4782`).</li>
 <li><strong>8.</strong> Nếu có \(k\) bạn mượn 7 quyển và \(42 - k\) bạn mượn tối đa 6 quyển, tổng số sách tối đa là \(7k + 6(42 - k) = 252 + k \ge 260 \Rightarrow k \ge 8\).</li>
 <li><strong>8.</strong> Từ \(a^2 = a + 2 \Rightarrow a^3 - 3a + 6 = a(a + 2) - 3a + 6 = a^2 - a + 6 = (a^2 - a - 2) + 8 = 8\).</li>

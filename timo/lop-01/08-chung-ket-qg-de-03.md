@@ -174,8 +174,8 @@ $$1 + 3,\quad 2 + 4,\quad 3 + 5,\quad 8 + 4,\quad 2 + 5,\quad 2 + 4$$
 
 ---
 
-**Câu 25.** Peter has 12 \\$1 coins. How many \\$2 coin(s) can he exchange?  
-*Peter có 12 đồng xu \\$1. Hỏi cậu ấy có thể đổi được bao nhiêu đồng xu \\$2?*
+**Câu 25.** Peter has 12 1-dollar coins. How many 2-dollar coin(s) can he exchange?  
+*Peter có 12 đồng xu 1 đô. Hỏi cậu ấy có thể đổi được bao nhiêu đồng xu 2 đô?*
 
 ---
 
@@ -245,7 +245,7 @@ $$1 + 3,\quad 2 + 4,\quad 3 + 5,\quad 8 + 4,\quad 2 + 5,\quad 2 + 4$$
 <li><strong>Câu 22 (1):</strong> Kết quả lần lượt là \(4, 6, 8, 12, 7, 6\). Chỉ có \(7\) là số lẻ (1 số).</li>
 <li><strong>Câu 23 (51):</strong> Chọn \(1, 3\) ở hàng chục và \(4, 7\) ở hàng đơn vị: \(14 + 37 = 51\).</li>
 <li><strong>Câu 24 (19):</strong> Số chẵn lớn nhất có 1 chữ số là \(8\); số lẻ nhỏ nhất có 2 chữ số là \(11\). Tổng bằng \(8 + 11 = 19\).</li>
-<li><strong>Câu 25 (6):</strong> \(12 : 2 = 6\) đồng xu \\$2.</li>
+<li><strong>Câu 25 (6):</strong> \(12 : 2 = 6\) đồng xu 2 đô.</li>
 </ul>
 
 </details>

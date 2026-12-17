@@ -269,7 +269,7 @@ D. 8
 
 ---
 
-**Câu 23.** Adam has one \\$1 coin, one \\$2 coin and one \\$5 coin. At most how many toy car(s) can he buy, given that each toy car costs \\$2?  
+**Câu 23.** Adam has one 1-dollar coin, one 2-dollar coin and one 5-dollar coin. At most how many toy car(s) can he buy, given that each toy car costs 2 dollars?  
 *Adam có một đồng xu 1 đô, một đồng xu 2 đô và một đồng xu 5 đô. Hỏi cậu bé có thể mua được nhiều nhất bao nhiêu chiếc xe ô tô đồ chơi, biết rằng mỗi chiếc xe trị giá 2 đô?*
 
 A. 2  

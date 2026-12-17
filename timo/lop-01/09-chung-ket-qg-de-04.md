@@ -170,8 +170,8 @@ $$\bigcirc \;\square \;\square \;\triangle \;\bigcirc \;\square \;\square \;\tri
 
 ---
 
-**Câu 25.** Peter has 4 \\$1 coins, 2 \\$5 coins and 1 \\$10 coin, what is the maximum number of the souvenir that he can buy if each souvenir costs \\$3?  
-*Peter có 4 đồng xu \\$1, 2 đồng xu \\$5 và 1 đồng xu \\$10, hỏi bạn ấy có thể mua được nhiều nhất bao nhiêu món đồ lưu niệm biết mỗi món giá \\$3?*
+**Câu 25.** Peter has 4 1-dollar coins, 2 5-dollar coins and 1 10-dollar coin, what is the maximum number of the souvenir that he can buy if each souvenir costs 3 dollars?  
+*Peter có 4 đồng xu 1 đô, 2 đồng xu 5 đô và 1 đồng xu 10 đô, hỏi bạn ấy có thể mua được nhiều nhất bao nhiêu món đồ lưu niệm biết mỗi món giá 3 đô?*
 
 ---
 

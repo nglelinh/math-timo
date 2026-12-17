@@ -130,8 +130,8 @@ $$21,\ 33,\ 45,\ 57,\ 69,\ \dots$$
 **Câu 24.** What is the smallest 5-digit number by using 0, 1, 2, 3 and 4? (Each digit can only be used once).
 *Tìm số có 5 chữ số nhỏ nhất lập từ các chữ số 0, 1, 2, 3 và 4 (mỗi chữ số chỉ được dùng một lần).*
 
-**Câu 25.** Peter has 7 \\$1 coins, 2 \\$2 coins and 1 \\$5 coin, how many way(s) can he buy for a souvenir costed \\$7 without any changes?
-*Peter có 7 đồng \\$1, 2 đồng \\$2 và 1 đồng \\$5. Hỏi cậu ấy có bao nhiêu cách trả tiền vừa đủ (không cần thối lại) để mua một món đồ lưu niệm giá \\$7?*
+**Câu 25.** Peter has 7 1-dollar coins, 2 2-dollar coins and 1 5-dollar coin, how many way(s) can he buy for a souvenir costed 7 dollars without any changes?
+*Peter có 7 đồng 1 đô, 2 đồng 2 đô và 1 đồng 5 đô. Hỏi cậu ấy có bao nhiêu cách trả tiền vừa đủ (không cần thối lại) để mua một món đồ lưu niệm giá 7 đô?*
 
 ---
 
@@ -180,7 +180,7 @@ $$21,\ 33,\ 45,\ 57,\ 69,\ \dots$$
   <li><strong>Câu 22 (12):</strong> Chữ số hàng đơn vị là số chẵn nên có 3 cách chọn (2, 4, 6). Chữ số hàng chục có \(5 - 1 = 4\) cách chọn. Có \(3 \times 4 = 12\) số chẵn.</li>
   <li><strong>Câu 23 (40):</strong> Số cách đi là \(2 \times 5 \times 4 = 40\) cách.</li>
   <li><strong>Câu 24 (10234):</strong> Chữ số hàng chục nghìn nhỏ nhất khác 0 là 1, tiếp theo xếp tăng dần 0, 2, 3, 4 được số 10234.</li>
-  <li><strong>Câu 25 (5):</strong> Liệt kê các cách trả đủ \(\\$7\): (1) \(\\$5 + \\$2\); (2) \(\\$5 + \\$1 + \\$1\); (3) \(\\$2 + \\$2 + \\$1 + \\$1 + \\$1\); (4) \(\\$2 + \\$1\times 5\); (5) \(\\$1\times 7\). Tổng cộng có 5 cách.</li>
+  <li><strong>Câu 25 (5):</strong> Liệt kê các cách trả đủ \(7\) đô: (1) \(5 + 2\) đô; (2) \(5 + 1 + 1\) đô; (3) \(2 + 2 + 1 + 1 + 1\) đô; (4) \(2 + 1\times 5\) đô; (5) \(1\times 7\) đô. Tổng cộng có 5 cách.</li>
 </ul>
 
 </details>

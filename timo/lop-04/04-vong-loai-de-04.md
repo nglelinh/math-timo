@@ -142,7 +142,7 @@ permalink: /timo/lop-04/04-vong-loai-de-04/
 
     A. 13 &emsp; B. 14 &emsp; C. 15 &emsp; D. 12
 
-23. Alice has 40 coins, including \\$1 and \\$2 coins. She has \\$58 in total. How many \\$1 coins does she have?  
+23. Alice has 40 coins, including 1-dollar and 2-dollar coins. She has 58 dollars in total. How many 1-dollar coins does she have?  
     *Alice có 40 đồng xu, gồm xu 1 đô và xu 2 đô. Cô ấy có tất cả 58 đô. Hỏi cô ấy có bao nhiêu đồng xu 1 đô?*
 
     A. 22 &emsp; B. 18 &emsp; C. 36 &emsp; D. 4

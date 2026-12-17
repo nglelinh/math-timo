@@ -124,8 +124,8 @@ $$15 + 13,\quad 19 - 7,\quad 14 - 9,\quad 5 + 9,\quad 19 - 10,\quad 11 - 8,\quad
 **Câu 24.** What is the smallest 4-digit number by using 0, 2, 4, 6 and 8? (Each digit can only be used once).
 *Tìm số có 4 chữ số nhỏ nhất lập từ các chữ số 0, 2, 4, 6 và 8 (mỗi chữ số chỉ được sử dụng một lần).*
 
-**Câu 25.** Peter has 6 \\$1 coins, 2 \\$2 coins and 4 \\$5 coins. At most how many souvenir(s) can he buy for a souvenir costing \\$6?
-*Peter có 6 đồng \\$1, 2 đồng \\$2 và 4 đồng \\$5. Hỏi cậu ấy có thể mua nhiều nhất bao nhiêu món quà lưu niệm biết mỗi món giá \\$6?*
+**Câu 25.** Peter has 6 1-dollar coins, 2 2-dollar coins and 4 5-dollar coins. At most how many souvenir(s) can he buy for a souvenir costing 6 dollars?
+*Peter có 6 đồng 1 đô, 2 đồng 2 đô và 4 đồng 5 đô. Hỏi cậu ấy có thể mua nhiều nhất bao nhiêu món quà lưu niệm biết mỗi món giá 6 đô?*
 
 ---
 
@@ -174,7 +174,7 @@ $$15 + 13,\quad 19 - 7,\quad 14 - 9,\quad 5 + 9,\quad 19 - 10,\quad 11 - 8,\quad
   <li><strong>Câu 22 (9):</strong> Chữ số hàng đơn vị là số lẻ nên có 3 cách chọn (3, 5, 7). Chữ số hàng chục khác 0 và khác hàng đơn vị nên có \(5 - 2 = 3\) cách chọn. Có \(3 \times 3 = 9\) số lẻ.</li>
   <li><strong>Câu 23 (24):</strong> Số cách đi là \(2 \times 4 \times 3 = 24\) cách.</li>
   <li><strong>Câu 24 (2046):</strong> Chữ số hàng nghìn nhỏ nhất khác 0 là 2, các chữ số tiếp theo xếp tăng dần là 0, 4, 6. Số đó là 2046.</li>
-  <li><strong>Câu 25 (5):</strong> Tổng số tiền Peter có là \(6 \times 1 + 2 \times 2 + 4 \times 5 = 6 + 4 + 20 = 30\) đô. Với các đồng xu hiện có, Peter có thể trả vừa khít \(30 \div 6 = 5\) món quà (ví dụ: 4 bộ \(\\$5+\\$1\) và 1 bộ \(\\$2+\\$2+\\$1+\\$1\)).</li>
+  <li><strong>Câu 25 (5):</strong> Tổng số tiền Peter có là \(6 \times 1 + 2 \times 2 + 4 \times 5 = 6 + 4 + 20 = 30\) đô. Với các đồng xu hiện có, Peter có thể trả vừa khít \(30 \div 6 = 5\) món quà (ví dụ: 4 bộ \(5+1\) đô và 1 bộ \(2+2+1+1\) đô).</li>
 </ul>
 
 </details>

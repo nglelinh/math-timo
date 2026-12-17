@@ -38,13 +38,13 @@ $$2,\ 6,\ 12,\ 20,\ 30,\ 42,\ \text{__}$$
 - C. 57
 - D. 58
 
-**Câu 4.** John goes to school by bus and he needs to pay \\$5 each time. How much does he have to pay if he goes to school and goes back home during a week by bus?
-*John đi đến trường bằng xe buýt và anh ấy cần trả \\$5 mỗi lần. Hỏi anh ấy phải trả bao nhiêu tiền nếu anh ấy đi đến trường và đi về nhà trong một tuần bằng xe buýt?*
+**Câu 4.** John goes to school by bus and he needs to pay 5 dollars each time. How much does he have to pay if he goes to school and goes back home during a week by bus?
+*John đi đến trường bằng xe buýt và anh ấy cần trả 5 đô mỗi lần. Hỏi anh ấy phải trả bao nhiêu tiền nếu anh ấy đi đến trường và đi về nhà trong một tuần bằng xe buýt?*
 
-- A. \\$30
-- B. \\$35
-- C. \\$65
-- D. \\$70
+- A. 30 dollars
+- B. 35 dollars
+- C. 65 dollars
+- D. 70 dollars
 
 **Câu 5.** According to the pattern shown below, how many $$\otimes$$ are there in the 13th group?
 *Dựa vào quy luật dưới đây, có bao nhiêu $$\otimes$$ trong nhóm thứ 13?*
@@ -246,8 +246,8 @@ $$1,\ 5,\ 6,\ 11,\ 17,\ 28,\ \dots$$
 - C. 10
 - D. 11
 
-**Câu 25.** Jack has 4 \\$1 coins, 3 \\$2 coins and 2 \\$5 coins, how many different values of a product can he buy without any changes?
-*Jack có 4 đồng \\$1, 3 đồng \\$2 và 2 đồng \\$5, hỏi có bao nhiêu giá trị khác nhau của một món hàng mà anh ấy có thể mua mà không có tiền thừa trả lại?*
+**Câu 25.** Jack has 4 1-dollar coins, 3 2-dollar coins and 2 5-dollar coins, how many different values of a product can he buy without any changes?
+*Jack có 4 đồng 1 đô, 3 đồng 2 đô và 2 đồng 5 đô, hỏi có bao nhiêu giá trị khác nhau của một món hàng mà anh ấy có thể mua mà không có tiền thừa trả lại?*
 
 - A. 10
 - B. 15
@@ -301,7 +301,7 @@ $$1,\ 5,\ 6,\ 11,\ 17,\ 28,\ \dots$$
   <li><strong>Câu 22 (A):</strong> Chữ số hàng nghìn khác 0 nên nhỏ nhất là 3, tiếp theo chọn 0, 5, 7 được số 3057.</li>
   <li><strong>Câu 23 (C):</strong> Số cách chọn 2 trong 5 học sinh là \(\frac{5 \times 4}{2} = 10\) cách.</li>
   <li><strong>Câu 24 (A):</strong> Xét tính chẵn lẻ của dãy: Lẻ, Lẻ, Chẵn, Lẻ, Lẻ, Chẵn, ... (chu kỳ 3 số: Lẻ, Lẻ, Chẵn). Trong 26 số đầu tiên có \(26 = 3 \times 8 + 2\), nên có 8 số chẵn (2 số dư đầu chu kỳ đều là số lẻ).</li>
-  <li><strong>Câu 25 (C):</strong> Tổng số tiền tối đa Jack có là \(4 \times 1 + 3 \times 2 + 2 \times 5 = 20\) đô. Với 4 đồng \\$1 và 3 đồng \\$2, Jack có thể tạo mọi giá trị từ 1 đến 10 đô; kết hợp thêm 0, 1 hoặc 2 đồng \\$5 sẽ tạo được mọi giá trị nguyên từ 1 đến 20 đô. Vậy có 20 giá trị khác nhau.</li>
+  <li><strong>Câu 25 (C):</strong> Tổng số tiền tối đa Jack có là \(4 \times 1 + 3 \times 2 + 2 \times 5 = 20\) đô. Với 4 đồng 1 đô và 3 đồng 2 đô, Jack có thể tạo mọi giá trị từ 1 đến 10 đô; kết hợp thêm 0, 1 hoặc 2 đồng 5 đô sẽ tạo được mọi giá trị nguyên từ 1 đến 20 đô. Vậy có 20 giá trị khác nhau.</li>
 </ul>
 
 </details>

@@ -19,8 +19,8 @@ A. 9 &emsp; B. 11 &emsp; C. 6 &emsp; D. 12
 
 ---
 
-**Câu 2.** The admission ticket at a fair is \\$2 for children and \\$4 for adults. On a certain day, 2000 people entered the fair and \\$5200 was collected. How many children attended the fair that day?
-*Vé vào cửa của một hội chợ là \\$2 cho trẻ em và \\$4 cho người lớn. Một ngày nọ, có 2000 người tham gia hội chợ và người ta thu được tất cả \\$5200. Hỏi hôm đó có bao nhiêu đứa trẻ tham gia hội chợ?*
+**Câu 2.** The admission ticket at a fair is 2 dollars for children and 4 dollars for adults. On a certain day, 2000 people entered the fair and 5200 dollars was collected. How many children attended the fair that day?
+*Vé vào cửa của một hội chợ là 2 đô cho trẻ em và 4 đô cho người lớn. Một ngày nọ, có 2000 người tham gia hội chợ và người ta thu được tất cả 5200 đô. Hỏi hôm đó có bao nhiêu đứa trẻ tham gia hội chợ?*
 
 A. 600 &emsp; B. 1400 &emsp; C. 1500 &emsp; D. 500
 

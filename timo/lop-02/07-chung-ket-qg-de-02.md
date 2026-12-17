@@ -130,8 +130,8 @@ $$6\ \text{____}\ 4\ \text{____}\ 3\ \text{____}\ 2 = 29$$
 **Câu 23.** Pick 3 from 9 competitors to get gold, silver, bronze reward. How many different combination(s) is/are there?
 *Chọn 3 trong 9 vận động viên để trao các giải vàng, bạc, đồng. Hỏi có bao nhiêu cách lựa chọn khác nhau?*
 
-**Câu 24.** Chris has ten \\$1 coins, nine \\$2 coins and three \\$5 coins, at most how many book(s) can he buy given that each book costs \\$4?
-*Chris có 10 đồng \\$1, 9 đồng \\$2 và 3 đồng \\$5, hỏi cậu ấy có thể mua nhiều nhất bao nhiêu quyển sách biết mỗi quyển giá \\$4?*
+**Câu 24.** Chris has ten 1-dollar coins, nine 2-dollar coins and three 5-dollar coins, at most how many book(s) can he buy given that each book costs 4 dollars?
+*Chris có 10 đồng 1 đô, 9 đồng 2 đô và 3 đồng 5 đô, hỏi cậu ấy có thể mua nhiều nhất bao nhiêu quyển sách biết mỗi quyển giá 4 đô?*
 
 **Câu 25.** Which number below is the greatest?
 *Số nào dưới đây là lớn nhất?*

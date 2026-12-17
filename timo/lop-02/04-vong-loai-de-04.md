@@ -249,8 +249,8 @@ $$1,\ 2,\ 3,\ 5,\ 8,\ 13,\ \dots$$
 - C. 10
 - D. 13
 
-**Câu 25.** Alice has 5 \\$1 coins, 4 \\$2 coins and 5 \\$5 coins, how many values of a product can she buy without any changes?
-*Alice có 5 đồng \\$1, 4 đồng \\$2 và 5 đồng \\$5, hỏi có bao nhiêu giá trị của một món hàng cô ấy có thể mua mà không có tiền thừa trả lại?*
+**Câu 25.** Alice has 5 1-dollar coins, 4 2-dollar coins and 5 5-dollar coins, how many values of a product can she buy without any changes?
+*Alice có 5 đồng 1 đô, 4 đồng 2 đô và 5 đồng 5 đô, hỏi có bao nhiêu giá trị của một món hàng cô ấy có thể mua mà không có tiền thừa trả lại?*
 
 - A. 34
 - B. 35
@@ -304,7 +304,7 @@ $$1,\ 2,\ 3,\ 5,\ 8,\ 13,\ \dots$$
   <li><strong>Câu 22 (A):</strong> Xếp các chữ số theo thứ tự giảm dần ta được số lớn nhất là 8642.</li>
   <li><strong>Câu 23 (C):</strong> Số cách chọn 2 trong 10 học sinh là \(\frac{10 \times 9}{2} = 45\) cách.</li>
   <li><strong>Câu 24 (C):</strong> Tính chẵn lẻ của dãy: Lẻ, Chẵn, Lẻ, Lẻ, Chẵn, Lẻ, ... (chu kỳ 3 số: Lẻ, Chẵn, Lẻ). Từ số thứ 4 đến số thứ 18 có \(18 - 4 + 1 = 15\) số, gồm đúng \(15 : 3 = 5\) chu kỳ trọn vẹn. Mỗi chu kỳ có 2 số lẻ nên có \(5 \times 2 = 10\) số lẻ.</li>
-  <li><strong>Câu 25 (D):</strong> Tổng số tiền tối đa là \(5 \times 1 + 4 \times 2 + 5 \times 5 = 38\) đô. Với 5 đồng \\$1 và 4 đồng \\$2 có thể tạo mọi giá trị từ 1 đến 13 đô; kết hợp thêm các đồng \\$5 sẽ tạo được mọi giá trị nguyên từ 1 đến 38 đô. Vậy có 38 giá trị.</li>
+  <li><strong>Câu 25 (D):</strong> Tổng số tiền tối đa là \(5 \times 1 + 4 \times 2 + 5 \times 5 = 38\) đô. Với 5 đồng 1 đô và 4 đồng 2 đô có thể tạo mọi giá trị từ 1 đến 13 đô; kết hợp thêm các đồng 5 đô sẽ tạo được mọi giá trị nguyên từ 1 đến 38 đô. Vậy có 38 giá trị.</li>
 </ul>
 
 </details>

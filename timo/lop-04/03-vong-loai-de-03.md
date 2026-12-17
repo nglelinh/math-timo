@@ -142,7 +142,7 @@ permalink: /timo/lop-04/03-vong-loai-de-03/
 
     A. 8 &emsp; B. 2 &emsp; C. 4 &emsp; D. 6
 
-23. Andy has 13 \\$1 and \\$2 coins altogether. He has \\$20 in total. How many \\$1 coins does he have?  
+23. Andy has 13 1-dollar and 2-dollar coins altogether. He has 20 dollars in total. How many 1-dollar coins does he have?  
     *Andy có 13 xu gồm xu 1 đô và xu 2 đô. Anh ấy có tất cả 20 đô. Hỏi anh ấy có bao nhiêu xu 1 đô?*
 
     A. 9 &emsp; B. 8 &emsp; C. 7 &emsp; D. 6

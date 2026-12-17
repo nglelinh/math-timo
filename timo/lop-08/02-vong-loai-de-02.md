@@ -47,7 +47,7 @@ A. 2 &emsp; B. 4 &emsp; C. 6 &emsp; D. 8
 
 ---
 
-**Câu 5.** A jigsaw puzzle costs \\$8, a teddy bear costs \\$4 and a doll costs \\$5. Teacher bought 14 toys including jigsaw puzzles, teddy bears and dolls. She had to pay \\$92 altogether. How many teddy bears did she buy?
+**Câu 5.** A jigsaw puzzle costs 8 dollars, a teddy bear costs 4 dollars and a doll costs 5 dollars. Teacher bought 14 toys including jigsaw puzzles, teddy bears and dolls. She had to pay 92 dollars altogether. How many teddy bears did she buy?
 *Một bộ ghép hình giá 8 đô, một con gấu bông giá 4 đô và một con búp bê giá 5 đô. Cô giáo mua 14 món đồ chơi gồm bộ ghép hình, gấu bông và búp bê. Biết rằng cô giáo phải trả tổng cộng 92 đô. Hỏi cô đã mua bao nhiêu con gấu bông?*
 
 A. 2 &emsp; B. 4 &emsp; C. 6 &emsp; D. 8

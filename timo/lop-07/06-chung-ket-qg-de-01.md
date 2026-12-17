@@ -22,8 +22,8 @@ permalink: /timo/lop-07/06-chung-ket-qg-de-01/
 
 ---
 
-**Câu 3.** Peter bought fruit from a market. It is known that a watermelon, an apple and an orange cost \\$32, \\$4 and \\$2 respectively. He spent \\$440 to buy 20 fruits and bought at least 1 for each type. How many apples did he buy?
-*Peter mua hoa quả ở chợ. Biết rằng một quả dưa hấu, một quả táo và một quả cam có giá lần lượt là \\$32, \\$4 và \\$2. Anh ấy đã chi \\$440 để mua 20 quả và mua ít nhất 1 quả mỗi loại. Hỏi anh ấy đã mua bao nhiêu quả táo?*
+**Câu 3.** Peter bought fruit from a market. It is known that a watermelon, an apple and an orange cost 32 dollars, 4 dollars and 2 dollars respectively. He spent 440 dollars to buy 20 fruits and bought at least 1 for each type. How many apples did he buy?
+*Peter mua hoa quả ở chợ. Biết rằng một quả dưa hấu, một quả táo và một quả cam có giá lần lượt là 32 đô, 4 đô và 2 đô. Anh ấy đã chi 440 đô để mua 20 quả và mua ít nhất 1 quả mỗi loại. Hỏi anh ấy đã mua bao nhiêu quả táo?*
 
 ---
 

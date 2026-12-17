@@ -42,7 +42,7 @@ A. 10 &emsp; B. 14 &emsp; C. 15 &emsp; D. 12
 
 ---
 
-**Câu 5.** A teddy bear costs \\$4 and a doll costs \\$5. Teacher bought some toys including both teddy bears and dolls to give her students. She had to pay \\$36 altogether. How many toys did she buy?
+**Câu 5.** A teddy bear costs 4 dollars and a doll costs 5 dollars. Teacher bought some toys including both teddy bears and dolls to give her students. She had to pay 36 dollars altogether. How many toys did she buy?
 *Một con gấu bông giá 4 đô và một con búp bê giá 5 đô. Cô giáo mua một số món đồ chơi gồm cả gấu bông và búp bê để tặng cho học sinh. Biết rằng cô giáo phải trả tổng cộng 36 đô. Hỏi cô đã mua bao nhiêu món đồ chơi?*
 
 A. 8 &emsp; B. 12 &emsp; C. 9 &emsp; D. 10

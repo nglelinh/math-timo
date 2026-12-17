@@ -134,7 +134,7 @@ $$12,\ 20,\ 28,\ 36,\ 44,\ \dots$$
 
 *Tìm số nhỏ nhất có 5 chữ số được lập từ các chữ số 0, 2, 4, 6 và 8? (Mỗi chữ số chỉ được dùng một lần).*
 
-**24.** Peter has 6 \\$10 notes, 4 \\$20 notes and 5 \\$100 notes. At most how many souvenir(s) can he buy for a souvenir costed \\$16?
+**24.** Peter has 6 10-dollar notes, 4 20-dollar notes and 5 100-dollar notes. At most how many souvenir(s) can he buy for a souvenir costed 16 dollars?
 
 *Peter có 6 tờ 10 đô, 4 tờ 20 đô và 5 tờ 100 đô. Hỏi cậu bé có thể mua nhiều nhất bao nhiêu món quà lưu niệm, biết mỗi món có giá 16 đô?*
 
