@@ -104,10 +104,14 @@ $$7,\ 21,\ 36,\ 52,\ \underline{\quad}$$
 
 *Một hình chóp có 30 đỉnh, hỏi hình chóp đó có bao nhiêu mặt?*
 
+![Hình gợi ý Câu 18](/public/timo/lop-03/figures/de07-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 **19.** At most how many part(s) can be formed by using 5 lines cutting a circle?
 
 *Dùng 5 đường thẳng cắt một hình tròn thì tạo được nhiều nhất bao nhiêu phần?*
 
+![Hình gợi ý Câu 19](/public/timo/lop-03/figures/de07-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 **20.** At least how many unit square(s) can be seen if observing the figure below from the right-hand side?
 
 *Có thể nhìn thấy ít nhất bao nhiêu hình vuông đơn vị nếu quan sát hình dưới đây từ phía bên phải?*

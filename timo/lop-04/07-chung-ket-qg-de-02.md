@@ -78,6 +78,9 @@ permalink: /timo/lop-04/07-chung-ket-qg-de-02/
 18. The perimeter of a rectangle is 22cm. If sides of the rectangle are integers, find the maximum value of the area of the rectangle in $$\text{cm}^2$$.  
     *Chu vi của một hình chữ nhật là 22cm. Nếu các cạnh của hình chữ nhật là số nguyên, tìm giá trị lớn nhất của diện tích hình chữ nhật theo $$\text{cm}^2$$.*
 
+    ![Hình gợi ý Câu 18](/public/timo/lop-04/figures/de07-q18-goi-y.svg)
+    *Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
+
 19. The square below is cut into 3 squares and 2 rectangles and $$AB = BD$$, $$BC = CD$$, $$DE = EF$$. If the perimeter of the original square is 64cm, find the area of the smallest square in $$\text{cm}^2$$.  
     *Hình vuông dưới đây được cắt thành 3 hình vuông và 2 hình chữ nhật với $$AB = BD$$, $$BC = CD$$, $$DE = EF$$. Nếu chu vi hình vuông ban đầu là 64cm, tìm diện tích của hình vuông nhỏ nhất theo $$\text{cm}^2$$.*
 
@@ -85,6 +88,9 @@ permalink: /timo/lop-04/07-chung-ket-qg-de-02/
 
 20. The perimeter of a square is 60cm. Now Amy combines 9 squares to form a new rectangle. Find the maximum value of the perimeter of the rectangle in centimeter.  
     *Chu vi của một hình vuông là 60cm. Amy ghép 9 hình vuông như vậy thành một hình chữ nhật mới. Tìm giá trị lớn nhất của chu vi hình chữ nhật mới theo đơn vị xăng-ti-mét.*
+
+    ![Hình gợi ý Câu 20](/public/timo/lop-04/figures/de07-q20-goi-y.svg)
+    *Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 ## Combinatorics / Tổ hợp
 

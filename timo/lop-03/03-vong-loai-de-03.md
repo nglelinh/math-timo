@@ -132,11 +132,17 @@ A. 24 &emsp; B. 48 &emsp; C. 50 &emsp; D. 52
 
 *Một hình chóp có 34 đỉnh, hỏi hình chóp đó có bao nhiêu mặt?*
 
+![Hình gợi ý Câu 17](/public/timo/lop-03/figures/de03-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 A. 17 &emsp; B. 34 &emsp; C. 52 &emsp; D. 66
 
 **18.** A square whose sides are 24cm long is cut into 4 squares of side length 12cm. What is the difference between the sum of perimeters of 4 smaller squares and perimeter of the larger square in cm?
 
 *Một hình vuông có cạnh 24cm được cắt thành 4 hình vuông có cạnh 12cm. Hỏi hiệu của tổng chu vi của 4 hình vuông đó với hình vuông lớn bằng bao nhiêu cm?*
+
+![Hình gợi ý Câu 18](/public/timo/lop-03/figures/de03-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 
 A. 96 &emsp; B. 48 &emsp; C. 12 &emsp; D. 118
 
@@ -151,6 +157,9 @@ A. 9 &emsp; B. 10 &emsp; C. 11 &emsp; D. 15
 **20.** At least how many pieces can we get if we cut a cake 4 times?
 
 *Hỏi cắt được ít nhất bao nhiêu miếng bánh nếu ta cắt chiếc bánh 4 lần?*
+
+![Hình gợi ý Câu 20](/public/timo/lop-03/figures/de03-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 A. 5 &emsp; B. 6 &emsp; C. 8 &emsp; D. 9
 

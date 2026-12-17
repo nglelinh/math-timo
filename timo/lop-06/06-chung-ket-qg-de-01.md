@@ -106,6 +106,9 @@ Find the number to represent $$D$$.
 **Câu 16.** There is a cuboid. When the length increases 4 cm, the volume will be increased by $$24\text{ cm}^3$$. When the width increases 2 cm, the volume will be increased by $$24\text{ cm}^3$$. When the height increases 7 cm, the volume will be increased by $$14\text{ cm}^3$$. What is the original volume of the cuboid? (Unit in $$\text{cm}^3$$)
 *Cho một hình hộp chữ nhật. Khi chiều dài tăng thêm 4 cm thì thể tích tăng thêm $$24\text{ cm}^3$$. Khi chiều rộng tăng thêm 2 cm thì thể tích tăng thêm $$24\text{ cm}^3$$. Khi chiều cao tăng thêm 7 cm thì thể tích tăng thêm $$14\text{ cm}^3$$. Hỏi thể tích ban đầu của hình hộp chữ nhật là bao nhiêu $$\text{cm}^3$$?*
 
+![Hình gợi ý Câu 16](/public/timo/lop-06/figures/de06-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 ---
 
 **Câu 17.** Small cubes with side length 1 are combined according to the pattern shown below. Find the total volume of the $$12^{\text{th}}$$ generation.
@@ -117,6 +120,9 @@ Find the number to represent $$D$$.
 
 **Câu 18.** The area of a rectangle is 504. The value of its length and width are both integers. What is the minimum possible value of its perimeter?
 *Diện tích của một hình chữ nhật là 504. Chiều dài và chiều rộng đều là các số nguyên. Tìm giá trị nhỏ nhất có thể của chu vi hình chữ nhật đó.*
+
+![Hình gợi ý Câu 18](/public/timo/lop-06/figures/de06-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 
 ---
 

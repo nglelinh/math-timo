@@ -139,6 +139,9 @@ A. 20 &emsp; B. 24 &emsp; C. 12 &emsp; D. 18
 **Câu 17.** Given that the area of a rectangle is 528. Find the smallest value of the perimeter of the rectangle if both the length and the width are integers.
 *Cho diện tích của một hình chữ nhật là 528. Tìm chu vi nhỏ nhất của hình chữ nhật đó biết rằng cả chiều dài và chiều rộng là các số nguyên.*
 
+![Hình gợi ý Câu 17](/public/timo/lop-09/figures/de05-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 A. 98 &emsp; B. 49 &emsp; C. 92 &emsp; D. 46
 
 ---
@@ -154,6 +157,9 @@ A. 74 &emsp; B. 76 &emsp; C. 78 &emsp; D. 80
 
 **Câu 19.** $$P(2, 7)$$ is a point on the segment $$AB$$ and $$AP : BP = 1 : 1$$. Given $$A = (-5 + x, 4 - y)$$ and $$B = (7 - y, 6 - x)$$, find $$x^2 - y^2$$.
 *$$P(2, 7)$$ là một điểm trên đoạn thẳng $$AB$$ và $$AP : BP = 1 : 1$$. Biết $$A = (-5 + x, 4 - y)$$ và $$B = (7 - y, 6 - x)$$, tính $$x^2 - y^2$$.*
+
+![Hình gợi ý Câu 19](/public/timo/lop-09/figures/de05-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 
 A. $$-8$$ &emsp; B. 8 &emsp; C. 10 &emsp; D. $$-10$$
 

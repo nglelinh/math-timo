@@ -139,6 +139,9 @@ A. 10 &emsp; B. 33 &emsp; C. 21 &emsp; D. 11
 **Câu 16.** Given a right triangle with a side of length 20 cm and a hypotenuse of length 29 cm. Find the area of that triangle in $$\text{cm}^2$$.
 *Một tam giác vuông có độ dài một cạnh là 20 cm và độ dài cạnh huyền là 29 cm. Tính diện tích của tam giác đó theo $$\text{cm}^2$$.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-06/figures/de02-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 A. 420 &emsp; B. 290 &emsp; C. 210 &emsp; D. 240
 
 ---
@@ -154,6 +157,9 @@ A. 360 &emsp; B. 120 &emsp; C. 180 &emsp; D. 324
 
 **Câu 18.** A rectangle has perimeter 34 cm and integral side lengths. How many different values of area the rectangle can have?
 *Một hình chữ nhật có chu vi là 34 cm và các cạnh có độ dài là số nguyên. Hỏi diện tích của hình chữ nhật đó có thể nhận bao nhiêu giá trị khác nhau?*
+
+![Hình gợi ý Câu 18](/public/timo/lop-06/figures/de02-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 
 A. 16 &emsp; B. 17 &emsp; C. 2 &emsp; D. 8
 

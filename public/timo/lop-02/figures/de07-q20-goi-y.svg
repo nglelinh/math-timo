@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <rect width="360" height="220" fill="#ffffff"/>
+  <style>
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 600; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #475569; font-weight: 500; }
+    .lbl-q { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; fill: #dc2626; font-weight: 700; }
+    .lbl-blue { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #2563eb; font-weight: 700; }
+    .lbl-green { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #059669; font-weight: 700; }
+  </style>
+
+  <circle cx="180" cy="96" r="66" fill="#eff6ff" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="95" y1="65" x2="265" y2="110" stroke="#2563eb" stroke-width="2"/>
+  <line x1="110" y1="140" x2="255" y2="55" stroke="#059669" stroke-width="2"/>
+  <line x1="145" y1="22" x2="200" y2="172" stroke="#2563eb" stroke-width="2" stroke-dasharray="6,3"/>
+  <line x1="215" y1="22" x2="165" y2="172" stroke="#059669" stroke-width="2" stroke-dasharray="6,3"/>
+  <text x="180.0" y="202" text-anchor="middle" class="lbl-q">4 đường thẳng cắt hình tròn → Số mảnh tối đa = ?</text>
+</svg>

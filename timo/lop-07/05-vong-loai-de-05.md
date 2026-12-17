@@ -134,6 +134,9 @@ A. 12 &emsp; B. 14 &emsp; C. 15 &emsp; D. 16
 **Câu 16.** Cut a cube by two planes parallel to the base of the cube into three rectangular blocks. The ratio of surface areas of these three blocks is $$3 : 4 : 5$$. Find the ratio of their volumes in simplified form.
 *Cắt một khối lập phương bằng hai mặt phẳng song song với đáy của khối lập phương thành ba khối hình hộp chữ nhật. Tỉ số diện tích bề mặt của ba khối đó là $$3 : 4 : 5$$. Tìm tỉ số thể tích của chúng dưới dạng tối giản?*
 
+![Hình gợi ý Câu 16](/public/timo/lop-07/figures/de05-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 A. $$2 : 3 : 5$$ &emsp; B. $$3 : 4 : 5$$ &emsp; C. $$3 : 8 : 13$$ &emsp; D. $$5 : 8 : 13$$
 
 ---
@@ -149,6 +152,9 @@ A. $$70^\circ$$ &emsp; B. $$90^\circ$$ &emsp; C. $$85^\circ$$ &emsp; D. $$95^\ci
 
 **Câu 18.** The radius of a circle increases by $$60\%$$. Find the percentage increase in the area.
 *Bán kính của một đường tròn tăng lên $$60\%$$. Tìm phần trăm tăng lên của diện tích hình tròn?*
+
+![Hình gợi ý Câu 18](/public/timo/lop-07/figures/de05-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 
 A. $$136\%$$ &emsp; B. $$148\%$$ &emsp; C. $$156\%$$ &emsp; D. $$160\%$$
 

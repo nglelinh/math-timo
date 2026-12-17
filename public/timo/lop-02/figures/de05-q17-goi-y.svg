@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 210" width="360" height="210">
+  <rect width="360" height="210" fill="#ffffff"/>
+  <style>
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 600; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #475569; font-weight: 500; }
+    .lbl-q { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; fill: #dc2626; font-weight: 700; }
+    .lbl-blue { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #2563eb; font-weight: 700; }
+    .lbl-green { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #059669; font-weight: 700; }
+  </style>
+
+  <circle cx="180" cy="92" r="62" fill="#eff6ff" stroke="#1e293b" stroke-width="2.5"/>
+  <text x="180" y="96" text-anchor="middle" class="lbl-blue">Hình tròn</text>
+  <text x="180" y="186" text-anchor="middle" class="lbl-q">Số cạnh = ?</text>
+</svg>

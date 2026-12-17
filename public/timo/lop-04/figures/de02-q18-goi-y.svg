@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <rect width="360" height="220" fill="#ffffff"/>
+  <style>
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 600; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #475569; font-weight: 500; }
+    .lbl-q { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; fill: #dc2626; font-weight: 700; }
+    .lbl-blue { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #2563eb; font-weight: 700; }
+    .lbl-green { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #059669; font-weight: 700; }
+  </style>
+
+  <rect x="65" y="50" width="160" height="96" fill="#eff6ff" stroke="#1e293b" stroke-width="2.5"/>
+  <rect x="225" y="50" width="55" height="96" fill="#fef3c7" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="5,3"/>
+  <text x="145" y="102" text-anchor="middle" class="lbl-blue">Chu vi = 28 cm</text>
+  <text x="252" y="40" text-anchor="middle" class="lbl-q">+3 cm</text>
+  <text x="252" y="102" text-anchor="middle" class="lbl-q">+18 cm²</text>
+  <text x="180" y="185" text-anchor="middle" class="lbl-q">Diện tích hình chữ nhật mới = ? cm²</text>
+</svg>

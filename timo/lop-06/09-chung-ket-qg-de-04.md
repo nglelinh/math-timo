@@ -134,6 +134,9 @@ All the digits in the 4-digit number are different, what is the number written b
 **Câu 19.** A big rectangle is formed by 1221 squares with side length 1 cm. Find the minimum value of the perimeter in cm.
 *Một hình chữ nhật lớn được ghép bởi 1221 hình vuông có độ dài cạnh 1 cm. Tìm giá trị nhỏ nhất của chu vi theo cm.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-06/figures/de09-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 ---
 
 **Câu 20.** The figure below is a square with side length 14 overlapped by two quarter circles. Find the perimeter of the shaded region. (Take $$\pi = \dfrac{22}{7}$$).

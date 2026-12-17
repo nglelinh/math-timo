@@ -87,6 +87,9 @@ $$1,\ 1,\ 2,\ 3,\ 5,\ 8,\ 13,\ \dots$$
 **Câu 16.** How many obtuse angle(s) could a triangle contain?
 *Một hình tam giác có thể có nhiều nhất bao nhiêu góc tù?*
 
+![Hình gợi ý Câu 16](/public/timo/lop-02/figures/de10-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 **Câu 17.** How many cubes are there in the figure below?
 *Có bao nhiêu hình lập phương trong hình vẽ dưới đây?*
 
@@ -99,6 +102,9 @@ $$1,\ 1,\ 2,\ 3,\ 5,\ 8,\ 13,\ \dots$$
 
 **Câu 19.** A prism has 23 faces, how many edges does it have?
 *Một hình lăng trụ có 23 mặt, hỏi hình lăng trụ đó có bao nhiêu cạnh?*
+
+![Hình gợi ý Câu 19](/public/timo/lop-02/figures/de10-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 
 **Câu 20.** How many squares are there in the figure below?
 *Có bao nhiêu hình vuông trong hình vẽ dưới đây?*

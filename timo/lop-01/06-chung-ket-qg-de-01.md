@@ -138,6 +138,9 @@ $$99 - 11,\quad 99 + 2,\quad 99 - 13,\quad 99 + 4,\quad 99 + 15,\quad 99 + 16$$
 **Câu 19.** According to the pattern below, what is the figure in the space (`"___"`)?  
 *Theo quy luật dưới đây, hình vẽ nào cần điền vào chỗ trống (`"___"`)?*
 
+![Hình gợi ý Câu 19](/public/timo/lop-01/figures/de06-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 $$\square \;\bigcirc \;\bigcirc \;\triangle \;\square \;\bigcirc \;\bigcirc \;\triangle \;\square \;\bigcirc \;\_\_\_ \;\triangle \;\dots$$
 
 ---

@@ -75,11 +75,20 @@ permalink: /timo/lop-04/08-chung-ket-qg-de-03/
 17. It is known that the lengths of shorter sides for a right-angled triangle are 5cm and 12cm respectively. Find the length of the longest side.  
     *Biết độ dài hai cạnh góc vuông của một tam giác vuông lần lượt là 5cm và 12cm. Tìm độ dài cạnh huyền (cạnh dài nhất).*
 
+    ![Hình gợi ý Câu 17](/public/timo/lop-04/figures/de08-q17-goi-y.svg)
+    *Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 18. The area of a rectangle is $$80\text{ cm}^2$$. If the sides of the rectangle are integers, how many different value(s) of the perimeter of this rectangle is / are there?  
     *Diện tích của một hình chữ nhật là $$80\text{ cm}^2$$. Nếu các cạnh của hình chữ nhật là số nguyên, hỏi chu vi của hình chữ nhật có thể có bao nhiêu giá trị khác nhau?*
 
+    ![Hình gợi ý Câu 18](/public/timo/lop-04/figures/de08-q18-goi-y.svg)
+    *Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
+
 19. A big square is formed by 25 squares with side length 7 cm. How many cm is the perimeter of the big square?  
     *Một hình vuông lớn được ghép từ 25 hình vuông nhỏ có cạnh dài 7 cm. Hỏi chu vi của hình vuông lớn là bao nhiêu cm?*
+
+    ![Hình gợi ý Câu 19](/public/timo/lop-04/figures/de08-q19-goi-y.svg)
+    *Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 
 20. How many right-angled triangle(s) is / are there in the figure below?  
     *Hỏi có bao nhiêu tam giác vuông trong hình dưới đây?*

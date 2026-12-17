@@ -139,6 +139,9 @@ A. $$110\text{ cm}$$ &emsp; B. $$80\text{ cm}$$ &emsp; C. $$82\text{ cm}$$ &emsp
 **Câu 17.** Combine 8 cubes of side length $$4\text{ cm}$$ to form a bigger cube. Find the decrease of the total surface area in $$\text{cm}^2$$ after combination.
 *Ghép 8 hình lập phương có độ dài cạnh $$4\text{ cm}$$ để tạo thành một hình lập phương lớn hơn. Hỏi diện tích toàn phần đã giảm đi bao nhiêu $$\text{cm}^2$$ sau khi ghép như vậy?*
 
+![Hình gợi ý Câu 17](/public/timo/lop-07/figures/de02-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 A. 384 &emsp; B. 192 &emsp; C. 768 &emsp; D. 96
 
 ---
@@ -146,12 +149,18 @@ A. 384 &emsp; B. 192 &emsp; C. 768 &emsp; D. 96
 **Câu 18.** A rectangle has area 240 and integral side lengths. How many different values of perimeter the rectangle can have?
 *Một hình chữ nhật có diện tích là 240 và các cạnh có độ dài là số nguyên. Hỏi chu vi hình chữ nhật đó có thể có bao nhiêu giá trị khác nhau?*
 
+![Hình gợi ý Câu 18](/public/timo/lop-07/figures/de02-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
+
 A. 24 &emsp; B. 12 &emsp; C. 20 &emsp; D. 10
 
 ---
 
 **Câu 19.** A triangle has three interior angles with ratio $$2 : 3 : 4$$. Find the size of the smallest exterior angle.
 *Một hình tam giác có các góc trong với tỉ số độ lớn là $$2 : 3 : 4$$. Tìm độ lớn góc ngoài nhỏ nhất của hình tam giác đó.*
+
+![Hình gợi ý Câu 19](/public/timo/lop-07/figures/de02-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 
 A. $$80^\circ$$ &emsp; B. $$140^\circ$$ &emsp; C. $$100^\circ$$ &emsp; D. $$40^\circ$$
 

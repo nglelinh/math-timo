@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 210" width="300" height="210">
+  <rect width="300" height="210" fill="#ffffff" rx="6"/>
+  <circle cx="150" cy="95" r="68" fill="#fef3c7" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="108" y1="22" x2="108" y2="168" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <line x1="136" y1="22" x2="136" y2="168" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <line x1="164" y1="22" x2="164" y2="168" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <line x1="192" y1="22" x2="192" y2="168" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <text x="150" y="192" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#dc2626">4 lần cắt — Ít nhất ? miếng</text>
+</svg>

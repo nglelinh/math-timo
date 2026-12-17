@@ -106,10 +106,16 @@ $$2017^2 - 2016^2 + 2015^2 - 2014^2 + 2013^2 - 2012^2 + \dots + 3^2 - 2^2 + 1^2 
 **Câu 16.** A solid cuboid is formed by merging 1221 cubes with side length $$1\text{ cm}$$. Find the minimum value of the total surface area of the cuboid.
 *Một hình hộp chữ nhật đặc được tạo thành bằng cách ghép 1221 khối lập phương cạnh $$1\text{ cm}$$. Tìm giá trị nhỏ nhất của diện tích toàn phần của hình hộp chữ nhật đó.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-07/figures/de09-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 ---
 
 **Câu 17.** A triangle has three sides with lengths $$20\text{ cm}$$, $$48\text{ cm}$$ and $$52\text{ cm}$$. Find the area of the triangle in $$\text{cm}^2$$.
 *Một tam giác có độ dài ba cạnh là $$20\text{ cm}$$, $$48\text{ cm}$$ và $$52\text{ cm}$$. Tìm diện tích của tam giác theo đơn vị $$\text{cm}^2$$.*
+
+![Hình gợi ý Câu 17](/public/timo/lop-07/figures/de09-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 
 ---
 
@@ -122,6 +128,9 @@ $$2017^2 - 2016^2 + 2015^2 - 2014^2 + 2013^2 - 2012^2 + \dots + 3^2 - 2^2 + 1^2 
 
 **Câu 19.** Given $$\triangle ABC$$ is a right-angled triangle and $$\angle ABC = 90^\circ$$. If the distance from $$B$$ to the mid-point of $$AC$$ is $$6\text{ cm}$$, find the maximum value of the area of $$\triangle ABC$$.
 *Cho $$\triangle ABC$$ là tam giác vuông và $$\angle ABC = 90^\circ$$. Nếu khoảng cách từ $$B$$ đến trung điểm của $$AC$$ là $$6\text{ cm}$$, tìm giá trị lớn nhất của diện tích $$\triangle ABC$$.*
+
+![Hình gợi ý Câu 19](/public/timo/lop-07/figures/de09-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 
 ---
 

@@ -126,6 +126,9 @@ $$2019, \; 2065, \; 2046, \; 1985, \; 2034, \; 1922, \; 46, \; 1827$$
 **Câu 20.** The perimeter of a circle is 18.84. If the diameter of the circle is the same as the diagonal of a square, what is the area of the square? (Take $$\pi = 3.14$$)
 *Chu vi của một hình tròn là 18.84. Nếu đường kính của hình tròn bằng đường chéo của một hình vuông thì diện tích của hình vuông là bao nhiêu? (Lấy $$\pi = 3.14$$)*
 
+![Hình gợi ý Câu 20](/public/timo/lop-06/figures/de07-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
+
 ---
 
 ## Combinatorics / Tổ hợp

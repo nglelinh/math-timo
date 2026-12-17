@@ -107,20 +107,32 @@ Given that among them only one statement is correct, which day of the week is to
 **Câu 16.** $$M(3y, 2x)$$ is the mid-point of $$A(x, 8)$$ and $$B(21, y)$$. Find the value of $$x + y$$.
 *$$M(3y, 2x)$$ là trung điểm của $$A(x, 8)$$ và $$B(21, y)$$. Tìm giá trị của $$x + y$$.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-07/figures/de06-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 ---
 
 **Câu 17.** An interior angle of a regular $$n$$-sided polygon is 8 times of an exterior angle. Find the value of $$n$$.
 *Một góc trong của một đa giác đều $$n$$ cạnh gấp 8 lần một góc ngoài của nó. Tìm giá trị của $$n$$.*
+
+![Hình gợi ý Câu 17](/public/timo/lop-07/figures/de06-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 
 ---
 
 **Câu 18.** Combine 678 equilateral triangles with side length 1 unit to form a quadrilateral. Find the minimum perimeter of that quadrilateral.
 *Ghép 678 tam giác đều có độ dài cạnh 1 đơn vị để tạo thành một hình tứ giác. Tìm chu vi nhỏ nhất của hình tứ giác đó.*
 
+![Hình gợi ý Câu 18](/public/timo/lop-07/figures/de06-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
+
 ---
 
 **Câu 19.** If the radius of a circle is 14 and the area of the circle is 14 times as the perimeter of a square, find the area of the square. (Take $$\pi = \dfrac{22}{7}$$).
 *Nếu bán kính của một hình tròn là 14 và diện tích hình tròn đó gấp 14 lần chu vi của một hình vuông, tìm diện tích hình vuông. (Lấy $$\pi = \dfrac{22}{7}$$).*
+
+![Hình gợi ý Câu 19](/public/timo/lop-07/figures/de06-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 
 ---
 

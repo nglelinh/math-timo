@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" width="360" height="190">
+  <rect width="360" height="190" fill="#ffffff" rx="8"/>
+  <line x1="65" y1="115" x2="295" y2="75" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="119.5" y1="98.0" x2="125.5" y2="112.0" stroke="#059669" stroke-width="2"/>
+  <line x1="234.5" y1="78.0" x2="240.5" y2="92.0" stroke="#059669" stroke-width="2"/>
+  <circle cx="65" cy="115" r="4.5" fill="#2563eb"/>
+  <circle cx="180.0" cy="95.0" r="4.5" fill="#dc2626"/>
+  <circle cx="295" cy="75" r="4.5" fill="#2563eb"/>
+  <text x="65" y="139" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#2563eb" text-anchor="middle">A(-3, 1)</text>
+  <text x="180.0" y="79.0" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#dc2626" text-anchor="middle">M(-5, -5)</text>
+  <text x="295" y="59" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#2563eb" text-anchor="middle">B(x, y)</text>
+  <text x="180.0" y="165" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#1e293b" text-anchor="middle">x + y = ?</text>
+</svg>

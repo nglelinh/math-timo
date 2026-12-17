@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" width="360" height="230">
+  <rect width="360" height="230" fill="#ffffff"/>
+  <style>
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 600; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #475569; font-weight: 500; }
+    .lbl-q { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; fill: #dc2626; font-weight: 700; }
+    .lbl-blue { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #2563eb; font-weight: 700; }
+    .lbl-green { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #059669; font-weight: 700; }
+  </style>
+
+  <polygon points="180,30 100,168 260,168" fill="#eff6ff" stroke="#1e293b" stroke-width="2.5" stroke-linejoin="round"/>
+  <polygon points="140,99 220,99 180,168" fill="#ecfdf5" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,3"/>
+  <text x="180" y="20" text-anchor="middle" class="lbl-blue">Chu vi tam giác lớn = 90 cm</text>
+  <text x="180" y="205" text-anchor="middle" class="lbl-q">Tổng chu vi 4 tam giác nhỏ = ? cm</text>
+</svg>

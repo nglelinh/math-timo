@@ -136,12 +136,18 @@ A. 7 &emsp; B. $$-7$$ &emsp; C. 29 &emsp; D. $$-29$$
 **Câu 16.** Find the area enclosed by the $$x$$-axis, $$y$$-axis and the straight line $$y = \frac{4}{3}x + 8$$.
 *Tìm diện tích hình phẳng giới hạn bởi trục $$Ox$$, trục $$Oy$$ và đường thẳng $$y = \frac{4}{3}x + 8$$.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-09/figures/de04-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 A. 24 &emsp; B. 48 &emsp; C. 16 &emsp; D. 36
 
 ---
 
 **Câu 17.** Find the maximum value of $$\sin^2 x + \cos x$$.
 *Tìm giá trị lớn nhất của $$\sin^2 x + \cos x$$.*
+
+![Hình gợi ý Câu 17](/public/timo/lop-09/figures/de04-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 
 A. $$\frac{3}{2}$$ &emsp; B. $$\frac{1}{2}$$ &emsp; C. $$\frac{3}{4}$$ &emsp; D. $$\frac{5}{4}$$
 
@@ -150,6 +156,9 @@ A. $$\frac{3}{2}$$ &emsp; B. $$\frac{1}{2}$$ &emsp; C. $$\frac{3}{4}$$ &emsp; D.
 **Câu 18.** Given that an interior angle of a regular polygon with $$(n^2 - n)$$ sides is 12 degrees more than 13 times of an exterior angle. If $$n > 0$$, find $$n$$.
 *Trong đa giác đều có $$(n^2 - n)$$ cạnh, một góc trong có độ lớn gấp 13 lần và thêm 12 độ so với một góc ngoài. Biết $$n > 0$$, tìm giá trị của $$n$$.*
 
+![Hình gợi ý Câu 18](/public/timo/lop-09/figures/de04-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
+
 A. 5 &emsp; B. 6 &emsp; C. 11 &emsp; D. 12
 
 ---
@@ -157,12 +166,18 @@ A. 5 &emsp; B. 6 &emsp; C. 11 &emsp; D. 12
 **Câu 19.** A triangle has sides with lengths 14, 48 and 50. Find the value of the radius of circumscribed circle of that triangle.
 *Một tam giác có các cạnh với độ dài 14, 48 và 50. Tính bán kính của đường tròn ngoại tiếp tam giác đó.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-09/figures/de04-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 A. 25 &emsp; B. 37 &emsp; C. 32 &emsp; D. 30
 
 ---
 
 **Câu 20.** Find the shortest distance from the origin $$O$$ to $$3y = 4x - 15$$.
 *Tìm khoảng cách ngắn nhất từ gốc tọa độ $$O$$ đến đường thẳng $$3y = 4x - 15$$.*
+
+![Hình gợi ý Câu 20](/public/timo/lop-09/figures/de04-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 A. 3 &emsp; B. 4 &emsp; C. 5 &emsp; D. 6
 

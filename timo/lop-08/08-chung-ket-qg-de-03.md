@@ -117,10 +117,16 @@ $$A = (y + x) + (y + x)^2 + (y + x)^3 + \dots + (y + x)^{2017} + (y + x)^{2018}$
 **Câu 17.** For four points on a coordinate plane $$A(2, 4)$$, $$B(5, 4)$$, $$C(5, -9)$$, $$D$$, find the area of the rectangle formed by using those four points as vertices.
 *Cho bốn điểm trên mặt phẳng tọa độ $$A(2, 4)$$, $$B(5, 4)$$, $$C(5, -9)$$, $$D$$, tìm diện tích của hình chữ nhật có bốn đỉnh là bốn điểm đó.*
 
+![Hình gợi ý Câu 17](/public/timo/lop-08/figures/de08-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 ---
 
 **Câu 18.** Find the largest area of a quadrilateral whose perimeter is 24.
 *Tìm diện tích lớn nhất của một tứ giác có chu vi bằng 24.*
+
+![Hình gợi ý Câu 18](/public/timo/lop-08/figures/de08-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 
 ---
 

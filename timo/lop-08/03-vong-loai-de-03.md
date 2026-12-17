@@ -130,12 +130,18 @@ A. 148 &emsp; B. 108 &emsp; C. 168 &emsp; D. 128
 **Câu 16.** Given that right-angled triangles $$\triangle ABC \sim \triangle DEF$$ and two right-angled sides $$AB = 18$$, $$AC = 24$$. Find $$\frac{DE}{EF}$$.
 *Cho hai tam giác vuông đồng dạng $$\triangle ABC \sim \triangle DEF$$ và hai cạnh góc vuông $$AB = 18$$, $$AC = 24$$. Tính $$\frac{DE}{EF}$$.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-08/figures/de03-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 A. $$\frac{4}{5}$$ &emsp; B. $$\frac{3}{5}$$ &emsp; C. $$\frac{3}{4}$$ &emsp; D. $$\frac{5}{3}$$
 
 ---
 
 **Câu 17.** Given three points on a coordinate plane $$A(-5, 2)$$, $$B(1, 6)$$, $$C(4, 2)$$, find the area of the triangle formed by using those three points as vertices.
 *Cho 3 điểm trên mặt phẳng tọa độ $$A(-5, 2)$$, $$B(1, 6)$$, $$C(4, 2)$$, tính diện tích của tam giác có các đỉnh là $$A$$, $$B$$ và $$C$$.*
+
+![Hình gợi ý Câu 17](/public/timo/lop-08/figures/de03-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 
 A. 18 &emsp; B. 16 &emsp; C. 27 &emsp; D. 36
 
@@ -153,12 +159,18 @@ A. $$76\text{cm}^2$$ &emsp; B. $$80\text{cm}^2$$ &emsp; C. $$152\text{cm}^2$$ &e
 **Câu 19.** An interior angle of a regular $$n$$-sided polygon is $$(6n + 42)^\circ$$. Find the maximum value of $$n$$.
 *Biết số đo góc trong của một đa giác đều $$n$$ cạnh là $$(6n + 42)^\circ$$. Tìm giá trị lớn nhất của $$n$$.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-08/figures/de03-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 A. 3 &emsp; B. 20 &emsp; C. 23 &emsp; D. 17
 
 ---
 
 **Câu 20.** Given that the area of a parallelogram is 2020. Find the smallest value of the perimeter of the parallelogram if all side lengths are integers.
 *Biết rằng diện tích của một hình bình hành là 2020. Hãy tìm chu vi nhỏ nhất của hình bình hành đó biết rằng độ dài các cạnh đều là số nguyên.*
+
+![Hình gợi ý Câu 20](/public/timo/lop-08/figures/de03-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 A. 240 &emsp; B. 121 &emsp; C. 242 &emsp; D. 4042
 

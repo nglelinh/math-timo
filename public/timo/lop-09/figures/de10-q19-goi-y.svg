@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 190" width="295" height="190">
+  <rect width="295" height="190" fill="#ffffff" rx="6"/>
+  <polygon points="117.8,33.3 35.0,155.0 255.8,155.0" fill="#eff6ff" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#1e293b">
+    <text x="66.4" y="92.1" text-anchor="end">16 cm</text>
+    <text x="196.8" y="92.1">20 cm</text>
+    <text x="145.4" y="173.0" text-anchor="middle">24 cm</text>
+    <text x="136.2" y="122.4" text-anchor="middle" fill="#dc2626" font-size="13">S = ?</text>
+  </g>
+</svg>

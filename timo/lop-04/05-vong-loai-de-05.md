@@ -107,10 +107,16 @@ permalink: /timo/lop-04/05-vong-loai-de-05/
 17. The area of a rectangle is 20. The length is 5 times as the width. Find its perimeter.  
     *Diện tích của một hình chữ nhật là 20. Chiều dài gấp 5 lần chiều rộng. Tính chu vi của hình chữ nhật đó.*
 
+    ![Hình gợi ý Câu 17](/public/timo/lop-04/figures/de05-q17-goi-y.svg)
+    *Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
     A. 36 &emsp; B. 48 &emsp; C. 12 &emsp; D. 24
 
 18. The perimeter of an equilateral triangle is 42. Find the value of the side length.  
     *Chu vi của một tam giác đều là 42. Tìm độ dài của một cạnh.*
+
+    ![Hình gợi ý Câu 18](/public/timo/lop-04/figures/de05-q18-goi-y.svg)
+    *Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 
     A. 14 &emsp; B. 6 &emsp; C. 7 &emsp; D. 12
 
@@ -123,6 +129,9 @@ permalink: /timo/lop-04/05-vong-loai-de-05/
 
 20. At most how many parts can we divide a circle by using 5 straight lines?  
     *Hỏi với 5 đường thẳng, ta có thể chia một hình tròn thành nhiều nhất bao nhiêu phần?*
+
+    ![Hình gợi ý Câu 20](/public/timo/lop-04/figures/de05-q20-goi-y.svg)
+    *Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
     A. 11 &emsp; B. 16 &emsp; C. 18 &emsp; D. 12
 

@@ -224,6 +224,9 @@ D. 16
 **Câu 19.** According to the pattern shown below, what is the figure in the space (`"___"`) provided?  
 *Dựa vào quy luật dưới đây, tìm hình thích hợp để điền vào chỗ trống (`"___"`)?*
 
+![Hình gợi ý Câu 19](/public/timo/lop-01/figures/de04-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 $$\triangle \;\square \;\bigcirc \;\triangle \;\triangle \;\square \;\bigcirc \;\triangle \;\triangle \;\square \;\bigcirc \;\_\_\_ \;\triangle \dots$$
 
 A. △  

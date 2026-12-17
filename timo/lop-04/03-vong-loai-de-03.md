@@ -103,6 +103,9 @@ permalink: /timo/lop-04/03-vong-loai-de-03/
 17. The area of a rectangle is $$72\text{cm}^2$$. If sides of the rectangle are integers, how many different value(s) of perimeter of rectangle is/are there?  
     *Diện tích của một hình chữ nhật là $$72\text{cm}^2$$. Biết độ dài các cạnh của hình chữ nhật là số nguyên, hỏi hình chữ nhật đó có thể có bao nhiêu giá trị chu vi khác nhau?*
 
+    ![Hình gợi ý Câu 17](/public/timo/lop-04/figures/de03-q17-goi-y.svg)
+    *Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
     A. 4 &emsp; B. 6 &emsp; C. 5 &emsp; D. 12
 
 18. The rectangle below is cut into 7 squares. If the perimeter of the rectangle is 160cm, find the area of the larger square.  
@@ -114,6 +117,9 @@ permalink: /timo/lop-04/03-vong-loai-de-03/
 
 19. The perimeter of an equilateral triangle is 90cm. Now Andy cut the triangle to 4 identical equilateral triangles. What is the sum of perimeter of the small triangles?  
     *Chu vi của một hình tam giác đều là 90cm. Andy cắt hình tam giác này thành 4 tam giác đều y hệt nhau. Hỏi tổng chu vi của các tam giác nhỏ này là bao nhiêu?*
+
+    ![Hình gợi ý Câu 19](/public/timo/lop-04/figures/de03-q19-goi-y.svg)
+    *Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 
     A. 180cm &emsp; B. 90cm &emsp; C. 360cm &emsp; D. 270cm
 

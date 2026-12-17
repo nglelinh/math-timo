@@ -105,6 +105,9 @@ permalink: /timo/lop-05/07-chung-ket-qg-de-02/
 **Câu 17.** How many side(s) does a regular polygon which has $$36^\circ$$ exterior angle have?
 *Một đa giác đều có góc ngoài bằng $$36^\circ$$ thì có bao nhiêu cạnh?*
 
+![Hình gợi ý Câu 17](/public/timo/lop-05/figures/de07-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 ---
 
 **Câu 18.** How many right-angled triangle(s) is / are there in the figure below?
@@ -123,6 +126,9 @@ permalink: /timo/lop-05/07-chung-ket-qg-de-02/
 
 **Câu 20.** A square is formed by 162 rectangles that are $$1\text{ cm} \times 2\text{ cm}$$. Find the decrease in perimeter in $$\text{cm}$$.
 *Một hình vuông được ghép bởi 162 hình chữ nhật kích thước $$1\text{ cm} \times 2\text{ cm}$$. Hỏi chu vi của hình đã giảm đi bao nhiêu $$\text{cm}$$ sau khi ghép?*
+
+![Hình gợi ý Câu 20](/public/timo/lop-05/figures/de07-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 ---
 

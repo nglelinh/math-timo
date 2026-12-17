@@ -98,25 +98,40 @@ $$\begin{cases} r + s + t + u + 4v = 18 \\ r + s + t + 4u + v = 19 \\ r + s + 4t
 **Câu 16.** Find the area enclosed by the $$x$$-axis, $$y$$-axis and the straight line $$4x - y + 16 = 0$$.
 *Tìm diện tích hình phẳng bị chặn bởi trục $$Ox$$, trục $$Oy$$ và đường thẳng $$4x - y + 16 = 0$$.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-09/figures/de08-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 ---
 
 **Câu 17.** In quadrilateral $$ABCD$$, $$AC \perp BD$$ and $$AC$$ and $$BD$$ intersect at $$P$$. If $$AB = 13$$, $$BC = 7$$ and $$CD = 1$$, find the length of $$DA$$.
 *Trong tứ giác $$ABCD$$, $$AC \perp BD$$ và $$AC$$ cắt $$BD$$ tại $$P$$. Nếu $$AB = 13$$, $$BC = 7$$ và $$CD = 1$$, tìm độ dài $$DA$$.*
+
+![Hình gợi ý Câu 17](/public/timo/lop-09/figures/de08-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 
 ---
 
 **Câu 18.** If a straight line “$$L$$” passes through $$A(-5, 7)$$, and the slope of $$L$$ is 4. Find the $$y$$-intercept of $$L$$.
 *Nếu đường thẳng $$L$$ đi qua điểm $$A(-5, 7)$$ và có hệ số góc là 4, tìm tung độ giao điểm của $$L$$ với trục $$Oy$$.*
 
+![Hình gợi ý Câu 18](/public/timo/lop-09/figures/de08-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
+
 ---
 
 **Câu 19.** Find the area of a triangle with three vertices $$A(4, 3)$$, $$B(7, 12)$$, $$C(3, 2)$$ in a rectangular coordinate system.
 *Tìm diện tích của tam giác có ba đỉnh $$A(4, 3)$$, $$B(7, 12)$$, $$C(3, 2)$$ trong hệ tọa độ vuông góc.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-09/figures/de08-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 ---
 
 **Câu 20.** In $$\triangle ABC$$, $$AB = 36$$, $$BC = 18$$ and $$AC = 19$$, find the value of $$\frac{\sin A}{\sin C}$$.
 *Trong tam giác $$ABC$$ có $$AB = 36$$, $$BC = 18$$ và $$AC = 19$$, tìm giá trị của $$\frac{\sin A}{\sin C}$$.*
+
+![Hình gợi ý Câu 20](/public/timo/lop-09/figures/de08-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 ---
 

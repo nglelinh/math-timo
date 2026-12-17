@@ -105,6 +105,9 @@ $$2015, \; 2026, \; 2006, \; 2005, \; 2018, \; 1989, \; 2046, \; 2039, \; 2007, 
 **Câu 17.** $$M(-5, -5)$$ is the mid-point of $$A(-3, 1)$$ and $$B(x, y)$$. Find the value of $$x + y$$.
 *$$M(-5, -5)$$ là trung điểm của $$A(-3, 1)$$ và $$B(x, y)$$. Tìm giá trị của $$x + y$$.*
 
+![Hình gợi ý Câu 17](/public/timo/lop-07/figures/de08-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 ---
 
 **Câu 18.** Some cubes with side length $$1\text{ cm}$$ are combined according to the pattern shown below. If there are 19 layers, find the surface area in $$\text{cm}^2$$.
@@ -117,10 +120,16 @@ $$2015, \; 2026, \; 2006, \; 2005, \; 2018, \; 1989, \; 2046, \; 2039, \; 2007, 
 **Câu 19.** The hypotenuse of a right-angled triangle is 20, find the maximum area of the triangle.
 *Cạnh huyền của một tam giác vuông là 20, tìm diện tích lớn nhất của tam giác đó.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-07/figures/de08-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 ---
 
 **Câu 20.** If the radius of a circle is 77 and the circumference of a circle is the same as the area of a square, find the side length of the square. (Take $$\pi = \dfrac{22}{7}$$)
 *Nếu bán kính của một hình tròn là 77 và chu vi hình tròn đó bằng với diện tích của một hình vuông, tìm độ dài cạnh của hình vuông. (Lấy $$\pi = \dfrac{22}{7}$$).*
+
+![Hình gợi ý Câu 20](/public/timo/lop-07/figures/de08-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 ---
 

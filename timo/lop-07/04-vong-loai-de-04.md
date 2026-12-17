@@ -134,12 +134,18 @@ A. 1024 &emsp; B. 7744 &emsp; C. 1936 &emsp; D. 676
 **Câu 16.** A cube with side length 12 is cut into cubes with side length 1. Find the increase in total surface area of the cubes.
 *Một khối lập phương với chiều dài cạnh là 12 được cắt thành các khối lập phương nhỏ với cạnh là 1. Hỏi tổng diện tích bề mặt của các khối lập phương tăng lên bao nhiêu so với ban đầu?*
 
+![Hình gợi ý Câu 16](/public/timo/lop-07/figures/de04-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 A. 9504 &emsp; B. 864 &emsp; C. 10368 &emsp; D. 5184
 
 ---
 
 **Câu 17.** An iron wire is bent into a circle which radius is 14. If the wire is now bent into a rectangle, what is its maximum value of area? (Take $$\pi = \dfrac{22}{7}$$)
 *Một sợi dây sắt được uốn thành một đường tròn có bán kính 14. Nếu bây giờ sợi dây đó được uốn thành một hình chữ nhật, hỏi diện tích lớn nhất của hình chữ nhật là bao nhiêu? (Lấy $$\pi = \dfrac{22}{7}$$)*
+
+![Hình gợi ý Câu 17](/public/timo/lop-07/figures/de04-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 
 A. 44 &emsp; B. 88 &emsp; C. 1936 &emsp; D. 484
 
@@ -157,12 +163,18 @@ A. 1890 &emsp; B. 1891 &emsp; C. 2015 &emsp; D. 2020
 **Câu 19.** The hypotenuse of a right triangle is 10. What is the maximum area of the triangle?
 *Cạnh huyền của một tam giác vuông là 10, tìm diện tích lớn nhất của tam giác đó.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-07/figures/de04-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 A. 25 &emsp; B. 24 &emsp; C. 30 &emsp; D. 50
 
 ---
 
 **Câu 20.** An interior angle of a regular $$n$$-sided polygon is 5 times of an exterior angle. Find $$n$$.
 *Một góc trong của một đa giác đều $$n$$ cạnh gấp 5 lần một góc ngoài của nó. Tìm $$n$$.*
+
+![Hình gợi ý Câu 20](/public/timo/lop-07/figures/de04-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 A. 10 &emsp; B. 12 &emsp; C. 14 &emsp; D. 15
 

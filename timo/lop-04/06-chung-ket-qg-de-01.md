@@ -75,6 +75,9 @@ permalink: /timo/lop-04/06-chung-ket-qg-de-01/
 17. The area of a rectangle is 162. If the sides of the rectangle are integers, find the maximum of the perimeter of the rectangle.  
     *Diện tích của một hình chữ nhật là 162. Nếu các cạnh của hình chữ nhật là số nguyên, tìm chu vi lớn nhất có thể của hình chữ nhật đó.*
 
+    ![Hình gợi ý Câu 17](/public/timo/lop-04/figures/de06-q17-goi-y.svg)
+    *Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 18. At least how many squares can be seen if viewing the figure below from the right?  
     *Hỏi có thể nhìn thấy ít nhất bao nhiêu hình vuông khi quan sát hình dưới đây từ phía bên phải?*
 

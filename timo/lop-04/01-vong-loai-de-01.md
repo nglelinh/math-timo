@@ -107,10 +107,16 @@ permalink: /timo/lop-04/01-vong-loai-de-01/
 17. A big square is formed by 16 squares with side length 24 cm. How many cm is the perimeter of the big square?  
     *Một hình vuông lớn được ghép lại từ 16 hình vuông nhỏ có cạnh dài 24cm. Hỏi chu vi của hình vuông lớn là bao nhiêu cm?*
 
+    ![Hình gợi ý Câu 17](/public/timo/lop-04/figures/de01-q17-goi-y.svg)
+    *Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
     A. 256 &emsp; B. 576 &emsp; C. 96 &emsp; D. 384
 
 18. The area of a rectangle is 20. If the sides of the rectangle are natural numbers, how many different value(s) of the perimeter of this rectangle is / are there?  
     *Diện tích của hình chữ nhật là 20. Nếu cạnh của hình chữ nhật là các số tự nhiên, hỏi chu vi của hình chữ nhật có thể có bao nhiêu giá trị khác nhau?*
+
+    ![Hình gợi ý Câu 18](/public/timo/lop-04/figures/de01-q18-goi-y.svg)
+    *Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 
     A. 3 &emsp; B. 6 &emsp; C. 1 &emsp; D. 2
 

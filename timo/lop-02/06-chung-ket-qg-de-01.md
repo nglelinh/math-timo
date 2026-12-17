@@ -89,6 +89,9 @@ $$23\ \text{____}\ 7\ \text{____}\ 11\ \text{____}\ 3 = 22$$
 **Câu 17.** A prism has 27 edges, how many faces does this prism have?
 *Một hình lăng trụ có 27 cạnh, hỏi hình lăng trụ này có bao nhiêu mặt?*
 
+![Hình gợi ý Câu 17](/public/timo/lop-02/figures/de06-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 **Câu 18.** How many square(s) is / are there in the figure below?
 *Có bao nhiêu hình vuông trong hình vẽ dưới đây?*
 
@@ -101,6 +104,9 @@ $$23\ \text{____}\ 7\ \text{____}\ 11\ \text{____}\ 3 = 22$$
 
 **Câu 20.** At most how many different triangle(s) can be formed by having 4 straight lines cut a circle?
 *Có nhiều nhất bao nhiêu hình tam giác khác nhau có thể tạo thành khi dùng 4 đường thẳng cắt một hình tròn?*
+
+![Hình gợi ý Câu 20](/public/timo/lop-02/figures/de06-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 ---
 

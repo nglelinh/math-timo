@@ -98,10 +98,16 @@ $$1, \; 4, \; 9, \; 16, \; 25, \; 36, \; ?, \; 64, \; \ldots$$
 **Câu 16.** It is known that the lengths of shorter sides for a right-angled triangle are $$20\text{ cm}$$ and $$21\text{ cm}$$ respectively. Find the length of the longest side.
 *Biết độ dài hai cạnh ngắn hơn của một tam giác vuông lần lượt là $$20\text{ cm}$$ và $$21\text{ cm}$$. Tìm độ dài cạnh dài nhất.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-05/figures/de08-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 ---
 
 **Câu 17.** A cube with side length $$6\text{ cm}$$ is divided into cubes with side length $$2\text{ cm}$$. By how much does the surface area increase? (Unit in $$\text{cm}^2$$).
 *Một hình lập phương có cạnh dài $$6\text{ cm}$$ được chia thành các hình lập phương nhỏ có cạnh dài $$2\text{ cm}$$. Hỏi diện tích bề mặt tăng thêm bao nhiêu? (Đơn vị: $$\text{cm}^2$$).*
+
+![Hình gợi ý Câu 17](/public/timo/lop-05/figures/de08-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 
 ---
 

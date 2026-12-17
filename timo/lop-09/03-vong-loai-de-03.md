@@ -132,12 +132,18 @@ A. 504 &emsp; B. 480 &emsp; C. 456 &emsp; D. 432
 **Câu 16.** Find the area enclosed by the $$x$$-axis, $$y$$-axis and the straight line $$x = 9 - \frac{3}{8}y$$.
 *Tìm diện tích hình phẳng giới hạn bởi trục $$Ox$$, trục $$Oy$$ và đường thẳng $$x = 9 - \frac{3}{8}y$$.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-09/figures/de03-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 A. 180 &emsp; B. 110 &emsp; C. 108 &emsp; D. 216
 
 ---
 
 **Câu 17.** Peter goes northeast for $$8\text{ km}$$, then goes northwest for $$4\text{ km}$$ and goes southwest for $$6\text{ km}$$. How far is he now from the original position?
 *Peter đi $$8\text{ km}$$ về phía Đông Bắc, rồi đi $$4\text{ km}$$ về phía Tây Bắc, sau đó đi thêm $$6\text{ km}$$ về phía Tây Nam. Hỏi lúc này anh ấy cách vị trí đầu tiên bao xa?*
+
+![Hình gợi ý Câu 17](/public/timo/lop-09/figures/de03-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 
 A. $$2\sqrt{3}\text{ km}$$ &emsp; B. $$10\text{ km}$$ &emsp; C. $$18\text{ km}$$ &emsp; D. $$2\sqrt{5}\text{ km}$$
 
@@ -146,6 +152,9 @@ A. $$2\sqrt{3}\text{ km}$$ &emsp; B. $$10\text{ km}$$ &emsp; C. $$18\text{ km}$$
 **Câu 18.** Given that an interior angle of an $$n$$-sided regular polygon is 12 degrees more than 6 times of an exterior angle. Find the value of $$n$$.
 *Trong đa giác đều $$n$$ cạnh, một góc trong có độ lớn gấp 6 lần và thêm 12 độ so với một góc ngoài. Tính giá trị của $$n$$.*
 
+![Hình gợi ý Câu 18](/public/timo/lop-09/figures/de03-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
+
 A. 24 &emsp; B. 15 &emsp; C. 18 &emsp; D. 20
 
 ---
@@ -153,12 +162,18 @@ A. 24 &emsp; B. 15 &emsp; C. 18 &emsp; D. 20
 **Câu 19.** For three points on a coordinate plane $$A(-3, 6)$$, $$B(-1, 3)$$, $$C(1, -5)$$, find the area of the triangle formed by using those three points as vertices.
 *Cho ba điểm trong mặt phẳng tọa độ $$A(-3, 6)$$, $$B(-1, 3)$$, $$C(1, -5)$$, tính diện tích của tam giác có $$A, B, C$$ là đỉnh.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-09/figures/de03-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 A. 5 &emsp; B. 10 &emsp; C. 3 &emsp; D. 8
 
 ---
 
 **Câu 20.** Find the shortest distance from the point $$(2, 5)$$ to $$4y = 3x - 6$$.
 *Tính khoảng cách ngắn nhất từ điểm $$(2, 5)$$ đến đường thẳng $$4y = 3x - 6$$.*
+
+![Hình gợi ý Câu 20](/public/timo/lop-09/figures/de03-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 A. 3 &emsp; B. 4 &emsp; C. 5 &emsp; D. 6
 

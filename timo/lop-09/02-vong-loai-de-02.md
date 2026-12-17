@@ -130,12 +130,18 @@ A. 24 &emsp; B. 10 &emsp; C. 20 &emsp; D. 12
 **Câu 16.** Given segment $$AB$$ with $$A(2 + x, y)$$ and $$B(-2, x)$$ and its mid-point $$M(3, 4)$$. Find the value of $$y$$.
 *Cho đoạn thẳng $$AB$$ với tọa độ $$A(2 + x, y)$$ và $$B(-2, x)$$ và trung điểm $$M(3, 4)$$. Tìm giá trị của $$y$$.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-09/figures/de02-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 A. $$-1$$ &emsp; B. 1 &emsp; C. $$-2$$ &emsp; D. 2
 
 ---
 
 **Câu 17.** Find the perimeter of the triangle with 3 vertices $$A(3, 4)$$; $$B(0, 0)$$; $$C(3, -3)$$ in a rectangular coordinate system.
 *Tính chu vi của hình tam giác có 3 đỉnh $$A(3, 4)$$; $$B(0, 0)$$; $$C(3, -3)$$ trong hệ tọa độ vuông góc.*
+
+![Hình gợi ý Câu 17](/public/timo/lop-09/figures/de02-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 
 A. 15 &emsp; B. $$12 + 3\sqrt{2}$$ &emsp; C. 18 &emsp; D. $$10 + 3\sqrt{2}$$
 
@@ -152,6 +158,9 @@ A. 8 &emsp; B. $$2\pi$$ &emsp; C. $$2\pi + 2$$ &emsp; D. 10
 
 **Câu 19.** Find the interior angle of a regular 12-sided polygon.
 *Tính độ lớn một góc trong của đa giác đều 12 cạnh.*
+
+![Hình gợi ý Câu 19](/public/timo/lop-09/figures/de02-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 
 A. $$140^\circ$$ &emsp; B. $$160^\circ$$ &emsp; C. $$150^\circ$$ &emsp; D. $$170^\circ$$
 

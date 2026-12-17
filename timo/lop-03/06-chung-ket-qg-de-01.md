@@ -110,10 +110,14 @@ $$111 \times (213 + 151) + 222 \times (132 + 157) - 333 \times (12 + 1) + 444 \t
 
 *Một hình chóp có 200 đỉnh, hỏi hình chóp đó có bao nhiêu cạnh?*
 
+![Hình gợi ý Câu 17](/public/timo/lop-03/figures/de06-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 **18.** 9 small squares whose perimeters are 36 each form a larger square. What is the perimeter of the larger square?
 
 *9 hình vuông nhỏ có chu vi mỗi hình bằng 36 ghép thành một hình vuông lớn. Tính chu vi của hình vuông lớn.*
 
+![Hình gợi ý Câu 18](/public/timo/lop-03/figures/de06-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 **19.** We place some identical cubes on top of each other. At least how many square(s) can be seen if observing the figure below from the right-hand side?
 
 *Ta xếp một số hình lập phương giống nhau chồng lên nhau. Hỏi có thể thấy ít nhất bao nhiêu hình vuông nếu quan sát hình dưới đây từ phía bên phải?*

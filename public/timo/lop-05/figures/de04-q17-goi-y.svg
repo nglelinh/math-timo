@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 176" width="310" height="176">
+  <rect width="310" height="176" fill="#ffffff" rx="6"/>
+  <rect x="30" y="64" width="56" height="28" fill="#fef3c7" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="58" y="56" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1e293b">2 cm</text>
+  <text x="16" y="82" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#1e293b">1</text>
+  <text x="58" y="110" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="600" fill="#059669">× 128 hình</text>
+  <path d="M108,78 L142,78 M136,73 L142,78 L136,83" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round"/>
+  <rect x="165" y="28" width="100" height="100" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+  <text x="215" y="82" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#1e293b">Hình vuông</text>
+  <text x="155" y="158" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#dc2626">Chu vi giảm đi = ? cm</text>
+</svg>

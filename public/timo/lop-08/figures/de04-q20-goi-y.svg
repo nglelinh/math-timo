@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 205" width="280" height="205">
+  <rect width="280" height="205" fill="#ffffff" rx="8"/>
+
+  <polygon points="140.00,30.00 158.63,32.45 176.00,39.65 190.91,51.09 202.35,66.00 209.55,83.37 212.00,102.00 209.55,120.63 202.35,138.00 190.91,152.91 176.00,164.35 158.63,171.55 140.00,174.00 121.37,171.55 104.00,164.35 89.09,152.91 77.65,138.00 70.45,120.63 68.00,102.00 70.45,83.37 77.65,66.00 89.09,51.09 104.00,39.65 121.37,32.45" fill="#eff6ff" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="140.0" y1="30.0" x2="176.0" y2="39.6" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="140.0" y1="30.0" x2="202.4" y2="66.0" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="140.0" y1="30.0" x2="209.5" y2="120.6" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="140.0" y1="30.0" x2="158.6" y2="171.5" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="140.0" y1="30.0" x2="89.1" y2="152.9" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="140.0" y1="30.0" x2="70.5" y2="83.4" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <line x1="140.0" y1="30.0" x2="104.0" y2="39.6" stroke="#2563eb" stroke-width="1.1" stroke-dasharray="4,3"/>
+  <circle cx="140.0" cy="30.0" r="3.5" fill="#dc2626"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">
+    <text x="140" y="18" font-weight="600">Đa giác lồi 90 cạnh</text>
+    <text x="140" y="193" fill="#dc2626" font-weight="700">Số đường chéo = ?</text>
+  </g>
+
+</svg>

@@ -98,10 +98,16 @@ $$1, \; 1, \; 4, \; 13, \; 43, \; 142, \; ?, \; \dots$$
 **Câu 16.** $$M(-18, -22)$$ is the mid-point of $$A(x, 8)$$ and $$B(10, y)$$. Find $$x + y$$.
 *$$M(-18, -22)$$ là trung điểm của $$A(x, 8)$$ và $$B(10, y)$$. Tìm $$x + y$$.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-07/figures/de07-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 ---
 
 **Câu 17.** An interior angle of an $$n$$-sided regular polygon is 17 times of an exterior angle. Find $$n$$.
 *Một góc trong của một đa giác đều $$n$$ cạnh gấp 17 lần một góc ngoài của nó. Tìm $$n$$.*
+
+![Hình gợi ý Câu 17](/public/timo/lop-07/figures/de07-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 
 ---
 
@@ -114,6 +120,9 @@ $$1, \; 1, \; 4, \; 13, \; 43, \; 142, \; ?, \; \dots$$
 
 **Câu 19.** A solid cuboid is formed by merging 770 cubes with side length $$1\text{ cm}$$. Find the minimum value of the total surface area of the cuboid.
 *Một hình hộp chữ nhật đặc được tạo thành bằng cách ghép 770 khối lập phương cạnh $$1\text{ cm}$$. Tìm giá trị nhỏ nhất của diện tích bề mặt của hình hộp chữ nhật đó.*
+
+![Hình gợi ý Câu 19](/public/timo/lop-07/figures/de07-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 
 ---
 

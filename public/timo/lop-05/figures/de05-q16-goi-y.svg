@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 195" width="280" height="195">
+  <rect width="280" height="195" fill="#ffffff" rx="6"/>
+  <polygon points="140.0,26.0 190.2,55.0 140.0,84.0 89.8,55.0" fill="#eff6ff" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="89.8,55.0 140.0,84.0 140.0,142.0 89.8,113.0" fill="#dbeafe" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="140.0,84.0 190.2,55.0 190.2,113.0 140.0,142.0" fill="#bfdbfe" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="140" y="158" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#1e293b">Thể tích = 27 cm³</text>
+  <text x="140" y="178" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#dc2626">Diện tích toàn phần = ? cm²</text>
+</svg>

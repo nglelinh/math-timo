@@ -109,20 +109,32 @@ permalink: /timo/lop-08/09-chung-ket-qg-de-04/
 **Câu 17.** For three points on a coordinate plane $$A(1, 3)$$, $$B(5, 2)$$ and $$C(7, 4)$$, find the area of the triangle formed by using those three points as vertices.
 *Cho ba điểm trên mặt phẳng tọa độ $$A(1, 3)$$, $$B(5, 2)$$ và $$C(7, 4)$$, tìm diện tích của tam giác có các đỉnh là ba điểm trên.*
 
+![Hình gợi ý Câu 17](/public/timo/lop-08/figures/de09-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 ---
 
 **Câu 18.** The lengths of 3 sides of a right-angled triangle are all integers. One of the right-angled sides is 2017. Find the length of the other right-angled side.
 *Độ dài 3 cạnh của một tam giác vuông đều là số nguyên. Một cạnh góc vuông có độ dài là 2017. Tìm độ dài cạnh góc vuông còn lại.*
+
+![Hình gợi ý Câu 18](/public/timo/lop-08/figures/de09-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 
 ---
 
 **Câu 19.** $$ABCDEF$$ is an equiangular hexagon. $$AB = 2015$$; $$BC = 2016$$; $$CD = 2017$$ and $$DE = 2018$$. Find the perimeter of $$ABCDEF$$.
 *$$ABCDEF$$ là một lục giác có 6 góc bằng nhau. $$AB = 2015$$; $$BC = 2016$$; $$CD = 2017$$ và $$DE = 2018$$. Tìm chu vi của $$ABCDEF$$.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-08/figures/de09-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 ---
 
 **Câu 20.** How many diagonal(s) does a convex nonagon (9-sided polygon) have?
 *Một đa giác lồi 9 cạnh có bao nhiêu đường chéo?*
+
+![Hình gợi ý Câu 20](/public/timo/lop-08/figures/de09-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 ---
 

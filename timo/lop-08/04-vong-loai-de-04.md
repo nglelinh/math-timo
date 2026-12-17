@@ -130,12 +130,18 @@ A. 10 &emsp; B. 36 &emsp; C. 18 &emsp; D. 42
 **Câu 16.** Given that right-angled triangles $$\triangle ABC \sim \triangle FED$$ and two right-angled sides $$AB = 5$$, $$BC = 12$$. Find $$\frac{DF}{EF}$$.
 *Cho hai tam giác vuông đồng dạng $$\triangle ABC \sim \triangle FED$$ và hai cạnh góc vuông $$AB = 5$$, $$BC = 12$$. Tính $$\frac{DF}{EF}$$.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-08/figures/de04-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 A. $$\frac{13}{5}$$ &emsp; B. $$\frac{17}{5}$$ &emsp; C. $$\frac{12}{5}$$ &emsp; D. $$\frac{13}{12}$$
 
 ---
 
 **Câu 17.** For three points on a coordinate plane $$A(9, 4)$$, $$B(1, 3)$$ and $$C(9, 8)$$, find the area of the triangle formed by using those three points as vertices.
 *Cho 3 điểm trên mặt phẳng tọa độ $$A(9, 4)$$, $$B(1, 3)$$ và $$C(9, 8)$$, tính diện tích của tam giác có các đỉnh là $$A$$, $$B$$ và $$C$$.*
+
+![Hình gợi ý Câu 17](/public/timo/lop-08/figures/de04-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 
 A. 20 &emsp; B. 12 &emsp; C. 16 &emsp; D. 24
 
@@ -153,12 +159,18 @@ A. $$156\text{cm}^2$$ &emsp; B. $$77\text{cm}^2$$ &emsp; C. $$616\text{cm}^2$$ &
 **Câu 19.** An exterior angle of a regular $$n$$-sided polygon is $$(2n + 16)^\circ$$. Find $$n$$.
 *Một góc ngoài của đa giác đều $$n$$ cạnh là $$(2n + 16)^\circ$$. Tìm $$n$$.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-08/figures/de04-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 A. 8 &emsp; B. 10 &emsp; C. 16 &emsp; D. 18
 
 ---
 
 **Câu 20.** How many diagonals does a convex 90-sided polygon have?
 *Đa giác lồi 90 cạnh có bao nhiêu đường chéo?*
+
+![Hình gợi ý Câu 20](/public/timo/lop-08/figures/de04-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 A. 3915 &emsp; B. 4005 &emsp; C. 8010 &emsp; D. 7920
 

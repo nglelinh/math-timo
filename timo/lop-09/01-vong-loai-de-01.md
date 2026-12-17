@@ -138,12 +138,18 @@ A. 10 &emsp; B. 9 &emsp; C. 7 &emsp; D. 8
 **Câu 16.** Given a right-angled triangle $$ABC$$ right at $$A$$ with the height $$AH = 6\text{ cm}$$, the area of $$ABH$$ is $$40\%$$ of the area of $$ABC$$. Find the length of side $$BC$$.
 *Cho tam giác vuông $$ABC$$ vuông tại $$A$$ với đường cao $$AH = 6\text{ cm}$$, diện tích tam giác $$ABH$$ bằng $$40\%$$ diện tích tam giác $$ABC$$. Tính độ dài cạnh $$BC$$.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-09/figures/de01-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 A. $$6\sqrt{6}\text{ cm}$$ &emsp; B. $$5\sqrt{6}\text{ cm}$$ &emsp; C. $$8.4\text{ cm}$$ &emsp; D. $$8\text{ cm}$$
 
 ---
 
 **Câu 17.** A solid cuboid is formed by merging 210 cubes with side length $$1\text{ cm}$$. Find the smallest possible value of the total surface area of the cuboid.
 *Một hình hộp chữ nhật được ghép bởi 210 hình lập phương với cạnh dài $$1\text{ cm}$$. Hỏi diện tích toàn phần của hình hộp chữ nhật đó nhỏ nhất có thể là bao nhiêu?*
+
+![Hình gợi ý Câu 17](/public/timo/lop-09/figures/de01-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 
 A. $$107\text{ cm}^2$$ &emsp; B. $$214\text{ cm}^2$$ &emsp; C. $$242\text{ cm}^2$$ &emsp; D. $$121\text{ cm}^2$$
 
@@ -152,12 +158,18 @@ A. $$107\text{ cm}^2$$ &emsp; B. $$214\text{ cm}^2$$ &emsp; C. $$242\text{ cm}^2
 **Câu 18.** In a regular polygon, the size difference of an interior angle and an exterior angle is $$156^\circ$$. How many sides does the polygon have?
 *Trong một đa giác đều, hiệu số đo của một góc trong và một góc ngoài là $$156^\circ$$. Hỏi đa giác đó có bao nhiêu cạnh?*
 
+![Hình gợi ý Câu 18](/public/timo/lop-09/figures/de01-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
+
 A. 30 &emsp; B. 20 &emsp; C. 32 &emsp; D. 22
 
 ---
 
 **Câu 19.** A fish tank measuring $$60\text{ cm}$$ by $$30\text{ cm}$$ contains water to a height of $$24\text{ cm}$$. Then, $$60\%$$ of a rock with volume of $$600\text{ cm}^3$$ is submerged in water. Find the new water level.
 *Một bể cá với kích thước $$60\text{ cm}$$ chiều dài và $$30\text{ cm}$$ chiều rộng có mực nước bên trong cao $$24\text{ cm}$$. Sau đó, $$60\%$$ của một hòn đá với thể tích $$600\text{ cm}^3$$ bị đặt chìm trong nước. Tính mực nước mới.*
+
+![Hình gợi ý Câu 19](/public/timo/lop-09/figures/de01-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 
 A. $$24.2\text{ cm}$$ &emsp; B. $$24.5\text{ cm}$$ &emsp; C. $$24.25\text{ cm}$$ &emsp; D. $$24.025\text{ cm}$$
 

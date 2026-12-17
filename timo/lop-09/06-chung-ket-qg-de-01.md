@@ -113,15 +113,24 @@ Determine the value of $$x - 2y$$.
 **Câu 16.** If a straight line “$$L$$” passes through point $$A(8, -5)$$, and the slope of $$L$$ is $$-\frac{5}{7}$$. Find the $$x$$-intercept of $$L$$.
 *Nếu đường thẳng $$L$$ đi qua điểm $$A(8, -5)$$ và có hệ số góc là $$-\frac{5}{7}$$, tìm hoành độ giao điểm của $$L$$ với trục $$Ox$$.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-09/figures/de06-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 ---
 
 **Câu 17.** Find the area enclosed by the $$x$$-axis, straight line $$6x - y + 66 = 0$$ and straight line $$3x - 5y + 6 = 0$$.
 *Tìm diện tích hình phẳng giới hạn bởi trục $$Ox$$, đường thẳng $$6x - y + 66 = 0$$ và đường thẳng $$3x - 5y + 6 = 0$$.*
 
+![Hình gợi ý Câu 17](/public/timo/lop-09/figures/de06-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 ---
 
 **Câu 18.** The side lengths of a triangle are 14, 18, 28. Find the area of this triangle. (Answer in terms of surd form)
 *Độ dài ba cạnh của một tam giác là 14, 18, 28. Tìm diện tích của tam giác này (viết đáp án dưới dạng căn thức).*
+
+![Hình gợi ý Câu 18](/public/timo/lop-09/figures/de06-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 
 ---
 

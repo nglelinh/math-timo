@@ -134,12 +134,18 @@ A. 51 &emsp; B. 17 &emsp; C. 102 &emsp; D. 34
 **Câu 16.** Find the area of a triangle with side lengths 12, 15 and 9.
 *Tính diện tích của tam giác với độ dài ba cạnh là 12, 15 và 9.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-08/figures/de05-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 A. 36 &emsp; B. 90 &emsp; C. 108 &emsp; D. 54
 
 ---
 
 **Câu 17.** How many triangles can be created by joining 8 noncollinear points?
 *Hỏi có thể tạo được bao nhiêu tam giác bằng cách nối 8 điểm không thẳng hàng?*
+
+![Hình gợi ý Câu 17](/public/timo/lop-08/figures/de05-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 
 A. 336 &emsp; B. 56 &emsp; C. 168 &emsp; D. 42
 
@@ -156,6 +162,9 @@ A. $$\frac{3\sqrt{5066}}{2}$$ &emsp; B. 106.5 &emsp; C. $$3\sqrt{5066}$$ &emsp; 
 
 **Câu 19.** Given a circle with radius 22. Find the area of the largest square inscribed circle.
 *Cho một hình tròn có bán kính 22. Tính diện tích của hình vuông lớn nhất nội tiếp hình tròn đó.*
+
+![Hình gợi ý Câu 19](/public/timo/lop-08/figures/de05-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 
 A. 242 &emsp; B. 484 &emsp; C. 968 &emsp; D. 1936
 

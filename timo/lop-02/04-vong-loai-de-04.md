@@ -169,6 +169,9 @@ $$1\ \text{__}\ 1\ \text{__}\ 4\ \text{__}\ 4\ \text{__}\ 5 = 23$$
 **Câu 17.** How many vertices do two distinct triangles have?
 *Hai tam giác phân biệt có bao nhiêu đỉnh?*
 
+![Hình gợi ý Câu 17](/public/timo/lop-02/figures/de04-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 - A. 4
 - B. 8
 - C. 3
@@ -176,6 +179,9 @@ $$1\ \text{__}\ 1\ \text{__}\ 4\ \text{__}\ 4\ \text{__}\ 5 = 23$$
 
 **Câu 18.** By observing the pattern, what is the missing figure?
 *Bằng cách quan sát quy luật, hình còn thiếu là hình gì?*
+
+![Hình gợi ý Câu 18](/public/timo/lop-02/figures/de04-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 
 $$\blacksquare,\ \blacktriangle,\ \bigstar,\ \bullet,\ \blacksquare,\ \blacktriangle,\ \bigstar,\ \bullet,\ \blacksquare,\ ?,\ \bigstar,\ \bullet$$
 
@@ -196,6 +202,9 @@ $$\blacksquare,\ \blacktriangle,\ \bigstar,\ \bullet,\ \blacksquare,\ \blacktria
 
 **Câu 20.** At most how many lines can be formed by using 6 points on a plane?
 *Có nhiều nhất bao nhiêu đường thẳng được tạo bởi 6 điểm trên một mặt phẳng?*
+
+![Hình gợi ý Câu 20](/public/timo/lop-02/figures/de04-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 - A. 15
 - B. 14

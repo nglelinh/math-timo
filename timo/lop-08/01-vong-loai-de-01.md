@@ -126,6 +126,9 @@ A. 5 &emsp; B. 6 &emsp; C. 7 &emsp; D. 8
 **Câu 16.** Given a right-angled triangle with area of $$96\text{ cm}^2$$. The length of the shortest side is $$12\text{ cm}$$. Find the length of the longest side.
 *Cho tam giác vuông có diện tích bằng $$96\text{ cm}^2$$. Độ dài của cạnh ngắn nhất là $$12\text{ cm}$$. Tìm độ dài của cạnh dài nhất.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-08/figures/de01-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 A. $$22\text{ cm}$$ &emsp; B. $$18\text{ cm}$$ &emsp; C. $$16\text{ cm}$$ &emsp; D. $$20\text{ cm}$$
 
 ---
@@ -150,6 +153,9 @@ A. $$32\text{ cm}^2$$ &emsp; B. $$40\text{ cm}^2$$ &emsp; C. $$18\text{ cm}^2$$ 
 
 **Câu 19.** Find the sum of interior angles in a regular 8-sided polygon.
 *Tìm tổng tất cả các góc trong của một đa giác đều 8 cạnh.*
+
+![Hình gợi ý Câu 19](/public/timo/lop-08/figures/de01-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 
 A. $$1080^\circ$$ &emsp; B. $$1440^\circ$$ &emsp; C. $$720^\circ$$ &emsp; D. $$900^\circ$$
 

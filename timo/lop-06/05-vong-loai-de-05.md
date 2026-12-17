@@ -169,6 +169,9 @@ A. $$7\text{ cm}^3$$ &emsp; B. $$6\text{ cm}^3$$ &emsp; C. $$2\text{ cm}^3$$ &em
 **Câu 19.** A rectangle has perimeter of 50 and integral side lengths. Find its maximum area.
 *Một hình chữ nhật có chu vi là 50 và độ dài các cạnh là các số nguyên. Tính diện tích lớn nhất của hình chữ nhật đó.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-06/figures/de05-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 A. 625 &emsp; B. 156 &emsp; C. 624 &emsp; D. 24
 
 ---

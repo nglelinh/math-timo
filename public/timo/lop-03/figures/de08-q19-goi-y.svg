@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 215" width="300" height="215">
+  <rect width="300" height="215" fill="#ffffff" rx="6"/>
+  <polygon points="208.9,50.5 150.0,62.0 91.1,50.5 104.0,27.9 196.0,27.9" fill="#fef3c7" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="208.9,50.5 150.0,62.0 150.0,155.0 208.9,143.5" fill="#dbeafe" fill-opacity="0.45" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="150.0,62.0 91.1,50.5 91.1,143.5 150.0,155.0" fill="#dbeafe" fill-opacity="0.45" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="104.0" y1="27.9" x2="104.0" y2="120.9" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="196.0" y1="27.9" x2="196.0" y2="120.9" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="91.1" y1="143.5" x2="104.0" y2="120.9" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="104.0" y1="120.9" x2="196.0" y2="120.9" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <line x1="196.0" y1="120.9" x2="208.9" y2="143.5" stroke="#64748b" stroke-width="1.3" stroke-dasharray="4,3"/>
+  <circle cx="208.9" cy="50.5" r="2.8" fill="#2563eb"/>
+  <circle cx="208.9" cy="143.5" r="2.8" fill="#2563eb"/>
+  <circle cx="150.0" cy="62.0" r="2.8" fill="#2563eb"/>
+  <circle cx="150.0" cy="155.0" r="2.8" fill="#2563eb"/>
+  <circle cx="91.1" cy="50.5" r="2.8" fill="#2563eb"/>
+  <circle cx="91.1" cy="143.5" r="2.8" fill="#2563eb"/>
+  <circle cx="104.0" cy="27.9" r="2.5" fill="#2563eb"/>
+  <circle cx="196.0" cy="27.9" r="2.5" fill="#2563eb"/>
+  <text x="150" y="178" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#1e293b">Hình lăng trụ: 1014 đỉnh</text>
+  <text x="150" y="198" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#dc2626">Số cạnh = ?</text>
+</svg>

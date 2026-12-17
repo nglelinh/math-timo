@@ -118,25 +118,40 @@ Which team does Team $$D$$ play with on the fifth day?
 **Câu 16.** For four points on a coordinate plane $$A(2, -8)$$, $$B(6, 9)$$, $$C(-8, -7)$$ and $$D(-2, 4)$$, find the area of the convex quadrilateral formed by using the 4 points as vertices.
 *Cho bốn điểm trên mặt phẳng tọa độ $$A(2, -8)$$, $$B(6, 9)$$, $$C(-8, -7)$$ và $$D(-2, 4)$$, tìm diện tích của tứ giác lồi có các đỉnh là 4 điểm trên.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-08/figures/de06-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 ---
 
 **Câu 17.** Find the area enclosed by the $$x$$-axis, straight line $$9x + 4y - 108 = 0$$ and straight line $$3x - 4y + 12 = 0$$.
 *Tìm diện tích phần mặt phẳng bị chặn bởi trục $$Ox$$, đường thẳng $$9x + 4y - 108 = 0$$ và đường thẳng $$3x - 4y + 12 = 0$$.*
+
+![Hình gợi ý Câu 17](/public/timo/lop-08/figures/de06-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 
 ---
 
 **Câu 18.** The radius of a sector is 9 and its perimeter is 52. Find the area of this sector.
 *Bán kính của một hình quạt tròn là 9 và chu vi của nó là 52. Tìm diện tích của hình quạt tròn này.*
 
+![Hình gợi ý Câu 18](/public/timo/lop-08/figures/de06-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
+
 ---
 
 **Câu 19.** Combine 612 squares with side length 1 unit to form a rectangle. Find the minimum perimeter of that rectangle.
 *Ghép 612 hình vuông có độ dài cạnh 1 đơn vị để tạo thành một hình chữ nhật. Tìm chu vi nhỏ nhất của hình chữ nhật đó.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-08/figures/de06-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 ---
 
 **Câu 20.** If the straight line "$$L$$" passes through the point $$A(9, 8)$$, and the slope of $$L$$ is $$-4$$. Find the $$x$$-intercept of $$L$$.
 *Nếu đường thẳng "$$L$$" đi qua điểm $$A(9, 8)$$ và có hệ số góc là $$-4$$, tìm hoành độ giao điểm của $$L$$ với trục $$Ox$$.*
+
+![Hình gợi ý Câu 20](/public/timo/lop-08/figures/de06-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 ---
 

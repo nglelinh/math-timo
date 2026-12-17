@@ -135,6 +135,9 @@ A. 90 &emsp; B. 82 &emsp; C. 110 &emsp; D. 120
 **Câu 17.** A cuboid has the volume 30 and integral side lengths. Find its minimum surface area.
 *Một hình hộp chữ nhật có thể tích là 30 và các cạnh có độ dài là các số nguyên. Tính diện tích toàn phần nhỏ nhất có thể của hình hộp chữ nhật đó.*
 
+![Hình gợi ý Câu 17](/public/timo/lop-06/figures/de04-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 A. 62 &emsp; B. 122 &emsp; C. 31 &emsp; D. 61
 
 ---
@@ -151,12 +154,18 @@ A. 1366 &emsp; B. 925 &emsp; C. 945 &emsp; D. 944
 **Câu 19.** A square is formed by 722 rectangles that are $$1\text{ cm} \times 2\text{ cm}$$. Find the decrease in the total perimeter in cm after the combination.
 *Một hình vuông được ghép bởi 722 hình chữ nhật có kích thước $$1\text{ cm} \times 2\text{ cm}$$. Hỏi sau khi ghép như vậy thì tổng chu vi đã bị giảm đi bao nhiêu cm?*
 
+![Hình gợi ý Câu 19](/public/timo/lop-06/figures/de04-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 A. 4175 &emsp; B. 4070 &emsp; C. 4180 &emsp; D. 4174
 
 ---
 
 **Câu 20.** The side length of a square is 18.84 cm. If the perimeter of the square is the same as a circle, what is the area of the circle? (Take $$\pi = 3.14$$).
 *Độ dài cạnh của hình vuông là 18.84 cm. Nếu chu vi của hình vuông bằng chu vi của một hình tròn, hỏi diện tích của hình tròn là bao nhiêu? (Lấy $$\pi = 3.14$$).*
+
+![Hình gợi ý Câu 20](/public/timo/lop-06/figures/de04-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 A. 425.16 &emsp; B. 425.12 &emsp; C. 452 &emsp; D. 452.16
 

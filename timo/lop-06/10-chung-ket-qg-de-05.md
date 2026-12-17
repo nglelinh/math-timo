@@ -140,6 +140,9 @@ What is the number written by John?
 **Câu 20.** A solid cuboid is formed by merging 2000 cubes with side length 1 cm. Find the total surface area of the cuboid when the cuboid is arranged in a way that the total surface area is at its maximum.
 *Một khối hình hộp chữ nhật đặc được ghép từ 2000 khối lập phương nhỏ cạnh 1 cm. Tìm diện tích toàn phần lớn nhất có thể của hình hộp chữ nhật đó.*
 
+![Hình gợi ý Câu 20](/public/timo/lop-06/figures/de10-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
+
 ---
 
 ## Combinatorics / Tổ hợp

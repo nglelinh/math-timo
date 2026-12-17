@@ -136,6 +136,9 @@ $$1 \;\_\_\; 4 \;\_\_\; 5 \;\_\_\; 7 = 7$$
 **Câu 19.** According to the pattern below, what is the figure in the space (`"__"`)?  
 *Theo quy luật dưới đây, hình vẽ nào cần điền vào chỗ trống (`"__"`)?*
 
+![Hình gợi ý Câu 19](/public/timo/lop-01/figures/de08-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 $$\triangle \;\bigcirc \;\square \;\triangle \;\bigcirc \;\square \;\triangle \;\bigcirc \;\square \;\triangle \;\_\_ \;\square \;\dots$$
 
 ---

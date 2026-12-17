@@ -108,15 +108,24 @@ Find the 3-digit number $$\overline{CBA}$$.
 **Câu 16.** Find the area enclosed by the $$x$$-axis, $$y$$-axis and the straight line $$2x - y + 8 = 0$$.
 *Tìm diện tích hình phẳng bị chặn bởi trục $$Ox$$, trục $$Oy$$ và đường thẳng $$2x - y + 8 = 0$$.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-09/figures/de09-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 ---
 
 **Câu 17.** Draw a square and a regular dodecagon (12-sided polygon) both inscribed in one circle. If the area of the dodecagon is $$12\text{ cm}^2$$, find the area of the square in $$\text{cm}^2$$.
 *Vẽ một hình vuông và một đa giác đều 12 cạnh cùng nội tiếp một đường tròn. Nếu diện tích của đa giác đều 12 cạnh là $$12\text{ cm}^2$$, tìm diện tích của hình vuông theo $$\text{cm}^2$$.*
 
+![Hình gợi ý Câu 17](/public/timo/lop-09/figures/de09-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 ---
 
 **Câu 18.** An exterior angle of an $$n$$-sided regular polygon is $$5^\circ$$. Find the value of $$n$$.
 *Một góc ngoài của đa giác đều $$n$$ cạnh bằng $$5^\circ$$. Tìm giá trị của $$n$$.*
+
+![Hình gợi ý Câu 18](/public/timo/lop-09/figures/de09-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 
 ---
 
@@ -129,6 +138,9 @@ Find the 3-digit number $$\overline{CBA}$$.
 
 **Câu 20.** Given a square located in Cartesian Plane with vertices $$O(0, 0)$$, $$B(0, 6)$$, $$C(6, 6)$$ and $$D(6, 0)$$. Point $$P$$ is inside the square $$OBCD$$. Find the minimum value of the sum of distances $$PO + PB + PC + PD$$.
 *Cho hình vuông trên mặt phẳng Đề-các có các đỉnh $$O(0, 0)$$, $$B(0, 6)$$, $$C(6, 6)$$ và $$D(6, 0)$$. Điểm $$P$$ nằm bên trong hình vuông $$OBCD$$. Tìm giá trị nhỏ nhất của tổng khoảng cách $$PO + PB + PC + PD$$.*
+
+![Hình gợi ý Câu 20](/public/timo/lop-09/figures/de09-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 ---
 

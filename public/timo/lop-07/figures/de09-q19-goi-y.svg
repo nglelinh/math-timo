@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <rect width="360" height="220" fill="#ffffff" rx="8"/>
+  <polygon points="85,170 255,170 85,55" fill="#eff6ff" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <polyline points="85,156 99,156 99,170" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <line x1="85" y1="170" x2="170.0" y2="112.5" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="170.0" cy="112.5" r="4" fill="#2563eb"/>
+  <text x="73" y="180" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#1e293b" text-anchor="middle">B</text>
+  <text x="73" y="59" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#1e293b" text-anchor="middle">A</text>
+  <text x="267" y="178" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="bold" font-style="normal" fill="#1e293b" text-anchor="middle">C</text>
+  <text x="184.0" y="104.5" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" font-style="normal" fill="#2563eb" text-anchor="start">M (trung điểm AC)</text>
+  <text x="115.5" y="133.25" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" fill="#2563eb" text-anchor="middle">6 cm</text>
+  <text x="180.0" y="24" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#dc2626" text-anchor="middle">S max (△ABC) = ? cm²</text>
+</svg>

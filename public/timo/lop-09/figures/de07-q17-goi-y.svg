@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 295 198" width="295" height="198">
+  <rect width="295" height="198" fill="#ffffff" rx="6"/>
+  <polygon points="168.3,78.9 35.0,145.0 258.2,145.0" fill="#eff6ff" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b">
+    <text x="168.3" y="69.9" text-anchor="middle">A</text>
+    <text x="23.0" y="150.0">B</text>
+    <text x="266.2" y="150.0">C</text>
+    <text x="91.7" y="109.9" text-anchor="end">24</text>
+    <text x="223.3" y="109.9">18</text>
+    <text x="146.6" y="162.0" text-anchor="middle">36</text>
+    <text x="148" y="184" text-anchor="middle" fill="#dc2626" font-size="13">sin A / sin B = ?</text>
+  </g>
+</svg>

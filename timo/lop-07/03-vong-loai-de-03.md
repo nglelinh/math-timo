@@ -128,12 +128,18 @@ A. 93636 &emsp; B. 94536 &emsp; C. 900 &emsp; D. 2209
 **Câu 16.** A cube with side length 18 is cut into cubes with side length 6. Find the increase in total surface area of the cubes.
 *Một khối lập phương có độ dài cạnh là 18 được cắt ra thành các khối lập phương với độ dài cạnh là 6. Hỏi tổng diện tích bề mặt của các khối lập phương tăng lên bao nhiêu so với ban đầu?*
 
+![Hình gợi ý Câu 16](/public/timo/lop-07/figures/de03-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 A. 3888 &emsp; B. 5832 &emsp; C. 1728 &emsp; D. 648
 
 ---
 
 **Câu 17.** An iron wire is bent into 2 circles whose radius are 21. If the wire is now bent into 3 identical rectangles where side lengths are integers, what is the maximum value of area of this rectangle? (Take $$\pi = \dfrac{22}{7}$$)
 *Một dây sắt được uốn thành 2 đường tròn có bán kính là 21. Nếu sợi dây đó được uốn thành 3 hình chữ nhật giống nhau với độ dài cạnh là các số nguyên thì diện tích lớn nhất của hình chữ nhật là bao nhiêu? (Lấy $$\pi = \dfrac{22}{7}$$)*
+
+![Hình gợi ý Câu 17](/public/timo/lop-07/figures/de03-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 
 A. 1936 &emsp; B. 121 &emsp; C. 484 &emsp; D. 1089
 
@@ -151,12 +157,18 @@ A. 265 &emsp; B. 271 &emsp; C. 275 &emsp; D. 285
 **Câu 19.** The longest length of a triangle is 12. Find the maximum area of the triangle.
 *Cạnh dài nhất của một tam giác là 12. Tìm diện tích lớn nhất của tam giác đó.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-07/figures/de03-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 A. $$36\sqrt{2}$$ &emsp; B. $$36\sqrt{3}$$ &emsp; C. $$36\sqrt{6}$$ &emsp; D. $$12\sqrt{3}$$
 
 ---
 
 **Câu 20.** An interior angle of a $$n$$-sided regular polygon is 8 times of an exterior angle. Find $$n$$.
 *Trong một đa giác đều $$n$$ cạnh, một góc trong gấp 8 lần một góc ngoài của đa giác đó. Tìm $$n$$.*
+
+![Hình gợi ý Câu 20](/public/timo/lop-07/figures/de03-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 A. 15 &emsp; B. 17 &emsp; C. 18 &emsp; D. 20
 

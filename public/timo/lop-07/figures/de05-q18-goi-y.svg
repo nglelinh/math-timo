@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 215" width="360" height="215">
+  <rect width="360" height="215" fill="#ffffff" rx="8"/>
+  <circle cx="155" cy="110" r="74" fill="#ecfdf5" stroke="#059669" stroke-width="2" stroke-dasharray="5,3"/>
+  <circle cx="155" cy="110" r="46" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="155" cy="110" r="3" fill="#1e293b"/>
+  <line x1="155" y1="110" x2="201" y2="110" stroke="#2563eb" stroke-width="2"/>
+  <line x1="201" y1="110" x2="229" y2="110" stroke="#059669" stroke-width="2"/>
+  <text x="178.0" y="102" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#2563eb" text-anchor="middle">r</text>
+  <text x="241" y="114" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#059669" text-anchor="start">+60%</text>
+  <text x="180.0" y="24" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#dc2626" text-anchor="middle">Diện tích tăng thêm: ? %</text>
+</svg>

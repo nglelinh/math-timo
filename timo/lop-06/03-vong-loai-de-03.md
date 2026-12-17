@@ -137,6 +137,9 @@ A. 66 &emsp; B. 65 &emsp; C. 64 &emsp; D. 63
 **Câu 17.** 6 equal squares are combined to get a rectangle. If the area of each small square is $$16\text{ cm}^2$$, at most how many cm does the total perimeter decrease after the combination?
 *6 hình vuông bằng nhau được ghép lại thành một hình chữ nhật. Nếu diện tích của mỗi hình vuông nhỏ là $$16\text{ cm}^2$$, hỏi tổng chu vi giảm đi nhiều nhất bao nhiêu cm sau khi ghép như vậy?*
 
+![Hình gợi ý Câu 17](/public/timo/lop-06/figures/de03-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 A. 56 &emsp; B. 40 &emsp; C. 46 &emsp; D. 50
 
 ---
@@ -153,12 +156,18 @@ A. 19 &emsp; B. 29 &emsp; C. 17 &emsp; D. 17
 **Câu 19.** A square is formed by 150 rectangles that are $$2\text{ cm} \times 3\text{ cm}$$ each. Find the perimeter of the new square in cm.
 *Một hình vuông được ghép bởi 150 hình chữ nhật. Mỗi hình chữ nhật có kích thước $$2\text{ cm} \times 3\text{ cm}$$. Tìm chu vi của hình vuông mới theo cm.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-06/figures/de03-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 A. 100 &emsp; B. 120 &emsp; C. 150 &emsp; D. 160
 
 ---
 
 **Câu 20.** The area of a circle is $$12.56\text{ cm}^2$$. If the radius of the circle is the same as the diagonal of a square, what is the area of the square in $$\text{cm}^2$$? (Take $$\pi = 3.14$$).
 *Diện tích của một hình tròn là $$12.56\text{ cm}^2$$. Nếu bán kính của hình tròn bằng với đường chéo của một hình vuông thì diện tích của hình vuông đó là bao nhiêu $$\text{cm}^2$$? (Lấy $$\pi = 3.14$$).*
+
+![Hình gợi ý Câu 20](/public/timo/lop-06/figures/de03-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 A. 1 &emsp; B. 4 &emsp; C. 6 &emsp; D. 2
 

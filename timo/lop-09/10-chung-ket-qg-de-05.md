@@ -110,6 +110,9 @@ Given that only one of them had told lies, who stole Selena’s dessert?
 **Câu 16.** The triangle has sides with lengths 3, 5 and 7. Find the value of the largest interior angle of the triangle.
 *Tam giác có độ dài các cạnh là 3, 5 và 7. Tìm giá trị của góc trong lớn nhất của tam giác đó.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-09/figures/de10-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 ---
 
 **Câu 17.** In the figure below, $$BD : DC = CE : EA = 2 : 1$$ and $$AD$$ intersects $$BE$$ at $$P$$. If the area of triangle $$\triangle ABC$$ is $$70\text{ cm}^2$$, find the area of $$CEPD$$ in $$\text{cm}^2$$.
@@ -122,10 +125,16 @@ Given that only one of them had told lies, who stole Selena’s dessert?
 **Câu 18.** If a right-angled triangle with side lengths 5, 12 and 13 can be inscribed in a square, find the minimum value of the side length of the square (express your answer in surd form).
 *Nếu một tam giác vuông có độ dài các cạnh là 5, 12 và 13 có thể nội tiếp trong một hình vuông, tìm giá trị nhỏ nhất của độ dài cạnh hình vuông đó (viết đáp án dưới dạng căn thức).*
 
+![Hình gợi ý Câu 18](/public/timo/lop-09/figures/de10-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
+
 ---
 
 **Câu 19.** A triangle has sides with lengths $$16\text{ cm}$$, $$20\text{ cm}$$ and $$24\text{ cm}$$. Find the area of the triangle in $$\text{cm}^2$$.
 *Một tam giác có độ dài các cạnh là $$16\text{ cm}$$, $$20\text{ cm}$$ và $$24\text{ cm}$$. Tìm diện tích của tam giác đó theo $$\text{cm}^2$$.*
+
+![Hình gợi ý Câu 19](/public/timo/lop-09/figures/de10-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 
 ---
 

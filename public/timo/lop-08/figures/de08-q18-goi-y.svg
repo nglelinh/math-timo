@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 185" width="280" height="185">
+  <rect width="280" height="185" fill="#ffffff" rx="8"/>
+
+  <polygon points="55,135 205,135 225,50 80,40" fill="#eff6ff" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">
+    <text x="140" y="96" fill="#2563eb" font-weight="600">Chu vi P = 24</text>
+    <text x="140" y="165" fill="#dc2626" font-weight="700">S max = ?</text>
+  </g>
+
+</svg>

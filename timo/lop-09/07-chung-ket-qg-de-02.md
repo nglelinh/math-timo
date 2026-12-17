@@ -100,25 +100,40 @@ $$\begin{cases} 6a + b + c + d + e = 16 \\ a + 6b + c + d + e = 18 \\ a + b + 6c
 **Câu 16.** How many diagonals does a convex 16-sided polygon have?
 *Một đa giác lồi 16 cạnh có bao nhiêu đường chéo?*
 
+![Hình gợi ý Câu 16](/public/timo/lop-09/figures/de07-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 ---
 
 **Câu 17.** In $$\triangle ABC$$, $$AB = 24$$, $$BC = 36$$ and $$AC = 18$$, find the value of $$\frac{\sin A}{\sin B}$$.
 *Trong tam giác $$ABC$$ có $$AB = 24$$, $$BC = 36$$ và $$AC = 18$$, tìm giá trị của $$\frac{\sin A}{\sin B}$$.*
+
+![Hình gợi ý Câu 17](/public/timo/lop-09/figures/de07-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 
 ---
 
 **Câu 18.** Find the area enclosed by the $$x$$-axis, $$y$$-axis and the straight line $$5x - 3y + 45 = 0$$.
 *Tìm diện tích hình phẳng bị chặn bởi trục $$Ox$$, trục $$Oy$$ và đường thẳng $$5x - 3y + 45 = 0$$.*
 
+![Hình gợi ý Câu 18](/public/timo/lop-09/figures/de07-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
+
 ---
 
 **Câu 19.** The side lengths of a triangle are 11, 16, 19. Find the area of this triangle.
 *Độ dài ba cạnh của một tam giác là 11, 16, 19. Tìm diện tích của tam giác này.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-09/figures/de07-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 ---
 
 **Câu 20.** Find the shortest distance from the point $$(6, 7)$$ to $$y = \frac{4}{3}x - 5$$.
 *Tìm khoảng cách ngắn nhất từ điểm $$(6, 7)$$ đến đường thẳng $$y = \frac{4}{3}x - 5$$.*
+
+![Hình gợi ý Câu 20](/public/timo/lop-09/figures/de07-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 ---
 

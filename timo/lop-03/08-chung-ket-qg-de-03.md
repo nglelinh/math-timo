@@ -98,14 +98,20 @@ $$12,\ 20,\ 28,\ 36,\ 44,\ \dots$$
 
 *4 hình vuông nhỏ có chu vi bằng nhau là 24 cm ghép thành một hình vuông lớn. Hỏi chu vi của hình vuông lớn là bao nhiêu?*
 
+![Hình gợi ý Câu 17](/public/timo/lop-03/figures/de08-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 **18.** It is known as the lengths of shorter sides for a right-angled triangle are 9cm and 12cm respectively. Find the length of the longest side in centimeter.
 
 *Biết độ dài hai cạnh ngắn hơn của một tam giác vuông lần lượt là 9 cm và 12 cm. Tìm độ dài cạnh dài nhất theo đơn vị xăng-ti-mét.*
 
+![Hình gợi ý Câu 18](/public/timo/lop-03/figures/de08-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 **19.** A prism has 1014 vertices, how many edge(s) does this prism have?
 
 *Một hình lăng trụ có 1014 đỉnh, hỏi hình lăng trụ đó có bao nhiêu cạnh?*
 
+![Hình gợi ý Câu 19](/public/timo/lop-03/figures/de08-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 **20.** How many line segment(s) is / are there in the figure below?
 
 *Có bao nhiêu đoạn thẳng trong hình dưới đây?*

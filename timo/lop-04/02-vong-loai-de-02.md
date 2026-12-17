@@ -127,6 +127,9 @@ permalink: /timo/lop-04/02-vong-loai-de-02/
 18. A rectangle has perimeter 28cm. When its length increases 3cm, the area increases 18$$\text{cm}^2$$. Find the area of the new rectangle in $$\text{cm}^2$$.  
     *Một hình chữ nhật có chu vi 28cm. Khi chiều dài của nó tăng thêm 3cm thì diện tích hình chữ nhật cũng tăng thêm 18$$\text{cm}^2$$. Tính diện tích của hình chữ nhật mới theo $$\text{cm}^2$$.*
 
+    ![Hình gợi ý Câu 18](/public/timo/lop-04/figures/de02-q18-goi-y.svg)
+    *Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
+
     A. 34 &emsp; B. 48 &emsp; C. 66 &emsp; D. 64
 
 19. How many rectangles containing both triangles are there in the figure below?  

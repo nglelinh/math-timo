@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 186" width="280" height="186">
+  <rect width="280" height="186" fill="#ffffff" rx="6"/>
+  <rect x="85" y="28" width="110" height="110" fill="#eff6ff" stroke="#1e293b" stroke-width="2.2"/>
+  <polyline points="85,42 99,42 99,28" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+  <polyline points="195,42 181,42 181,28" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+  <polyline points="195,124 181,124 181,138" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+  <polyline points="85,124 99,124 99,138" fill="none" stroke="#2563eb" stroke-width="1.6"/>
+  <text x="140" y="168" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#dc2626">Tổng 4 góc trong = ?°</text>
+</svg>

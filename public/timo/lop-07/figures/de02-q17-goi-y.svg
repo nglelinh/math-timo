@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 220" width="380" height="220">
+  <rect width="380" height="220" fill="#ffffff" rx="8"/>
+  <text x="90" y="28" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" font-style="normal" fill="#2563eb" text-anchor="middle">8 khối nhỏ (cạnh 4 cm)</text>
+  <polygon points="65,85 110,85 110,130 65,130" fill="#fef3c7" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="65,85 83,70 128,70 110,85" fill="#fde68a" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="110,85 128,70 128,115 110,130" fill="#fcd34d" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="87" y="150" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" font-style="normal" fill="#1e293b" text-anchor="middle">4 cm</text>
+  <text x="165" y="110" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" font-style="normal" fill="#2563eb" text-anchor="middle">→</text>
+  <polygon points="215,75 295,75 295,155 215,155" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="215,75 247,48 327,48 295,75" fill="#dbeafe" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="295,75 327,48 327,128 295,155" fill="#bfdbfe" stroke="#1e293b" stroke-width="2"/>
+  <line x1="255" y1="75" x2="255" y2="155" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="215" y1="115" x2="295" y2="115" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="255" y1="75" x2="287" y2="48" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="231" y1="61.5" x2="311" y2="61.5" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="311" y1="61.5" x2="311" y2="141.5" stroke="#1e293b" stroke-width="1.2"/>
+  <line x1="295" y1="115" x2="327" y2="88" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="190.0" y="195" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" font-style="normal" fill="#dc2626" text-anchor="middle">Diện tích toàn phần giảm đi: ? cm²</text>
+</svg>

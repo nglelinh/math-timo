@@ -98,25 +98,40 @@ $$8, \; 24, \; 48, \; 80, \; 120, \; 168, \; ?, \; \dots$$
 **Câu 16.** How many diagonals does a convex dodecagon (12-sided polygon) have?
 *Một đa giác lồi 12 cạnh có bao nhiêu đường chéo?*
 
+![Hình gợi ý Câu 16](/public/timo/lop-08/figures/de07-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 ---
 
 **Câu 17.** Given that right-angled $$\triangle ABC \sim \triangle DEF$$ and two right-angled sides $$AB = 15$$, $$AC = 36$$. Find $$\frac{DE}{EF}$$.
 *Cho tam giác vuông $$\triangle ABC \sim \triangle DEF$$ và hai cạnh góc vuông $$AB = 15$$, $$AC = 36$$. Tìm $$\frac{DE}{EF}$$.*
+
+![Hình gợi ý Câu 17](/public/timo/lop-08/figures/de07-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
 
 ---
 
 **Câu 18.** If a straight line "$$L$$" passes through $$A(5, -1)$$, and the slope of $$L$$ is 10. Find the $$y$$-intercept of $$L$$.
 *Nếu đường thẳng "$$L$$" đi qua điểm $$A(5, -1)$$ và có hệ số góc bằng 10, tìm tung độ giao điểm của $$L$$ với trục $$Oy$$.*
 
+![Hình gợi ý Câu 18](/public/timo/lop-08/figures/de07-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
+
 ---
 
 **Câu 19.** For three points on a coordinate plane $$A(3, -7)$$, $$B(-8, -1)$$, $$C(9, 4)$$, find the area of the triangle formed by using those three points as vertices.
 *Cho ba điểm trên mặt phẳng tọa độ $$A(3, -7)$$, $$B(-8, -1)$$, $$C(9, 4)$$, tìm diện tích của tam giác có các đỉnh là ba điểm trên.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-08/figures/de07-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 ---
 
 **Câu 20.** An interior angle of an $$n$$-sided regular polygon is $$(12n + 48)^\circ$$. Find the maximum value of $$n$$.
 *Một góc trong của đa giác đều $$n$$ cạnh có số đo là $$(12n + 48)^\circ$$. Tìm giá trị lớn nhất của $$n$$.*
+
+![Hình gợi ý Câu 20](/public/timo/lop-08/figures/de07-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 ---
 

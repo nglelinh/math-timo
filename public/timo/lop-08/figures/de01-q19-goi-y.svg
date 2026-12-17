@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 200" width="280" height="200">
+  <rect width="280" height="200" fill="#ffffff" rx="8"/>
+
+  <polygon points="166.02,37.18 202.82,73.98 202.82,126.02 166.02,162.82 113.98,162.82 77.18,126.02 77.18,73.98 113.98,37.18" fill="#eff6ff" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="162.2" cy="46.4" r="2.2" fill="#2563eb"/>
+  <circle cx="193.6" cy="77.8" r="2.2" fill="#2563eb"/>
+  <circle cx="193.6" cy="122.2" r="2.2" fill="#2563eb"/>
+  <circle cx="162.2" cy="153.6" r="2.2" fill="#2563eb"/>
+  <circle cx="117.8" cy="153.6" r="2.2" fill="#2563eb"/>
+  <circle cx="86.4" cy="122.2" r="2.2" fill="#2563eb"/>
+  <circle cx="86.4" cy="77.8" r="2.2" fill="#2563eb"/>
+  <circle cx="117.8" cy="46.4" r="2.2" fill="#2563eb"/>
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#1e293b" text-anchor="middle">
+    <text x="140" y="96" font-weight="600">Đa giác đều 8 cạnh</text>
+    <text x="140" y="116" fill="#dc2626" font-weight="700">Tổng góc trong = ?</text>
+  </g>
+
+</svg>

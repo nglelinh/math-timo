@@ -152,6 +152,9 @@ $$1,\; 4,\; 7,\; 10,\; 13,\; \dots$$
 **Câu 20.** According to the pattern below, what is the figure in the space (`"__"`) provided?  
 *Theo quy luật dưới đây, hình vẽ nào cần điền vào chỗ trống (`"__"`)?*
 
+![Hình gợi ý Câu 20](/public/timo/lop-01/figures/de10-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
+
 $$\bigcirc \;\square \;\triangle \;\bigcirc \;\bigcirc \;\square \;\triangle \;\bigcirc \;\_\_ \;\square \;\triangle \;\bigcirc \;\bigcirc \;\square \;\triangle \;\dots$$
 
 ---

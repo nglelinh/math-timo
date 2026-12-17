@@ -129,6 +129,9 @@ A. 2 &emsp; B. 5 &emsp; C. 4 &emsp; D. 3
 **Câu 16.** It is known as the lengths of shorter sides for a right-angled triangle are $$8\text{ cm}$$ and $$15\text{ cm}$$ respectively. Find the length of the longest side in $$\text{cm}$$.
 *Biết trong một tam giác vuông, hai cạnh ngắn hơn có độ dài lần lượt $$8\text{ cm}$$ và $$15\text{ cm}$$. Tìm độ dài của cạnh dài nhất theo đơn vị $$\text{cm}$$.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-07/figures/de01-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 A. 16 &emsp; B. 19 &emsp; C. 22 &emsp; D. 17
 
 ---
@@ -154,12 +157,18 @@ A. $$100\text{ cm}^2$$ &emsp; B. $$144\text{ cm}^2$$ &emsp; C. $$90\text{ cm}^2$
 **Câu 19.** The side length of a square is $$7\pi$$ and the perimeter of a square is equal to the circumference of a circle. Find the area of the circle. (Take $$\pi = \dfrac{22}{7}$$)
 *Biết độ dài của một cạnh hình vuông là $$7\pi$$ và chu vi của hình vuông đó bằng với chu vi của một hình tròn. Tìm diện tích của hình tròn đó. (Lấy $$\pi = \dfrac{22}{7}$$)*
 
+![Hình gợi ý Câu 19](/public/timo/lop-07/figures/de01-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 A. $$616\text{ cm}^2$$ &emsp; B. $$2464\text{ cm}^2$$ &emsp; C. $$1232\text{ cm}^2$$ &emsp; D. $$610\text{ cm}^2$$
 
 ---
 
 **Câu 20.** Find the sum of all interior angles in a regular hexagon.
 *Tìm tổng tất cả các góc trong của một hình lục giác đều.*
+
+![Hình gợi ý Câu 20](/public/timo/lop-07/figures/de01-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 A. $$720^\circ$$ &emsp; B. $$540^\circ$$ &emsp; C. $$900^\circ$$ &emsp; D. $$630^\circ$$
 

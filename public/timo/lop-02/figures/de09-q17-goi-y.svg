@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <rect width="360" height="220" fill="#ffffff"/>
+  <style>
+    .lbl { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #1e293b; font-weight: 600; }
+    .lbl-sm { font-family: 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #475569; font-weight: 500; }
+    .lbl-q { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15px; fill: #dc2626; font-weight: 700; }
+    .lbl-blue { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #2563eb; font-weight: 700; }
+    .lbl-green { font-family: 'Segoe UI', Arial, sans-serif; font-size: 14px; fill: #059669; font-weight: 700; }
+  </style>
+
+  <polygon points="238.0,130.0 197.9,150.9 133.1,142.9 133.1,117.1 197.9,109.1" fill="#ecfdf5" fill-opacity="0.6" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="238.0,60.0 197.9,80.9 133.1,72.9 133.1,47.1 197.9,39.1" fill="#eff6ff" fill-opacity="0.8" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="238.0" y1="130.0" x2="238.0" y2="60.0" stroke="#1e293b" stroke-width="2"/>
+  <line x1="197.9" y1="150.9" x2="197.9" y2="80.9" stroke="#1e293b" stroke-width="2"/>
+  <line x1="133.1" y1="142.9" x2="133.1" y2="72.9" stroke="#1e293b" stroke-width="2"/>
+  <line x1="133.1" y1="117.1" x2="133.1" y2="47.1" stroke="#1e293b" stroke-width="2"/>
+  <line x1="197.9" y1="109.1" x2="197.9" y2="39.1" stroke="#1e293b" stroke-width="2"/>
+  <text x="180.0" y="24" text-anchor="middle" class="lbl-blue">Hình lăng trụ có 7 mặt</text>
+  <text x="180.0" y="202" text-anchor="middle" class="lbl-q">Số đỉnh = ?</text>
+</svg>

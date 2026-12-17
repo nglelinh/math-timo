@@ -137,6 +137,9 @@ A. 21 &emsp; B. 14 &emsp; C. 84 &emsp; D. 42
 **Câu 16.** Given a right triangle with perimeter $$40\text{cm}$$ and a hypotenuse of length $$17\text{cm}$$. Find the area of that triangle in $$\text{cm}^2$$.
 *Một tam giác vuông có chu vi $$40\text{cm}$$ và cạnh huyền dài $$17\text{cm}$$. Hỏi diện tích của tam giác đó là bao nhiêu $$\text{cm}^2$$?*
 
+![Hình gợi ý Câu 16](/public/timo/lop-08/figures/de02-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 A. 60 &emsp; B. 120 &emsp; C. 130 &emsp; D. 65
 
 ---
@@ -144,12 +147,18 @@ A. 60 &emsp; B. 120 &emsp; C. 130 &emsp; D. 65
 **Câu 17.** A rectangle has area 240 and integral side lengths. How many different values of perimeter the rectangle can have?
 *Một hình chữ nhật có diện tích là 240 và các cạnh có độ dài là số nguyên. Hỏi chu vi hình chữ nhật đó có thể có bao nhiêu giá trị khác nhau?*
 
+![Hình gợi ý Câu 17](/public/timo/lop-08/figures/de02-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 A. 24 &emsp; B. 12 &emsp; C. 20 &emsp; D. 10
 
 ---
 
 **Câu 18.** How many diagonals are there in a regular 20-sided polygon?
 *Hỏi có bao nhiêu đường chéo trong một đa giác đều 20 cạnh?*
+
+![Hình gợi ý Câu 18](/public/timo/lop-08/figures/de02-q18-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 18 (không có trong đề gốc).*
 
 A. 190 &emsp; B. 180 &emsp; C. 170 &emsp; D. 160
 

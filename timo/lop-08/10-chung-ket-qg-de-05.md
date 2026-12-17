@@ -133,6 +133,9 @@ What is the number written by John?
 **Câu 17.** In a convex polygon with $$n$$ sides, one interior angle is selected. If the sum of the remaining $$n - 1$$ interior angles is $$2016^\circ$$, find the value of $$n$$.
 *Trong một đa giác lồi $$n$$ cạnh, chọn ra một góc trong. Biết tổng của $$n - 1$$ góc trong còn lại là $$2016^\circ$$, tìm giá trị của $$n$$.*
 
+![Hình gợi ý Câu 17](/public/timo/lop-08/figures/de10-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 ---
 
 **Câu 18.** In the figure, $$ABCD$$ is a trapezium. If $$AB \parallel DC$$, $$\angle ADC = \angle AEB = 90^\circ$$ and $$CD = 2AB$$, find the value of $$\frac{AC}{BD}$$.
@@ -144,6 +147,9 @@ What is the number written by John?
 
 **Câu 19.** A triangle has sides with lengths $$13\text{cm}$$, $$14\text{cm}$$ and $$15\text{cm}$$. Find the area of the triangle in unit $$\text{cm}^2$$.
 *Một tam giác có độ dài các cạnh là $$13\text{cm}$$, $$14\text{cm}$$ và $$15\text{cm}$$. Tìm diện tích của tam giác theo đơn vị $$\text{cm}^2$$.*
+
+![Hình gợi ý Câu 19](/public/timo/lop-08/figures/de10-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 
 ---
 

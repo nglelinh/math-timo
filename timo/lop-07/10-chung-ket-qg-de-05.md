@@ -116,6 +116,9 @@ What is the number written by John?
 **Câu 17.** A triangle has sides with lengths $$15\text{ cm}$$, $$20\text{ cm}$$ and $$25\text{ cm}$$. Find the area of the triangle in $$\text{cm}^2$$.
 *Một tam giác có độ dài các cạnh là $$15\text{ cm}$$, $$20\text{ cm}$$ và $$25\text{ cm}$$. Tìm diện tích của tam giác theo $$\text{cm}^2$$.*
 
+![Hình gợi ý Câu 17](/public/timo/lop-07/figures/de10-q17-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
 ---
 
 **Câu 18.** The attached figure shows triangle $$\triangle ABC$$, $$P$$ and $$Q$$ are points on $$AB$$ and $$BC$$ respectively such that $$AP : PB = 1 : 1$$ and $$BQ : QC = 2 : 5$$. If the area of $$\triangle APQ$$ is $$66\text{ cm}^2$$, find the area of $$\triangle ABC$$ in $$\text{cm}^2$$.
@@ -128,10 +131,16 @@ What is the number written by John?
 **Câu 19.** If the sum of all interior angles of an $$n$$-sided polygon is $$1800^\circ$$, find the value of $$n$$.
 *Nếu tổng tất cả các góc trong của một đa giác $$n$$ cạnh là $$1800^\circ$$, tìm giá trị của $$n$$.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-07/figures/de10-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 ---
 
 **Câu 20.** A solid cuboid is formed by merging 1331 cubes with side length $$1\text{ cm}$$. Find the total surface area of the cuboid when the cuboid is arranged in a way that the total surface area is at its minimum.
 *Một hình hộp chữ nhật đặc được tạo thành bằng cách ghép 1331 khối lập phương cạnh $$1\text{ cm}$$. Tìm diện tích toàn phần nhỏ nhất có thể của hình hộp chữ nhật đó.*
+
+![Hình gợi ý Câu 20](/public/timo/lop-07/figures/de10-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 ---
 

@@ -191,6 +191,9 @@ $$\text{____} + 27 = 19 + 48 - 23$$
 **Câu 19.** Daniel draws 6 lines on a sheet of paper. At most how many squares can be formed by Daniel?
 *Daniel vẽ 6 đường thẳng trên một tờ giấy. Hỏi anh ấy có thể tạo ra nhiều nhất bao nhiêu hình vuông?*
 
+![Hình gợi ý Câu 19](/public/timo/lop-02/figures/de01-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 - A. 1
 - B. 4
 - C. 5

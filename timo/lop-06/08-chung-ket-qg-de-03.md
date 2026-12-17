@@ -98,6 +98,9 @@ $$2015, \; 2026, \; 2006, \; 2005, \; 2018, \; 1989, \; 2046, \; 2039$$
 **Câu 16.** It is known as the lengths of shorter sides for a right-angled triangle are 7 cm and 24 cm respectively. Find the length of the longest length.
 *Biết độ dài hai cạnh góc vuông của một tam giác vuông lần lượt là 7 cm và 24 cm. Tìm độ dài cạnh dài nhất của tam giác đó.*
 
+![Hình gợi ý Câu 16](/public/timo/lop-06/figures/de08-q16-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 16 (không có trong đề gốc).*
+
 ---
 
 **Câu 17.** $$P$$ is a point in rectangle $$ABCD$$. Given that area of $$\triangle APD = 92\text{ cm}^2$$, area of $$\triangle BCP$$ equals to $$27\%$$ of rectangle $$ABCD$$. What is the area of rectangle $$ABCD$$ (in $$\text{cm}^2$$)?
@@ -117,10 +120,16 @@ $$2015, \; 2026, \; 2006, \; 2005, \; 2018, \; 1989, \; 2046, \; 2039$$
 **Câu 19.** The area of a rectangle is 576. The value of its length and width are both integers. What is the minimum possible value of its perimeter?
 *Diện tích của một hình chữ nhật là 576. Chiều dài và chiều rộng đều là các số nguyên. Tìm giá trị nhỏ nhất có thể của chu vi hình chữ nhật đó.*
 
+![Hình gợi ý Câu 19](/public/timo/lop-06/figures/de08-q19-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
+
 ---
 
 **Câu 20.** If the side length of a square is $$14\pi$$ and the perimeter of a square is equal to the circumference of a circle, find the radius of the circle.
 *Nếu độ dài cạnh của một hình vuông là $$14\pi$$ và chu vi hình vuông bằng chu vi của một hình tròn, tìm bán kính của hình tròn đó.*
+
+![Hình gợi ý Câu 20](/public/timo/lop-06/figures/de08-q20-goi-y.svg)
+*Hình gợi ý minh họa cho Câu 20 (không có trong đề gốc).*
 
 ---
 

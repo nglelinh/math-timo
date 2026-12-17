@@ -103,6 +103,9 @@ permalink: /timo/lop-04/04-vong-loai-de-04/
 17. The perimeter of a rectangle is 36. If sides of the rectangle are integers, find the minimum value of the area of the rectangle.  
     *Biết chu vi của một hình chữ nhật là 36. Nếu các cạnh của hình chữ nhật là các số nguyên, tìm diện tích nhỏ nhất có thể của hình chữ nhật đó.*
 
+    ![Hình gợi ý Câu 17](/public/timo/lop-04/figures/de04-q17-goi-y.svg)
+    *Hình gợi ý minh họa cho Câu 17 (không có trong đề gốc).*
+
     A. 324 &emsp; B. 35 &emsp; C. 17 &emsp; D. 81
 
 18. The square below is cut into 5 squares and 1 rectangle. If the perimeter of the original square is 120cm, find the area of the rectangle.  
@@ -114,6 +117,9 @@ permalink: /timo/lop-04/04-vong-loai-de-04/
 
 19. The perimeter of a square is 40cm. Now Alice combines 36 such squares to a big square. What is the perimeter of the big square?  
     *Chu vi của một hình vuông là 40cm. Alice ghép 36 hình vuông như vậy thành một hình vuông lớn. Tính chu vi của hình vuông lớn?*
+
+    ![Hình gợi ý Câu 19](/public/timo/lop-04/figures/de04-q19-goi-y.svg)
+    *Hình gợi ý minh họa cho Câu 19 (không có trong đề gốc).*
 
     A. 120cm &emsp; B. 320cm &emsp; C. 1440cm &emsp; D. 240cm
 
