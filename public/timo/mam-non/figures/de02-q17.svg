@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 195" width="340" height="195">
+  <rect width="340" height="195" fill="#ffffff"/>
+  <style>
+    .lbl{font-family:Arial,sans-serif;font-size:14px;fill:#111827;font-weight:600}
+    .sm{font-family:Arial,sans-serif;font-size:12px;fill:#374151}
+    .big{font-family:Arial,sans-serif;font-size:28px;fill:#111827;font-weight:700}
+  </style>
+  <!-- Row 1 -->
+  <circle cx="72" cy="34" r="20" fill="#3B82F6"/>
+  <polygon points="124,18 176,18 164,42 112,42" fill="#3B82F6"/>
+  <polygon points="208,16 232,16 232,34 246,34 220,52 194,34 208,34" fill="#3B82F6"/>
+  <rect x="268" y="28" width="28" height="28" fill="#3B82F6"/>
+  <!-- Row 2 -->
+  <polygon points="34,54 34,94 78,94" fill="#3B82F6"/>
+  <polygon points="124,52 156,52 168,100 112,100" fill="#3B82F6"/>
+  <rect x="202" y="64" width="34" height="44" rx="8" fill="#3B82F6"/>
+  <polygon points="282,70 258,112 306,112" fill="#3B82F6"/>
+  <!-- Row 3 -->
+  <polygon points="88,102 98,110 94,122 82,122 78,110" fill="#3B82F6"/>
+  <rect x="54" y="132" width="54" height="32" fill="#3B82F6"/>
+  <path d="M 164 146 L 164 122 A 24 24 0 1 0 188 146 Z" fill="#3B82F6"/>
+  <polygon points="222,120 238,144 222,168 206,144" fill="#3B82F6"/>
+</svg>

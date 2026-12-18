@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 155" width="560" height="155">
+  <rect width="560" height="155" fill="#ffffff" rx="8"/>
+  <g transform="translate(20,16)">
+    <rect x="0" y="0" width="115" height="122" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+    <path d="M10,58 A44,44 0 0,1 54,14 L54,58 Z" fill="#93c5fd" stroke="#1e293b" stroke-width="2"/>
+    <path d="M61,14 A44,44 0 0,1 105,58 L61,58 Z" fill="#93c5fd" stroke="#1e293b" stroke-width="2"/>
+    <rect x="10" y="65" width="44" height="47" fill="#93c5fd" stroke="#1e293b" stroke-width="2"/>
+    <rect x="61" y="65" width="44" height="47" fill="#93c5fd" stroke="#1e293b" stroke-width="2"/>
+    <text x="35" y="47" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1e293b">7</text>
+    <text x="80" y="47" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1e293b">4</text>
+    <text x="32" y="96" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1e293b">10</text>
+    <text x="83" y="96" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1e293b">15</text>
+  </g>
+  <g transform="translate(155,16)">
+    <rect x="0" y="0" width="115" height="122" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+    <path d="M10,58 A44,44 0 0,1 54,14 L54,58 Z" fill="#fde68a" stroke="#1e293b" stroke-width="2"/>
+    <path d="M61,14 A44,44 0 0,1 105,58 L61,58 Z" fill="#fde68a" stroke="#1e293b" stroke-width="2"/>
+    <rect x="10" y="65" width="44" height="47" fill="#fde68a" stroke="#1e293b" stroke-width="2"/>
+    <rect x="61" y="65" width="44" height="47" fill="#fde68a" stroke="#1e293b" stroke-width="2"/>
+    <text x="35" y="47" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1e293b">6</text>
+    <text x="80" y="47" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1e293b">9</text>
+    <text x="32" y="96" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1e293b">11</text>
+    <text x="83" y="96" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1e293b">13</text>
+  </g>
+  <g transform="translate(290,16)">
+    <rect x="0" y="0" width="115" height="122" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+    <path d="M10,58 A44,44 0 0,1 54,14 L54,58 Z" fill="#86efac" stroke="#1e293b" stroke-width="2"/>
+    <path d="M61,14 A44,44 0 0,1 105,58 L61,58 Z" fill="#86efac" stroke="#1e293b" stroke-width="2"/>
+    <rect x="10" y="65" width="44" height="47" fill="#86efac" stroke="#1e293b" stroke-width="2"/>
+    <rect x="61" y="65" width="44" height="47" fill="#86efac" stroke="#1e293b" stroke-width="2"/>
+    <text x="35" y="47" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1e293b">8</text>
+    <text x="80" y="47" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1e293b">18</text>
+    <text x="32" y="96" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1e293b">12</text>
+    <text x="83" y="96" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1e293b">2</text>
+  </g>
+  <g transform="translate(425,16)">
+    <rect x="0" y="0" width="115" height="122" fill="#e2e8f0" stroke="#334155" stroke-width="2"/>
+    <path d="M10,58 A44,44 0 0,1 54,14 L54,58 Z" fill="#fdba74" stroke="#1e293b" stroke-width="2"/>
+    <path d="M61,14 A44,44 0 0,1 105,58 L61,58 Z" fill="#fdba74" stroke="#1e293b" stroke-width="2"/>
+    <rect x="10" y="65" width="44" height="47" fill="#fdba74" stroke="#1e293b" stroke-width="2"/>
+    <rect x="61" y="65" width="44" height="47" fill="#fdba74" stroke="#1e293b" stroke-width="2"/>
+    <text x="35" y="47" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1e293b">19</text>
+    <text x="80" y="47" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1e293b">20</text>
+    <text x="32" y="96" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1e293b">10</text>
+    <text x="83" y="96" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="bold" fill="#1e293b">11</text>
+  </g>
+</svg>

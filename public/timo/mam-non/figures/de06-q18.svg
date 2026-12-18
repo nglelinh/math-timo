@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 170" width="340" height="170">
+  <rect width="340" height="170" fill="#ffffff"/>
+  <style>
+    .lbl{font-family:Arial,sans-serif;font-size:14px;fill:#111827;font-weight:600}
+    .sm{font-family:Arial,sans-serif;font-size:12px;fill:#374151}
+    .big{font-family:Arial,sans-serif;font-size:20px;fill:#111827;font-weight:700}
+  </style>
+  <!-- 1. Tilted rectangle top-left -->
+  <rect x="44" y="18" width="28" height="72" transform="rotate(-38 58 54)" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <!-- 2. Tilted rectangle mid -->
+  <rect x="116" y="48" width="32" height="44" transform="rotate(-32 132 70)" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <!-- 3. Small square inside curved shape -->
+  <path d="M 150 90 L 198 90 Q 170 130 140 120 Q 126 105 150 90 Z" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <rect x="150" y="96" width="18" height="18" transform="rotate(-14 159 105)" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <!-- 4. Thin bottom rectangle -->
+  <rect x="96" y="142" width="76" height="14" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <!-- Non-rectangles -->
+  <polygon points="122,22 204,22 240,34 122,34" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <polygon points="24,80 42,72 56,112 96,94 104,112 46,138" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <polygon points="196,46 226,88 214,108 184,64" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <polygon points="262,24 290,56 280,104 244,104 234,56" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <circle cx="262" cy="70" r="12" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <polygon points="216,128 242,124 252,132 270,130 294,148 258,140 248,142" fill="none" stroke="#111827" stroke-width="1.3"/>
+</svg>

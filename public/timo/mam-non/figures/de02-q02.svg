@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 82" width="400" height="82">
+  <rect width="400" height="82" fill="#ffffff"/>
+  <style>
+    .lbl{font-family:Arial,sans-serif;font-size:14px;fill:#111827;font-weight:600}
+    .sm{font-family:Arial,sans-serif;font-size:12px;fill:#374151}
+    .big{font-family:Arial,sans-serif;font-size:28px;fill:#111827;font-weight:700}
+  </style>
+  <rect x="22" y="18" width="38" height="46" rx="8" fill="#16A34A" fill-opacity="0.15" stroke="#16A34A" stroke-width="2"/>
+  <text x="41" y="52" text-anchor="middle" font-family="Arial" font-size="32" font-weight="800" fill="#16A34A">A</text>
+  <rect x="74" y="18" width="38" height="46" rx="8" fill="#B45309" fill-opacity="0.15" stroke="#B45309" stroke-width="2"/>
+  <text x="93" y="52" text-anchor="middle" font-family="Arial" font-size="32" font-weight="800" fill="#B45309">B</text>
+  <rect x="126" y="18" width="38" height="46" rx="8" fill="#EA580C" fill-opacity="0.15" stroke="#EA580C" stroke-width="2"/>
+  <text x="145" y="52" text-anchor="middle" font-family="Arial" font-size="32" font-weight="800" fill="#EA580C">C</text>
+  <rect x="178" y="18" width="38" height="46" rx="8" fill="#6B7280" fill-opacity="0.15" stroke="#6B7280" stroke-width="2"/>
+  <text x="197" y="52" text-anchor="middle" font-family="Arial" font-size="32" font-weight="800" fill="#6B7280">D</text>
+  <rect x="230" y="18" width="38" height="46" rx="8" fill="#9CA3AF" fill-opacity="0.15" stroke="#9CA3AF" stroke-width="2"/>
+  <text x="249" y="52" text-anchor="middle" font-family="Arial" font-size="32" font-weight="800" fill="#9CA3AF">E</text>
+  <rect x="282" y="18" width="38" height="46" rx="8" fill="#EC4899" fill-opacity="0.15" stroke="#EC4899" stroke-width="2"/>
+  <text x="301" y="52" text-anchor="middle" font-family="Arial" font-size="32" font-weight="800" fill="#EC4899">F</text>
+  <rect x="334" y="18" width="38" height="46" rx="8" fill="#DC2626" fill-opacity="0.15" stroke="#DC2626" stroke-width="2"/>
+  <text x="353" y="52" text-anchor="middle" font-family="Arial" font-size="32" font-weight="800" fill="#DC2626">?</text>
+
+</svg>
