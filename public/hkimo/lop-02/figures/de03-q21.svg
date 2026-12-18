@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 165" width="420" height="165" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="420" height="165" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <polygon points="37,68 73,68 73,52 37,52" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <polygon points="37,52 73,52 61,38 43,44" fill="#fbcfe8" stroke="#9d174d" stroke-width="1.5"/>
+  <circle cx="55" cy="42" r="4" fill="#ef4444"/>
+  <polygon points="99,68 135,68 135,52 99,52" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <polygon points="99,52 135,52 123,38 105,44" fill="#fbcfe8" stroke="#9d174d" stroke-width="1.5"/>
+  <circle cx="117" cy="42" r="4" fill="#ef4444"/>
+  <polygon points="161,68 197,68 197,52 161,52" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <polygon points="161,52 197,52 185,38 167,44" fill="#fbcfe8" stroke="#9d174d" stroke-width="1.5"/>
+  <circle cx="179" cy="42" r="4" fill="#ef4444"/>
+  <polygon points="223,68 259,68 259,52 223,52" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <polygon points="223,52 259,52 247,38 229,44" fill="#fbcfe8" stroke="#9d174d" stroke-width="1.5"/>
+  <circle cx="241" cy="42" r="4" fill="#ef4444"/>
+  <polygon points="285,68 321,68 321,52 285,52" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <polygon points="285,52 321,52 309,38 291,44" fill="#fbcfe8" stroke="#9d174d" stroke-width="1.5"/>
+  <circle cx="303" cy="42" r="4" fill="#ef4444"/>
+  <polygon points="347,68 383,68 383,52 347,52" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <polygon points="347,52 383,52 371,38 353,44" fill="#fbcfe8" stroke="#9d174d" stroke-width="1.5"/>
+  <circle cx="365" cy="42" r="4" fill="#ef4444"/>
+  <polygon points="37,134 73,134 73,118 37,118" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <polygon points="37,118 73,118 61,104 43,110" fill="#fbcfe8" stroke="#9d174d" stroke-width="1.5"/>
+  <circle cx="55" cy="108" r="4" fill="#ef4444"/>
+  <polygon points="99,134 135,134 135,118 99,118" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <polygon points="99,118 135,118 123,104 105,110" fill="#fbcfe8" stroke="#9d174d" stroke-width="1.5"/>
+  <circle cx="117" cy="108" r="4" fill="#ef4444"/>
+  <polygon points="161,134 197,134 197,118 161,118" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <polygon points="161,118 197,118 185,104 167,110" fill="#fbcfe8" stroke="#9d174d" stroke-width="1.5"/>
+  <circle cx="179" cy="108" r="4" fill="#ef4444"/>
+  <polygon points="223,134 259,134 259,118 223,118" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <polygon points="223,118 259,118 247,104 229,110" fill="#fbcfe8" stroke="#9d174d" stroke-width="1.5"/>
+  <circle cx="241" cy="108" r="4" fill="#ef4444"/>
+  <polygon points="285,134 321,134 321,118 285,118" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <polygon points="285,118 321,118 309,104 291,110" fill="#fbcfe8" stroke="#9d174d" stroke-width="1.5"/>
+  <circle cx="303" cy="108" r="4" fill="#ef4444"/>
+  <polygon points="347,134 383,134 383,118 347,118" fill="#fde68a" stroke="#92400e" stroke-width="1.6"/>
+  <polygon points="347,118 383,118 371,104 353,110" fill="#fbcfe8" stroke="#9d174d" stroke-width="1.5"/>
+  <circle cx="365" cy="108" r="4" fill="#ef4444"/>
+
+</svg>

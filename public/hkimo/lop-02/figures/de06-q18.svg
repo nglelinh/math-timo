@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210" width="320" height="210" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="320" height="210" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="40" y1="45" x2="280" y2="45" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="40" y1="165" x2="280" y2="165" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="40" y1="45" x2="280" y2="165" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="280" y1="45" x2="40" y2="165" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="40" cy="45" r="4.2" fill="#0f172a"/>
+  <circle cx="120" cy="45" r="4.2" fill="#0f172a"/>
+  <circle cx="200" cy="45" r="4.2" fill="#0f172a"/>
+  <circle cx="280" cy="45" r="4.2" fill="#0f172a"/>
+  <circle cx="40" cy="165" r="4.2" fill="#0f172a"/>
+  <circle cx="120" cy="165" r="4.2" fill="#0f172a"/>
+  <circle cx="200" cy="165" r="4.2" fill="#0f172a"/>
+  <circle cx="280" cy="165" r="4.2" fill="#0f172a"/>
+  <circle cx="120" cy="85" r="4.2" fill="#0f172a"/>
+  <circle cx="200" cy="125" r="4.2" fill="#0f172a"/>
+  <circle cx="200" cy="85" r="4.2" fill="#0f172a"/>
+  <circle cx="120" cy="125" r="4.2" fill="#0f172a"/>
+
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 435 180" width="435" height="180" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="435" height="180" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <ellipse cx="52" cy="42" rx="15" ry="9" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+  <polygon points="66,42 75,35 75,49" fill="#0284c7"/>
+  <circle cx="45" cy="40" r="2" fill="#0f172a"/>
+  <ellipse cx="114" cy="42" rx="15" ry="9" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+  <polygon points="128,42 137,35 137,49" fill="#0284c7"/>
+  <circle cx="107" cy="40" r="2" fill="#0f172a"/>
+  <ellipse cx="176" cy="42" rx="15" ry="9" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+  <polygon points="190,42 199,35 199,49" fill="#0284c7"/>
+  <circle cx="169" cy="40" r="2" fill="#0f172a"/>
+  <ellipse cx="238" cy="42" rx="15" ry="9" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+  <polygon points="252,42 261,35 261,49" fill="#0284c7"/>
+  <circle cx="231" cy="40" r="2" fill="#0f172a"/>
+  <ellipse cx="300" cy="42" rx="15" ry="9" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+  <polygon points="314,42 323,35 323,49" fill="#0284c7"/>
+  <circle cx="293" cy="40" r="2" fill="#0f172a"/>
+  <ellipse cx="362" cy="42" rx="15" ry="9" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+  <polygon points="376,42 385,35 385,49" fill="#0284c7"/>
+  <circle cx="355" cy="40" r="2" fill="#0f172a"/>
+  <ellipse cx="82" cy="92" rx="15" ry="9" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+  <polygon points="96,92 105,85 105,99" fill="#0284c7"/>
+  <circle cx="75" cy="90" r="2" fill="#0f172a"/>
+  <ellipse cx="144" cy="92" rx="15" ry="9" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+  <polygon points="158,92 167,85 167,99" fill="#0284c7"/>
+  <circle cx="137" cy="90" r="2" fill="#0f172a"/>
+  <ellipse cx="206" cy="92" rx="15" ry="9" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+  <polygon points="220,92 229,85 229,99" fill="#0284c7"/>
+  <circle cx="199" cy="90" r="2" fill="#0f172a"/>
+  <ellipse cx="268" cy="92" rx="15" ry="9" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+  <polygon points="282,92 291,85 291,99" fill="#0284c7"/>
+  <circle cx="261" cy="90" r="2" fill="#0f172a"/>
+  <ellipse cx="330" cy="92" rx="15" ry="9" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+  <polygon points="344,92 353,85 353,99" fill="#0284c7"/>
+  <circle cx="323" cy="90" r="2" fill="#0f172a"/>
+  <ellipse cx="142" cy="142" rx="15" ry="9" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+  <polygon points="156,142 165,135 165,149" fill="#0284c7"/>
+  <circle cx="135" cy="140" r="2" fill="#0f172a"/>
+  <ellipse cx="204" cy="142" rx="15" ry="9" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+  <polygon points="218,142 227,135 227,149" fill="#0284c7"/>
+  <circle cx="197" cy="140" r="2" fill="#0f172a"/>
+  <ellipse cx="266" cy="142" rx="15" ry="9" fill="#38bdf8" stroke="#0369a1" stroke-width="1.5"/>
+  <polygon points="280,142 289,135 289,149" fill="#0284c7"/>
+  <circle cx="259" cy="140" r="2" fill="#0f172a"/>
+
+</svg>

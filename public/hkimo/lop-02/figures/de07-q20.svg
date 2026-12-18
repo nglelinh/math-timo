@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 175" width="390" height="175" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="390" height="175" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <polygon points="75.0,36.0 114.8,59.0 114.8,105.0 75.0,128.0 35.2,105.0 35.2,59.0" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="75" y="90" text-anchor="middle" font-size="22" font-weight="700" fill="#1e293b">1</text>
+  <text x="75" y="154" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">Edge: 6</text>
+  <polygon points="195.0,36.0 231.0,53.3 239.8,92.2 215.0,123.4 175.0,123.4 150.2,92.2 159.0,53.3" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="195" y="90" text-anchor="middle" font-size="22" font-weight="700" fill="#1e293b">2</text>
+  <text x="195" y="154" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">Edge: 7</text>
+  <polygon points="315.0,36.0 347.5,49.5 361.0,82.0 347.5,114.5 315.0,128.0 282.5,114.5 269.0,82.0 282.5,49.5" fill="#eff6ff" stroke="#1e3a8a" stroke-width="2.2" stroke-linejoin="round"/>
+  <text x="315" y="90" text-anchor="middle" font-size="22" font-weight="700" fill="#1e293b">3</text>
+  <text x="315" y="154" text-anchor="middle" font-size="13" font-weight="600" fill="#475569">Edge: 8</text>
+
+</svg>
