@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 465 122" width="465" height="122">
+  <rect width="465" height="122" fill="#ffffff" rx="8"/>
+<line x1="45" y1="84" x2="185" y2="62" stroke="#1e293b" stroke-width="3"/>
+<polygon points="115,73 102,104 128,104" fill="#1e293b"/>
+<rect x="85" y="102" width="60" height="8" rx="3" fill="#1e293b"/>
+<path d="M22,72 Q45,88 68,72 Z" fill="#1e293b"/>
+<path d="M162,50 Q185,66 208,50 Z" fill="#1e293b"/>
+<path d="M39,40 L51,40 L48,46 L42,46 Z" fill="#92400e" stroke="#1e293b" stroke-width="1.2"/><ellipse cx="45" cy="58" rx="13" ry="14" fill="#92400e" stroke="#1e293b" stroke-width="1.4"/><text x="45" y="63" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">A</text>
+<path d="M179,18 L191,18 L188,24 L182,24 Z" fill="#60a5fa" stroke="#1e293b" stroke-width="1.2"/><ellipse cx="185" cy="36" rx="13" ry="14" fill="#60a5fa" stroke="#1e293b" stroke-width="1.4"/><text x="185" y="41" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">C</text>
+<line x1="275" y1="84" x2="415" y2="62" stroke="#1e293b" stroke-width="3"/>
+<polygon points="345,73 332,104 358,104" fill="#1e293b"/>
+<rect x="315" y="102" width="60" height="8" rx="3" fill="#1e293b"/>
+<path d="M252,72 Q275,88 298,72 Z" fill="#1e293b"/>
+<path d="M385,50 Q415,66 445,50 Z" fill="#1e293b"/>
+<path d="M269,40 L281,40 L278,46 L272,46 Z" fill="#ea580c" stroke="#1e293b" stroke-width="1.2"/><ellipse cx="275" cy="58" rx="13" ry="14" fill="#ea580c" stroke="#1e293b" stroke-width="1.4"/><text x="275" y="63" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">B</text>
+<path d="M395,18 L407,18 L404,24 L398,24 Z" fill="#92400e" stroke="#1e293b" stroke-width="1.2"/><ellipse cx="401" cy="36" rx="13" ry="14" fill="#92400e" stroke="#1e293b" stroke-width="1.4"/><text x="401" y="41" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">A</text>
+<path d="M423,18 L435,18 L432,24 L426,24 Z" fill="#60a5fa" stroke="#1e293b" stroke-width="1.2"/><ellipse cx="429" cy="36" rx="13" ry="14" fill="#60a5fa" stroke="#1e293b" stroke-width="1.4"/><text x="429" y="41" font-family="sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">C</text>
+</svg>

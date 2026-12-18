@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" width="320" height="260" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="320" height="260" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Party hat (1) -->
+  <polygon points="160,22 135,66 185,66" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <!-- Head -->
+  <circle cx="160" cy="96" r="30" fill="#fff7ed" stroke="#334155" stroke-width="2"/>
+  <circle cx="149" cy="88" r="3" fill="#1e293b"/>
+  <circle cx="171" cy="88" r="3" fill="#1e293b"/>
+  <!-- Nose (2) & Mouth (3) -->
+  <polygon points="160,92 154,102 166,102" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.6"/>
+  <polygon points="148,108 172,108 160,118" fill="#fca5a5" stroke="#b91c1c" stroke-width="1.6"/>
+  <!-- Torso & arms -->
+  <rect x="132" y="126" width="56" height="58" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="132" y1="142" x2="96" y2="162" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <line x1="188" y1="142" x2="224" y2="162" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <!-- Thighs (4, 5) -->
+  <polygon points="134,184 156,184 145,222" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+  <polygon points="164,184 186,184 175,222" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+  <!-- Shoes (6, 7) -->
+  <polygon points="145,222 118,238 152,238" fill="#e9d5ff" stroke="#7e22ce" stroke-width="2"/>
+  <polygon points="175,222 168,238 202,238" fill="#e9d5ff" stroke="#7e22ce" stroke-width="2"/>
+
+</svg>

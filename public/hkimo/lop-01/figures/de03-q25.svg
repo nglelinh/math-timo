@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 120" width="430" height="120">
+  <rect width="430" height="120" fill="#ffffff" rx="8"/>
+<circle cx="68" cy="60" r="46" fill="#fff" stroke="#7c3aed" stroke-width="3"/>
+<text x="85.0" y="34.1" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">1</text>
+<text x="97.4" y="46.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">2</text>
+<text x="102.0" y="63.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">3</text>
+<text x="97.4" y="80.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">4</text>
+<text x="85.0" y="92.9" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">5</text>
+<text x="68.0" y="97.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">6</text>
+<text x="51.0" y="92.9" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">7</text>
+<text x="38.6" y="80.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">8</text>
+<text x="34.0" y="63.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">9</text>
+<text x="38.6" y="46.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">10</text>
+<text x="51.0" y="34.1" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">11</text>
+<text x="68.0" y="29.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">12</text>
+<line x1="68" y1="60" x2="68" y2="30" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="68" y1="60" x2="47.2" y2="72.0" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
+<circle cx="68" cy="60" r="3" fill="#1e293b"/>
+<circle cx="178" cy="60" r="46" fill="#fff" stroke="#7c3aed" stroke-width="3"/>
+<text x="195.0" y="34.1" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">1</text>
+<text x="207.4" y="46.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">2</text>
+<text x="212.0" y="63.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">3</text>
+<text x="207.4" y="80.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">4</text>
+<text x="195.0" y="92.9" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">5</text>
+<text x="178.0" y="97.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">6</text>
+<text x="161.0" y="92.9" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">7</text>
+<text x="148.6" y="80.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">8</text>
+<text x="144.0" y="63.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">9</text>
+<text x="148.6" y="46.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">10</text>
+<text x="161.0" y="34.1" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">11</text>
+<text x="178.0" y="29.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">12</text>
+<line x1="178" y1="60" x2="178" y2="30" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="178" y1="60" x2="154.0" y2="60.0" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
+<circle cx="178" cy="60" r="3" fill="#1e293b"/>
+<circle cx="288" cy="60" r="46" fill="#fff" stroke="#7c3aed" stroke-width="3"/>
+<text x="305.0" y="34.1" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">1</text>
+<text x="317.4" y="46.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">2</text>
+<text x="322.0" y="63.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">3</text>
+<text x="317.4" y="80.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">4</text>
+<text x="305.0" y="92.9" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">5</text>
+<text x="288.0" y="97.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">6</text>
+<text x="271.0" y="92.9" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">7</text>
+<text x="258.6" y="80.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">8</text>
+<text x="254.0" y="63.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">9</text>
+<text x="258.6" y="46.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">10</text>
+<text x="271.0" y="34.1" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">11</text>
+<text x="288.0" y="29.5" font-family="sans-serif" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e293b">12</text>
+<line x1="288" y1="60" x2="288" y2="30" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="288" y1="60" x2="267.2" y2="48.0" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
+<circle cx="288" cy="60" r="3" fill="#1e293b"/>
+<text x="382" y="74" font-family="sans-serif" font-size="44" font-weight="bold" text-anchor="middle" fill="#1e293b">?</text>
+</svg>

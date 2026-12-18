@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 126" width="240" height="126">
+  <rect width="240" height="126" fill="#ffffff" rx="8"/>
+<polygon points="88,45 25,95 88,95" fill="#ef4444" stroke="#1e293b" stroke-width="1.8"/>
+<polygon points="152,45 215,95 152,95" fill="#ef4444" stroke="#1e293b" stroke-width="1.8"/>
+<polygon points="94,36 104,18 114,36" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.8"/>
+<polygon points="126,36 136,18 146,36" fill="#cbd5e1" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="88" y="36" width="64" height="62" fill="#3b82f6" stroke="#1e293b" stroke-width="1.8"/>
+<circle cx="106" cy="56" r="10" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="106" cy="56" r="4.5" fill="#1e293b"/>
+<circle cx="134" cy="56" r="10" fill="#ffffff" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="134" cy="56" r="4.5" fill="#1e293b"/>
+<polygon points="120,66 112,80 128,80" fill="#86efac" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="92" y="98" width="22" height="14" fill="#facc15" stroke="#1e293b" stroke-width="1.6"/>
+<rect x="126" y="98" width="22" height="14" fill="#facc15" stroke="#1e293b" stroke-width="1.6"/>
+</svg>
