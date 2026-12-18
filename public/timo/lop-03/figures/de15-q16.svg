@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 198" width="260" height="198">
+<rect width="260" height="198" fill="#ffffff"/>
+<rect x="25" y="15" width="210" height="168" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<line x1="67" y1="15" x2="67" y2="183" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="109" y1="15" x2="109" y2="183" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="151" y1="15" x2="151" y2="183" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="193" y1="15" x2="193" y2="183" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="25" y1="57" x2="235" y2="57" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="25" y1="99" x2="235" y2="99" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="25" y1="141" x2="235" y2="141" stroke="#0f172a" stroke-width="1.6"/>
+<circle cx="214.0" cy="162.0" r="13" fill="#4ade80" stroke="#14532d" stroke-width="1.5"/>
+<path d="M207.0,158.0 Q214.0,151.0 221.0,158.0 Q224.0,167.0 214.0,171.0 Q204.0,167.0 207.0,158.0 Z" fill="#86efac" stroke="#166534" stroke-width="1.2"/>
+<path d="M214.0,155.0 Q210.0,162.0 214.0,168.0" fill="none" stroke="#166534" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 165" width="340" height="165">
+  <rect width="340" height="165" fill="#ffffff" rx="6"/>
+  <rect x="40" y="25" width="140" height="80" fill="#dbeafe" stroke="#1e293b" stroke-width="2"/>
+  <rect x="40" y="105" width="140" height="30" fill="#fef3c7" stroke="#b45309" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <text x="110" y="70" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="600" fill="#1e293b">Hình chữ nhật (Chu vi 44 cm)</text>
+  <text x="110" y="124" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="600" fill="#b45309">+ 10 cm → thành hình vuông</text>
+  <text x="260" y="75" text-anchor="middle" font-family="sans-serif" font-size="12.5" fill="#334155">Nửa chu vi = 22 cm</text>
+  <text x="260" y="98" text-anchor="middle" font-family="sans-serif" font-size="12.5" font-weight="700" fill="#dc2626">Chiều rộng = ?</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 140" width="420" height="140">
+<rect width="420" height="140" fill="#ffffff"/>
+<style>.fn{font-family:Segoe UI,Arial,sans-serif;font-size:15px;font-weight:700;font-style:italic;fill:#1e293b;text-anchor:middle;}</style>
+<line x1="32" y1="16" x2="22" y2="62" stroke="#1e293b" stroke-width="1.6"/><path d="M32,16 Q46,12 56,16 Q66,20 78,16 L72,40 Q62,44 52,40 Q42,36 27,40 Z" fill="#fef08a" stroke="#1e293b" stroke-width="1.4"/><text x="52" y="34" class="fn">74</text>
+<line x1="110" y1="16" x2="100" y2="62" stroke="#1e293b" stroke-width="1.6"/><path d="M110,16 Q124,12 134,16 Q144,20 156,16 L150,40 Q140,44 130,40 Q120,36 105,40 Z" fill="#fef08a" stroke="#1e293b" stroke-width="1.4"/><text x="130" y="34" class="fn">33</text>
+<line x1="188" y1="16" x2="178" y2="62" stroke="#1e293b" stroke-width="1.6"/><path d="M188,16 Q202,12 212,16 Q222,20 234,16 L228,40 Q218,44 208,40 Q198,36 183,40 Z" fill="#fef08a" stroke="#1e293b" stroke-width="1.4"/><text x="208" y="34" class="fn">29</text>
+<line x1="266" y1="16" x2="256" y2="62" stroke="#1e293b" stroke-width="1.6"/><path d="M266,16 Q280,12 290,16 Q300,20 312,16 L306,40 Q296,44 286,40 Q276,36 261,40 Z" fill="#fef08a" stroke="#1e293b" stroke-width="1.4"/><text x="286" y="34" class="fn">18</text>
+<line x1="344" y1="16" x2="334" y2="62" stroke="#1e293b" stroke-width="1.6"/><path d="M344,16 Q358,12 368,16 Q378,20 390,16 L384,40 Q374,44 364,40 Q354,36 339,40 Z" fill="#fef08a" stroke="#1e293b" stroke-width="1.4"/><text x="364" y="34" class="fn">52</text>
+<line x1="70" y1="76" x2="60" y2="122" stroke="#1e293b" stroke-width="1.6"/><path d="M70,76 Q84,72 94,76 Q104,80 116,76 L110,100 Q100,104 90,100 Q80,96 65,100 Z" fill="#fef08a" stroke="#1e293b" stroke-width="1.4"/><text x="90" y="94" class="fn">36</text>
+<line x1="148" y1="76" x2="138" y2="122" stroke="#1e293b" stroke-width="1.6"/><path d="M148,76 Q162,72 172,76 Q182,80 194,76 L188,100 Q178,104 168,100 Q158,96 143,100 Z" fill="#fef08a" stroke="#1e293b" stroke-width="1.4"/><text x="168" y="94" class="fn">8</text>
+<line x1="226" y1="76" x2="216" y2="122" stroke="#1e293b" stroke-width="1.6"/><path d="M226,76 Q240,72 250,76 Q260,80 272,76 L266,100 Q256,104 246,100 Q236,96 221,100 Z" fill="#fef08a" stroke="#1e293b" stroke-width="1.4"/><text x="246" y="94" class="fn">50</text>
+<line x1="304" y1="76" x2="294" y2="122" stroke="#1e293b" stroke-width="1.6"/><path d="M304,76 Q318,72 328,76 Q338,80 350,76 L344,100 Q334,104 324,100 Q314,96 299,100 Z" fill="#fef08a" stroke="#1e293b" stroke-width="1.4"/><text x="324" y="94" class="fn">42</text>
+</svg>

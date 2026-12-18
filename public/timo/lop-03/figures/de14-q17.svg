@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 198" width="260" height="198">
+<rect width="260" height="198" fill="#ffffff"/>
+<rect x="25" y="15" width="210" height="168" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+<line x1="67" y1="15" x2="67" y2="183" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="109" y1="15" x2="109" y2="183" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="151" y1="15" x2="151" y2="183" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="193" y1="15" x2="193" y2="183" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="25" y1="57" x2="235" y2="57" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="25" y1="99" x2="235" y2="99" stroke="#0f172a" stroke-width="1.6"/>
+<line x1="25" y1="141" x2="235" y2="141" stroke="#0f172a" stroke-width="1.6"/>
+<circle cx="46.0" cy="120.0" r="13" fill="#4ade80" stroke="#14532d" stroke-width="1.5"/>
+<path d="M39.0,116.0 Q46.0,109.0 53.0,116.0 Q56.0,125.0 46.0,129.0 Q36.0,125.0 39.0,116.0 Z" fill="#86efac" stroke="#166534" stroke-width="1.2"/>
+<path d="M46.0,113.0 Q42.0,120.0 46.0,126.0" fill="none" stroke="#166534" stroke-width="1.2"/>
+</svg>
