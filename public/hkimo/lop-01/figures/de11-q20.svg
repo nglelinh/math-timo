@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 230" width="375" height="230" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="375" height="230" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- Body & wings -->
+  <line x1="55" y1="115" x2="135" y2="75" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="55" y1="115" x2="135" y2="155" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="135" y1="75" x2="135" y2="155" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="315" y1="75" x2="315" y2="155" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="135" y1="75" x2="315" y2="75" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="135" y1="155" x2="315" y2="155" stroke="#1e293b" stroke-width="2.2"/>
+  <!-- Top wing (3 collinear dots) -->
+  <line x1="225" y1="75" x2="315" y2="30" stroke="#1e293b" stroke-width="2.2"/>
+  <!-- Bottom wing (3 collinear dots) -->
+  <line x1="225" y1="155" x2="315" y2="200" stroke="#1e293b" stroke-width="2.2"/>
+  <!-- Porthole circles -->
+  <circle cx="190" cy="115" r="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <circle cx="255" cy="115" r="14" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+  <circle cx="55" cy="115" r="4.5" fill="#0f172a"/>
+  <circle cx="135" cy="75" r="4.5" fill="#0f172a"/>
+  <circle cx="135" cy="155" r="4.5" fill="#0f172a"/>
+  <circle cx="225" cy="75" r="4.5" fill="#0f172a"/>
+  <circle cx="225" cy="155" r="4.5" fill="#0f172a"/>
+  <circle cx="315" cy="75" r="4.5" fill="#0f172a"/>
+  <circle cx="315" cy="155" r="4.5" fill="#0f172a"/>
+  <circle cx="270" cy="52.5" r="4.5" fill="#0f172a"/>
+  <circle cx="315" cy="30" r="4.5" fill="#0f172a"/>
+  <circle cx="270" cy="177.5" r="4.5" fill="#0f172a"/>
+  <circle cx="315" cy="200" r="4.5" fill="#0f172a"/>
+
+</svg>

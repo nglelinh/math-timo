@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 202 166" width="202" height="166">
+  <rect width="202" height="166" fill="#ffffff" rx="8"/>
+<rect x="32" y="14" width="46" height="46" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+<text x="55.0" y="45.0" font-family="serif" font-size="24" font-weight="bold" text-anchor="middle" fill="#1e293b">?</text>
+<rect x="78" y="14" width="46" height="46" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+<text x="101.0" y="45.0" font-family="serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">7</text>
+<rect x="124" y="14" width="46" height="46" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="32" y="60" width="46" height="46" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+<text x="55.0" y="91.0" font-family="serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">9</text>
+<rect x="78" y="60" width="46" height="46" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+<text x="101.0" y="91.0" font-family="serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">5</text>
+<rect x="124" y="60" width="46" height="46" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+<text x="147.0" y="91.0" font-family="serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">1</text>
+<rect x="32" y="106" width="46" height="46" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="78" y="106" width="46" height="46" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+<text x="101.0" y="137.0" font-family="serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#1e293b">3</text>
+<rect x="124" y="106" width="46" height="46" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" width="240" height="150">
+  <rect width="240" height="150" fill="#ffffff" rx="8"/>
+<rect x="85" y="42" width="70" height="62" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="92" y="34" width="6" height="8" fill="#fff" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="86,16 104,16 104,34 86,34" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="86" y1="16" x2="104" y2="34" stroke="#1e293b" stroke-width="1.5"/>
+<rect x="142" y="34" width="6" height="8" fill="#fff" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="136,16 154,16 154,34 136,34" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="154" y1="16" x2="136" y2="34" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="107" cy="65" r="7" fill="#1e293b"/>
+<circle cx="109" cy="63" r="2.2" fill="#fff"/>
+<circle cx="133" cy="65" r="7" fill="#1e293b"/>
+<circle cx="135" cy="63" r="2.2" fill="#fff"/>
+<polyline points="102,82 110,88 130,88 138,82" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="85,88 52,92 85,95" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="85,95 52,102 85,103" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="155,88 188,92 155,95" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="155,95 188,102 155,103" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="90,104 106,104 98,136" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="134,104 150,104 142,136" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+</svg>

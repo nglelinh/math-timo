@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 64" width="442" height="64">
+  <rect width="442" height="64" fill="#ffffff" rx="8"/>
+<line x1="12" y1="32" x2="428" y2="32" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="24" cy="32" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="47" cy="35" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="70" cy="35" r="7.5" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="93" cy="32" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="116" cy="29" r="7.5" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="139" cy="30" r="7.5" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="162" cy="33" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="185" cy="35" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="208" cy="34" r="7.5" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+<rect x="221" y="18" width="20" height="28" fill="#fff" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="2,2"/>
+<circle cx="254" cy="29" r="7.5" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="277" cy="31" r="7.5" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="300" cy="34" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="323" cy="35" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="346" cy="33" r="7.5" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="369" cy="30" r="7.5" fill="#1e293b" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="392" cy="29" r="7.5" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="415" cy="32" r="7.5" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+</svg>

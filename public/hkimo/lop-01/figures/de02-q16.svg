@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 134" width="290" height="134">
+  <rect width="290" height="134" fill="#ffffff" rx="8"/>
+<rect x="52" y="42" width="44" height="44" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+<polygon points="74,42 52,22 68,16" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+<polygon points="74,42 94,18 102,28" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+<circle cx="65" cy="56" r="4.5" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="83" cy="56" r="4.5" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="62,70 86,70 74,80" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="107" cy="76" r="10" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="120" y="56" width="106" height="46" fill="#fff" stroke="#1e293b" stroke-width="1.8"/>
+<polygon points="126,96 142,64 158,96" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+<polygon points="156,64 173,96 190,64" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+<polygon points="188,96 204,64 220,96" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+<polygon points="124,118 131,102 138,118" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+<polygon points="144,118 151,102 158,118" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+<polygon points="192,118 199,102 206,118" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+<polygon points="212,118 219,102 226,118" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+<ellipse cx="233" cy="68" rx="6" ry="4" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+<ellipse cx="244" cy="65" rx="6" ry="4" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+<polygon points="249,64 249,48 265,64" fill="#fff" stroke="#1e293b" stroke-width="1.6"/>
+</svg>

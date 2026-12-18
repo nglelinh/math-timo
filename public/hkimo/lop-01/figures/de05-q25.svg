@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 425 118" width="425" height="118">
+  <rect width="425" height="118" fill="#ffffff" rx="8"/>
+<circle cx="56" cy="50" r="34" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+<line x1="32.0" y1="74.0" x2="80.0" y2="26.0" stroke="#1e293b" stroke-width="2"/>
+<circle cx="56" cy="50" r="3" fill="#1e293b"/>
+<text x="56" y="104" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#334155">Figure 1</text>
+<circle cx="160" cy="50" r="34" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+<line x1="126.0" y1="50.0" x2="194.0" y2="50.0" stroke="#1e293b" stroke-width="2"/>
+<circle cx="160" cy="50" r="3" fill="#1e293b"/>
+<text x="160" y="104" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#334155">Figure 2</text>
+<circle cx="264" cy="50" r="34" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+<line x1="240.0" y1="26.0" x2="288.0" y2="74.0" stroke="#1e293b" stroke-width="2"/>
+<circle cx="264" cy="50" r="3" fill="#1e293b"/>
+<text x="264" y="104" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#334155">Figure 3</text>
+<text x="368" y="60" font-family="sans-serif" font-size="30" font-weight="bold" text-anchor="middle" fill="#1e293b">?</text>
+<text x="368" y="104" font-family="sans-serif" font-size="12" text-anchor="middle" fill="#334155">Figure 4</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 215" width="600" height="215" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="600" height="215" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <polygon points="155,134 131,178 179,178" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/>
+  <line x1="50" y1="130" x2="260" y2="130" stroke="#334155" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="30" y="125" width="92" height="7" rx="3" fill="#64748b"/>
+  <rect x="188" y="125" width="92" height="7" rx="3" fill="#64748b"/>
+  <rect x="31" y="90" width="44" height="28" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+  <text x="53" y="109" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">Gà</text>
+  <rect x="54" y="60" width="44" height="28" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+  <text x="76" y="79" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">Gà</text>
+  <rect x="77" y="90" width="44" height="28" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+  <text x="99" y="109" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">Gà</text>
+  <rect x="189" y="90" width="44" height="28" rx="8" fill="#fce7f3" stroke="#be185d" stroke-width="1.6"/>
+  <text x="211" y="109" text-anchor="middle" font-size="13" font-weight="700" fill="#be185d">Thỏ</text>
+  <rect x="235" y="90" width="44" height="28" rx="8" fill="#fce7f3" stroke="#be185d" stroke-width="1.6"/>
+  <text x="257" y="109" text-anchor="middle" font-size="13" font-weight="700" fill="#be185d">Thỏ</text>
+  <text x="155" y="198" text-anchor="middle" font-size="13" fill="#475569">3 Gà = 2 Thỏ</text>
+  <polygon points="445,134 421,178 469,178" fill="#cbd5e1" stroke="#475569" stroke-width="1.8"/>
+  <line x1="340" y1="130" x2="550" y2="130" stroke="#334155" stroke-width="3.5" stroke-linecap="round"/>
+  <rect x="320" y="125" width="92" height="7" rx="3" fill="#64748b"/>
+  <rect x="478" y="125" width="92" height="7" rx="3" fill="#64748b"/>
+  <rect x="344" y="90" width="44" height="28" rx="8" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6"/>
+  <text x="366" y="109" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">Chó</text>
+  <rect x="479" y="90" width="44" height="28" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+  <text x="501" y="109" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">Gà</text>
+  <rect x="525" y="90" width="44" height="28" rx="8" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
+  <text x="547" y="109" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">Gà</text>
+  <text x="445" y="198" text-anchor="middle" font-size="13" fill="#475569">1 Chó = 2 Gà</text>
+
+</svg>

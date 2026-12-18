@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260" width="340" height="260" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="340" height="260" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="149" y="25" width="42" height="42" fill="#eff6ff" stroke="#1e40af" stroke-width="2"/>
+  <rect x="107" y="67" width="42" height="42" fill="#eff6ff" stroke="#1e40af" stroke-width="2"/>
+  <rect x="65" y="109" width="42" height="42" fill="#eff6ff" stroke="#1e40af" stroke-width="2"/>
+  <rect x="107" y="109" width="42" height="42" fill="#eff6ff" stroke="#1e40af" stroke-width="2"/>
+  <rect x="65" y="151" width="42" height="42" fill="#eff6ff" stroke="#1e40af" stroke-width="2"/>
+  <rect x="107" y="151" width="42" height="42" fill="#eff6ff" stroke="#1e40af" stroke-width="2"/>
+  <rect x="149" y="151" width="42" height="42" fill="#eff6ff" stroke="#1e40af" stroke-width="2"/>
+  <rect x="191" y="151" width="42" height="42" fill="#eff6ff" stroke="#1e40af" stroke-width="2"/>
+  <rect x="233" y="151" width="42" height="42" fill="#eff6ff" stroke="#1e40af" stroke-width="2"/>
+  <rect x="107" y="193" width="42" height="42" fill="#eff6ff" stroke="#1e40af" stroke-width="2"/>
+  <rect x="149" y="193" width="42" height="42" fill="#eff6ff" stroke="#1e40af" stroke-width="2"/>
+  <rect x="191" y="193" width="42" height="42" fill="#eff6ff" stroke="#1e40af" stroke-width="2"/>
+
+</svg>
