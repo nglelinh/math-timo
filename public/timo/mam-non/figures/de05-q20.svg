@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 475 138" width="475" height="138">
+  <rect width="475" height="138" fill="#ffffff"/>
+  <style>
+    .lbl{font-family:Arial,sans-serif;font-size:14px;fill:#111827;font-weight:600}
+    .sm{font-family:Arial,sans-serif;font-size:12px;fill:#374151}
+    .big{font-family:Arial,sans-serif;font-size:20px;fill:#111827;font-weight:700}
+  </style>
+  <rect x="8" y="10" width="32" height="32" rx="8" fill="#FFF7ED" stroke="#F97316" stroke-width="1.6"/><polygon points="14,22 18,14 22,22" fill="#F97316"/><polygon points="26,22 30,14 34,22" fill="#F97316"/><circle cx="24" cy="28" r="8" fill="#F97316"/><text x="24" y="54" text-anchor="middle" font-family="Arial" font-size="9" fill="#374151">Mèo</text>
+  <rect x="46" y="10" width="32" height="32" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.6"/><circle cx="54" cy="20" r="5" fill="#6B7280"/><circle cx="70" cy="20" r="5" fill="#6B7280"/><circle cx="62" cy="28" r="7" fill="#6B7280"/><text x="62" y="54" text-anchor="middle" font-family="Arial" font-size="9" fill="#374151">Chuột</text>
+  <rect x="84" y="10" width="32" height="32" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/><ellipse cx="91" cy="28" rx="4" ry="8" fill="#B45309"/><ellipse cx="109" cy="28" rx="4" ry="8" fill="#B45309"/><circle cx="100" cy="26" r="8" fill="#B45309"/><text x="100" y="54" text-anchor="middle" font-family="Arial" font-size="9" fill="#374151">Chó</text>
+  <rect x="122" y="10" width="32" height="32" rx="8" fill="#FEFCE8" stroke="#EAB308" stroke-width="1.6"/><circle cx="138" cy="25" r="8" fill="#EAB308"/><polygon points="144,24 151,27 144,30" fill="#EA580C"/><text x="138" y="54" text-anchor="middle" font-family="Arial" font-size="9" fill="#374151">Vịt</text>
+  <rect x="160" y="10" width="32" height="32" rx="8" fill="#FFF7ED" stroke="#F97316" stroke-width="1.6"/><polygon points="166,22 170,14 174,22" fill="#F97316"/><polygon points="178,22 182,14 186,22" fill="#F97316"/><circle cx="176" cy="28" r="8" fill="#F97316"/><text x="176" y="54" text-anchor="middle" font-family="Arial" font-size="9" fill="#374151">Mèo</text>
+  <rect x="198" y="10" width="32" height="32" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.6"/><circle cx="206" cy="20" r="5" fill="#6B7280"/><circle cx="222" cy="20" r="5" fill="#6B7280"/><circle cx="214" cy="28" r="7" fill="#6B7280"/><text x="214" y="54" text-anchor="middle" font-family="Arial" font-size="9" fill="#374151">Chuột</text>
+  <rect x="236" y="10" width="32" height="32" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/><ellipse cx="243" cy="28" rx="4" ry="8" fill="#B45309"/><ellipse cx="261" cy="28" rx="4" ry="8" fill="#B45309"/><circle cx="252" cy="26" r="8" fill="#B45309"/><text x="252" y="54" text-anchor="middle" font-family="Arial" font-size="9" fill="#374151">Chó</text>
+  <rect x="274" y="10" width="32" height="32" rx="8" fill="#FEFCE8" stroke="#EAB308" stroke-width="1.6"/><circle cx="290" cy="25" r="8" fill="#EAB308"/><polygon points="296,24 303,27 296,30" fill="#EA580C"/><text x="290" y="54" text-anchor="middle" font-family="Arial" font-size="9" fill="#374151">Vịt</text>
+  <rect x="312" y="10" width="32" height="32" rx="8" fill="#FFF7ED" stroke="#F97316" stroke-width="1.6"/><polygon points="318,22 322,14 326,22" fill="#F97316"/><polygon points="330,22 334,14 338,22" fill="#F97316"/><circle cx="328" cy="28" r="8" fill="#F97316"/><text x="328" y="54" text-anchor="middle" font-family="Arial" font-size="9" fill="#374151">Mèo</text>
+  <line x1="352" y1="42" x2="380" y2="42" stroke="#111827" stroke-width="1.8"/>
+  <text x="366" y="30" text-anchor="middle" class="lbl">?</text>
+  <rect x="388" y="10" width="32" height="32" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/><ellipse cx="395" cy="28" rx="4" ry="8" fill="#B45309"/><ellipse cx="413" cy="28" rx="4" ry="8" fill="#B45309"/><circle cx="404" cy="26" r="8" fill="#B45309"/><text x="404" y="54" text-anchor="middle" font-family="Arial" font-size="9" fill="#374151">Chó</text>
+  <rect x="426" y="10" width="32" height="32" rx="8" fill="#FEFCE8" stroke="#EAB308" stroke-width="1.6"/><circle cx="442" cy="25" r="8" fill="#EAB308"/><polygon points="448,24 455,27 448,30" fill="#EA580C"/><text x="442" y="54" text-anchor="middle" font-family="Arial" font-size="9" fill="#374151">Vịt</text>
+  <text x="25" y="106" class="lbl">A.</text>
+  <rect x="43" y="82" width="32" height="32" rx="8" fill="#FFF7ED" stroke="#F97316" stroke-width="1.6"/><polygon points="49,94 53,86 57,94" fill="#F97316"/><polygon points="61,94 65,86 69,94" fill="#F97316"/><circle cx="59" cy="100" r="8" fill="#F97316"/><text x="59" y="126" text-anchor="middle" font-family="Arial" font-size="9" fill="#374151">Mèo</text>
+  <text x="135" y="106" class="lbl">B.</text>
+  <rect x="153" y="82" width="32" height="32" rx="8" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.6"/><circle cx="161" cy="92" r="5" fill="#6B7280"/><circle cx="177" cy="92" r="5" fill="#6B7280"/><circle cx="169" cy="100" r="7" fill="#6B7280"/><text x="169" y="126" text-anchor="middle" font-family="Arial" font-size="9" fill="#374151">Chuột</text>
+  <text x="245" y="106" class="lbl">C.</text>
+  <rect x="263" y="82" width="32" height="32" rx="8" fill="#FEF3C7" stroke="#B45309" stroke-width="1.6"/><ellipse cx="270" cy="100" rx="4" ry="8" fill="#B45309"/><ellipse cx="288" cy="100" rx="4" ry="8" fill="#B45309"/><circle cx="279" cy="98" r="8" fill="#B45309"/><text x="279" y="126" text-anchor="middle" font-family="Arial" font-size="9" fill="#374151">Chó</text>
+  <text x="355" y="106" class="lbl">D.</text>
+  <rect x="373" y="82" width="32" height="32" rx="8" fill="#FEFCE8" stroke="#EAB308" stroke-width="1.6"/><circle cx="389" cy="97" r="8" fill="#EAB308"/><polygon points="395,96 402,99 395,102" fill="#EA580C"/><text x="389" y="126" text-anchor="middle" font-family="Arial" font-size="9" fill="#374151">Vịt</text>
+
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 155" width="420" height="155">
+  <rect width="420" height="155" fill="#ffffff"/>
+  <style>
+    .lbl{font-family:Arial,sans-serif;font-size:14px;fill:#111827;font-weight:600}
+    .sm{font-family:Arial,sans-serif;font-size:12px;fill:#374151}
+    .big{font-family:Arial,sans-serif;font-size:20px;fill:#111827;font-weight:700}
+  </style>
+  <!-- Left pinwheel (1,2,3,4) centered at (90,78) -->
+  <polygon points="90,78 74,22 106,22" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <text x="90" y="42" text-anchor="middle" class="lbl">3</text>
+  <polygon points="90,78 34,62 34,94" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <text x="52" y="83" text-anchor="middle" class="lbl">2</text>
+  <polygon points="90,78 74,134 106,134" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <text x="90" y="122" text-anchor="middle" class="lbl">1</text>
+  <polygon points="90,78 146,62 146,94" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <text x="130" y="83" text-anchor="middle" class="lbl">4</text>
+  <!-- Right pinwheel (5,6,7,8) centered at (202,78) -->
+  <polygon points="202,78 146,62 146,94" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <text x="162" y="83" text-anchor="middle" class="lbl">5</text>
+  <polygon points="202,78 186,22 218,22" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <text x="202" y="42" text-anchor="middle" class="lbl">8</text>
+  <polygon points="202,78 186,134 218,134" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <text x="202" y="122" text-anchor="middle" class="lbl">6</text>
+  <polygon points="202,78 258,62 258,94" fill="none" stroke="#111827" stroke-width="1.4"/>
+  <text x="240" y="83" text-anchor="middle" class="lbl">7</text>
+  <text x="146" y="150" text-anchor="middle" class="sm">Figure 1</text>
+  <!-- Folded Octahedron (Figure 2) -->
+  <polygon points="348,16 306,68 344,86" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <polygon points="348,16 344,86 388,72" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <polygon points="306,68 344,86 348,136" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <polygon points="344,86 388,72 348,136" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <text x="334" y="64" text-anchor="middle" class="lbl">1</text>
+  <text x="362" y="64" text-anchor="middle" class="lbl">?</text>
+  <text x="334" y="104" text-anchor="middle" class="lbl">6</text>
+  <text x="362" y="104" text-anchor="middle" class="lbl">5</text>
+  <text x="348" y="150" text-anchor="middle" class="sm">Figure 2</text>
+</svg>

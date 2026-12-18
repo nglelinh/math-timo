@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" width="200" height="150">
+  <rect width="200" height="150" fill="#ffffff"/>
+  <style>
+    .lbl{font-family:Arial,sans-serif;font-size:14px;fill:#111827;font-weight:600}
+    .sm{font-family:Arial,sans-serif;font-size:12px;fill:#374151}
+    .big{font-family:Arial,sans-serif;font-size:20px;fill:#111827;font-weight:700}
+  </style>
+  <polygon points="100,14 28,134 172,134" fill="none" stroke="#111827" stroke-width="1.7"/>
+  <polygon points="64,74 136,74 100,134" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <polygon points="100,74 82,104 118,104" fill="none" stroke="#111827" stroke-width="1.5"/>
+</svg>

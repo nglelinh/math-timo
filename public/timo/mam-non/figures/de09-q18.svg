@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 128" width="180" height="128">
+  <rect width="180" height="128" fill="#ffffff"/>
+  <style>
+    .lbl{font-family:Arial,sans-serif;font-size:14px;fill:#111827;font-weight:600}
+    .sm{font-family:Arial,sans-serif;font-size:12px;fill:#374151}
+  </style>
+  <polygon points="138.0,64.0 114.0,105.6 66.0,105.6 42.0,64.0 66.0,22.4 114.0,22.4" fill="#F3F4F6" stroke="#111827" stroke-width="2"/>
+</svg>

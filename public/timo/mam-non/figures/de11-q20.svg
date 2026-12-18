@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 170" width="520" height="170">
+  <rect width="520" height="170" fill="#ffffff" rx="8"/>
+  <!-- Poles -->
+  <g stroke="#1e293b" stroke-width="1.8">
+    <rect x="66" y="28" width="6" height="90" fill="#94a3b8"/>
+    <circle cx="69" cy="26" r="4" fill="#cbd5e1"/>
+    <rect x="154" y="24" width="6" height="90" fill="#94a3b8"/>
+    <circle cx="157" cy="22" r="4" fill="#cbd5e1"/>
+    <rect x="238" y="46" width="6" height="90" fill="#94a3b8"/>
+    <circle cx="241" cy="44" r="4" fill="#cbd5e1"/>
+    <rect x="332" y="24" width="6" height="90" fill="#94a3b8"/>
+    <circle cx="335" cy="22" r="4" fill="#cbd5e1"/>
+    <rect x="430" y="38" width="6" height="90" fill="#94a3b8"/>
+    <circle cx="433" cy="36" r="4" fill="#cbd5e1"/>
+  </g>
+  <!-- Flag 1: blue triangle + inner yellow triangle (2) -->
+  <polygon points="72,30 124,47 72,64" fill="#3b82f6" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <polygon points="79,38 106,47 79,56" fill="#fde047" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- Flag 2: red triangle + 3 circles (1) -->
+  <polygon points="160,26 212,43 160,60" fill="#ef4444" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="174" cy="43" r="6" fill="#fde047" stroke="#1e293b" stroke-width="1.5"/>
+  <circle cx="187" cy="43" r="3.5" fill="#fde047" stroke="#1e293b" stroke-width="1.4"/>
+  <circle cx="196" cy="43" r="2" fill="#fde047" stroke="#1e293b" stroke-width="1.2"/>
+  <!-- Flag 3: yellow rect with red central triangle (3) -->
+  <rect x="244" y="50" width="54" height="32" fill="#fde047" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="244,82 271,50 298,82" fill="#ef4444" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Flag 4: yellow rect with 3 blue triangles (3) -->
+  <rect x="338" y="28" width="56" height="32" fill="#fde047" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="343,54 352,36 361,54" fill="#3b82f6" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="357,36 375,36 366,54" fill="#3b82f6" stroke="#1e293b" stroke-width="1.6"/>
+  <polygon points="371,54 380,36 389,54" fill="#3b82f6" stroke="#1e293b" stroke-width="1.6"/>
+  <!-- Flag 5: yellow rect with red chevron leaving 3 yellow triangles (3) -->
+  <rect x="436" y="42" width="58" height="32" fill="#fde047" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="436,42 465,42 494,58 465,74 436,74 465,58" fill="#ef4444" stroke="#1e293b" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Green hill -->
+  <path d="M35,152 Q120,75 215,120 Q290,152 365,105 Q415,78 485,152 Z" fill="#65a30d" stroke="#1e293b" stroke-width="2.2"/>
+</svg>

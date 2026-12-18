@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 185" width="200" height="185">
+  <rect width="200" height="185" fill="#ffffff"/>
+  <style>
+    .lbl{font-family:Arial,sans-serif;font-size:14px;fill:#111827;font-weight:600}
+    .sm{font-family:Arial,sans-serif;font-size:12px;fill:#374151}
+    .big{font-family:Arial,sans-serif;font-size:28px;fill:#111827;font-weight:700}
+  </style>
+  <rect x="76" y="14" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <rect x="76" y="40" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <rect x="76" y="66" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <rect x="76" y="92" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <rect x="76" y="118" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <rect x="76" y="144" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <rect x="50" y="92" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <rect x="102" y="66" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <rect x="102" y="92" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.5"/>
+  <rect x="128" y="92" width="26" height="26" fill="none" stroke="#111827" stroke-width="1.5"/>
+
+</svg>

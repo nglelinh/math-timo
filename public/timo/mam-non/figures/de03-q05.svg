@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 142" width="390" height="142">
+  <rect width="390" height="142" fill="#ffffff"/>
+  <style>
+    .lbl{font-family:Arial,sans-serif;font-size:14px;fill:#111827;font-weight:600}
+    .sm{font-family:Arial,sans-serif;font-size:12px;fill:#374151}
+    .big{font-family:Arial,sans-serif;font-size:28px;fill:#111827;font-weight:700}
+  </style>
+  <rect x="24" y="18" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <circle cx="35.0" cy="29.0" r="5.5" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <circle cx="35.0" cy="29.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.1"/>
+  <text x="35.0" y="128" text-anchor="middle" class="sm">1st Group</text>
+  <rect x="80" y="18" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <rect x="102" y="18" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <circle cx="113.0" cy="29.0" r="5.5" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <circle cx="113.0" cy="29.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.1"/>
+  <rect x="80" y="40" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <circle cx="91.0" cy="51.0" r="5.5" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <circle cx="91.0" cy="51.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.1"/>
+  <text x="102.0" y="128" text-anchor="middle" class="sm">2nd Group</text>
+  <rect x="164" y="18" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <rect x="186" y="18" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <rect x="208" y="18" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <circle cx="219.0" cy="29.0" r="5.5" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <circle cx="219.0" cy="29.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.1"/>
+  <rect x="164" y="40" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <rect x="186" y="40" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <circle cx="197.0" cy="51.0" r="5.5" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <circle cx="197.0" cy="51.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.1"/>
+  <rect x="164" y="62" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <circle cx="175.0" cy="73.0" r="5.5" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <circle cx="175.0" cy="73.0" r="2.2" fill="none" stroke="#111827" stroke-width="1.1"/>
+  <text x="197.0" y="128" text-anchor="middle" class="sm">3rd Group</text>
+  <rect x="276" y="18" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <rect x="298" y="18" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <rect x="320" y="18" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <rect x="342" y="18" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <rect x="276" y="40" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <rect x="298" y="40" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <rect x="320" y="40" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <rect x="276" y="62" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <rect x="298" y="62" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <rect x="276" y="84" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.3"/>
+  <text x="320.0" y="128" text-anchor="middle" class="sm">4th Group</text>
+
+</svg>
