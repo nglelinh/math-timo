@@ -41,7 +41,7 @@
     <div class="sidebar-section sidebar-section-thtt">
       <h4 class="sidebar-section-heading">{% if current_lang == 'en' %}TIMO exams{% else %}Đề thi Toán TIMO{% endif %}</h4>
       <a class="sidebar-nav-item{% if page.url == '/timo/' %} active{% endif %}" href="{{ '/timo/' | relative_url }}">
-        <span class="sidebar-nav-label">{% if current_lang == 'en' %}All issues{% else %}Tất cả các số{% endif %}</span>
+        <span class="sidebar-nav-label">{% if current_lang == 'en' %}All grades{% else %}Tất cả các khối{% endif %}</span>
       </a>
       {% assign timo_all = site.data.timo_sidebar.all %}
       {% assign page_timo_key = page.grade_slug | append: "" %}
@@ -59,6 +59,32 @@
         {{ timo_all | slice: 0, timo_pos[0] }}{% include sidebar-timo-grade.html grade=timo_grade in_grade=true %}{{ timo_all | slice: timo_end, 1000000000 }}
       {% else %}
         {{ timo_all }}
+      {% endif %}
+    </div>
+    {% endif %}
+
+    {% if site.data.hkimo_grades.grades.size > 0 %}
+    <div class="sidebar-section sidebar-section-thtt">
+      <h4 class="sidebar-section-heading">{% if current_lang == 'en' %}HKIMO exams{% else %}Đề thi Toán HKIMO{% endif %}</h4>
+      <a class="sidebar-nav-item{% if page.url == '/hkimo/' %} active{% endif %}" href="{{ '/hkimo/' | relative_url }}">
+        <span class="sidebar-nav-label">{% if current_lang == 'en' %}All grades{% else %}Tất cả các khối{% endif %}</span>
+      </a>
+      {% assign hkimo_all = site.data.hkimo_sidebar.all %}
+      {% assign page_hkimo_key = page.grade_slug | append: "" %}
+      {% assign hkimo_pos = site.data.hkimo_sidebar.offsets[page_hkimo_key] %}
+      {% if hkimo_all == nil %}
+        {% for grade in site.data.hkimo_grades.grades %}
+          {% assign grade_key = grade.slug | append: "" %}
+          {% assign in_grade = false %}
+          {% if page.url contains '/hkimo/' and page_hkimo_key == grade_key %}{% assign in_grade = true %}{% endif %}
+          {% include sidebar-hkimo-grade.html grade=grade in_grade=in_grade %}
+        {% endfor %}
+      {% elsif page.url contains '/hkimo/' and hkimo_pos %}
+        {% assign hkimo_grade = site.data.hkimo_grades_by_grade[page_hkimo_key] %}
+        {% assign hkimo_end = hkimo_pos[0] | plus: hkimo_pos[1] %}
+        {{ hkimo_all | slice: 0, hkimo_pos[0] }}{% include sidebar-hkimo-grade.html grade=hkimo_grade in_grade=true %}{{ hkimo_all | slice: hkimo_end, 1000000000 }}
+      {% else %}
+        {{ hkimo_all }}
       {% endif %}
     </div>
     {% endif %}

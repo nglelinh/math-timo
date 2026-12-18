@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 165" width="500" height="165">
+<rect width="100%" height="100%" fill="#ffffff" rx="8"/>
+
+    <polygon points="113,135 157,135 135,74" fill="#64748b"/>
+    <line x1="63" y1="70" x2="207" y2="70" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="135" cy="70" r="5" fill="#0f172a"/>
+    <line x1="63" y1="70" x2="45" y2="98" stroke="#64748b" stroke-width="1.5"/>
+    <line x1="63" y1="70" x2="81" y2="98" stroke="#64748b" stroke-width="1.5"/>
+    <path d="M 37 98 Q 63 108 89 98 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+    <line x1="207" y1="70" x2="189" y2="98" stroke="#64748b" stroke-width="1.5"/>
+    <line x1="207" y1="70" x2="225" y2="98" stroke="#64748b" stroke-width="1.5"/>
+    <path d="M 181 98 Q 207 108 233 98 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+    <g transform="translate(63,84)"><g transform="translate(0,0) scale(1.0)">
+      <ellipse cx="0" cy="0" rx="15" ry="11" transform="rotate(-20)" fill="#facc15" stroke="#a16207" stroke-width="1.6"/>
+      <path d="M 8 -10 Q 14 -15 17 -10 Q 12 -7 8 -10 Z" fill="#22c55e"/>
+    </g></g>
+    <g transform="translate(207,84)"><g transform="translate(-14,0) scale(0.85)">
+      <circle cx="0" cy="2" r="11" fill="#ef4444" stroke="#991b1b" stroke-width="1.6"/>
+      <line x1="0" y1="-9" x2="2" y2="-15" stroke="#78350f" stroke-width="2"/>
+      <ellipse cx="6" cy="-12" rx="4" ry="2.5" fill="#22c55e"/>
+    </g><g transform="translate(14,0) scale(0.85)">
+      <circle cx="0" cy="2" r="11" fill="#ef4444" stroke="#991b1b" stroke-width="1.6"/>
+      <line x1="0" y1="-9" x2="2" y2="-15" stroke="#78350f" stroke-width="2"/>
+      <ellipse cx="6" cy="-12" rx="4" ry="2.5" fill="#22c55e"/>
+    </g></g>
+    <text x="135" y="153" text-anchor="middle" font-size="12" fill="#475569" font-family="sans-serif">1 Xoài = 2 Táo</text>
+    
+    <polygon points="343,135 387,135 365,74" fill="#64748b"/>
+    <line x1="293" y1="70" x2="437" y2="70" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="365" cy="70" r="5" fill="#0f172a"/>
+    <line x1="293" y1="70" x2="275" y2="98" stroke="#64748b" stroke-width="1.5"/>
+    <line x1="293" y1="70" x2="311" y2="98" stroke="#64748b" stroke-width="1.5"/>
+    <path d="M 267 98 Q 293 108 319 98 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+    <line x1="437" y1="70" x2="419" y2="98" stroke="#64748b" stroke-width="1.5"/>
+    <line x1="437" y1="70" x2="455" y2="98" stroke="#64748b" stroke-width="1.5"/>
+    <path d="M 411 98 Q 437 108 463 98 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+    <g transform="translate(293,84)"><g transform="translate(0,0) scale(0.9)">
+      <circle cx="0" cy="2" r="11" fill="#ef4444" stroke="#991b1b" stroke-width="1.6"/>
+      <line x1="0" y1="-9" x2="2" y2="-15" stroke="#78350f" stroke-width="2"/>
+      <ellipse cx="6" cy="-12" rx="4" ry="2.5" fill="#22c55e"/>
+    </g></g>
+    <g transform="translate(437,84)"><g transform="translate(-16,2) scale(0.78)">
+      <circle cx="0" cy="3" r="10" fill="#7e22ce" stroke="#4c1d95" stroke-width="1.6"/>
+      <path d="M -6 -6 L 0 -11 L 6 -6 L 2 -4 L -2 -4 Z" fill="#4ade80" stroke="#166534" stroke-width="1"/>
+    </g><g transform="translate(0,2) scale(0.78)">
+      <circle cx="0" cy="3" r="10" fill="#7e22ce" stroke="#4c1d95" stroke-width="1.6"/>
+      <path d="M -6 -6 L 0 -11 L 6 -6 L 2 -4 L -2 -4 Z" fill="#4ade80" stroke="#166534" stroke-width="1"/>
+    </g><g transform="translate(16,2) scale(0.78)">
+      <circle cx="0" cy="3" r="10" fill="#7e22ce" stroke="#4c1d95" stroke-width="1.6"/>
+      <path d="M -6 -6 L 0 -11 L 6 -6 L 2 -4 L -2 -4 Z" fill="#4ade80" stroke="#166534" stroke-width="1"/>
+    </g></g>
+    <text x="365" y="153" text-anchor="middle" font-size="12" fill="#475569" font-family="sans-serif">1 Táo = 3 Măng cụt</text>
+    
+</svg>

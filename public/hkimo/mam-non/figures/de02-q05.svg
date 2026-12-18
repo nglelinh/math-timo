@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 165" width="500" height="165">
+<rect width="100%" height="100%" fill="#ffffff" rx="8"/>
+
+    <polygon points="113,135 157,135 135,74" fill="#64748b"/>
+    <line x1="63" y1="84" x2="207" y2="56" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="135" cy="70" r="5" fill="#0f172a"/>
+    <line x1="63" y1="84" x2="45" y2="112" stroke="#64748b" stroke-width="1.5"/>
+    <line x1="63" y1="84" x2="81" y2="112" stroke="#64748b" stroke-width="1.5"/>
+    <path d="M 37 112 Q 63 122 89 112 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+    <line x1="207" y1="56" x2="189" y2="84" stroke="#64748b" stroke-width="1.5"/>
+    <line x1="207" y1="56" x2="225" y2="84" stroke="#64748b" stroke-width="1.5"/>
+    <path d="M 181 84 Q 207 94 233 84 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+    <g transform="translate(63,98)"><g transform="translate(0,0)"><rect x="-12" y="-12" width="24" height="22" rx="5" fill="#fca5a5" stroke="#334155" stroke-width="1.6"/><path d="M -6 -12 Q 0 -20 6 -12" fill="none" stroke="#334155" stroke-width="1.8"/><text x="0" y="4" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a" font-family="sans-serif">A</text></g></g>
+    <g transform="translate(207,70)"><g transform="translate(0,0)"><rect x="-12" y="-12" width="24" height="22" rx="5" fill="#93c5fd" stroke="#334155" stroke-width="1.6"/><path d="M -6 -12 Q 0 -20 6 -12" fill="none" stroke="#334155" stroke-width="1.8"/><text x="0" y="4" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a" font-family="sans-serif">C</text></g></g>
+    <text x="135" y="153" text-anchor="middle" font-size="12" fill="#475569" font-family="sans-serif">A nặng hơn C</text>
+    
+    <polygon points="343,135 387,135 365,74" fill="#64748b"/>
+    <line x1="293" y1="70" x2="437" y2="70" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="365" cy="70" r="5" fill="#0f172a"/>
+    <line x1="293" y1="70" x2="275" y2="98" stroke="#64748b" stroke-width="1.5"/>
+    <line x1="293" y1="70" x2="311" y2="98" stroke="#64748b" stroke-width="1.5"/>
+    <path d="M 267 98 Q 293 108 319 98 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+    <line x1="437" y1="70" x2="419" y2="98" stroke="#64748b" stroke-width="1.5"/>
+    <line x1="437" y1="70" x2="455" y2="98" stroke="#64748b" stroke-width="1.5"/>
+    <path d="M 411 98 Q 437 108 463 98 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+    <g transform="translate(293,84)"><g transform="translate(0,0)"><rect x="-12" y="-12" width="24" height="22" rx="5" fill="#86efac" stroke="#334155" stroke-width="1.6"/><path d="M -6 -12 Q 0 -20 6 -12" fill="none" stroke="#334155" stroke-width="1.8"/><text x="0" y="4" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a" font-family="sans-serif">B</text></g></g>
+    <g transform="translate(437,84)"><g transform="translate(-14,0)"><rect x="-12" y="-12" width="24" height="22" rx="5" fill="#fca5a5" stroke="#334155" stroke-width="1.6"/><path d="M -6 -12 Q 0 -20 6 -12" fill="none" stroke="#334155" stroke-width="1.8"/><text x="0" y="4" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a" font-family="sans-serif">A</text></g><g transform="translate(14,0)"><rect x="-12" y="-12" width="24" height="22" rx="5" fill="#93c5fd" stroke="#334155" stroke-width="1.6"/><path d="M -6 -12 Q 0 -20 6 -12" fill="none" stroke="#334155" stroke-width="1.8"/><text x="0" y="4" text-anchor="middle" font-size="12" font-weight="bold" fill="#0f172a" font-family="sans-serif">C</text></g></g>
+    <text x="365" y="153" text-anchor="middle" font-size="12" fill="#475569" font-family="sans-serif">B = A + C</text>
+    
+</svg>

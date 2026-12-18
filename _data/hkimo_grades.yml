@@ -1,0 +1,70 @@
+grades:
+- slug: mam-non
+  grade: 'K'
+  level_group: Mầm non (Kindergarten)
+  label: Khối Mầm non
+  title: Bộ đề thi Toán HKIMO — Khối Mầm non
+  pages: '72'
+  cover: /public/hkimo/mam-non/photos/cover.webp
+  url: /hkimo/mam-non/
+  articles:
+  - slug: 01-vong-loai-de-01
+    section: Vòng loại
+    title: Vòng loại — Đề số 1 (Khối Mầm non)
+    pages: 11–15
+    url: /hkimo/mam-non/01-vong-loai-de-01/
+  - slug: 02-vong-loai-de-02
+    section: Vòng loại
+    title: Vòng loại — Đề số 2 (Khối Mầm non)
+    pages: 16–20
+    url: /hkimo/mam-non/02-vong-loai-de-02/
+  - slug: 03-vong-loai-de-03
+    section: Vòng loại
+    title: Vòng loại — Đề số 3 (Khối Mầm non)
+    pages: 21–25
+    url: /hkimo/mam-non/03-vong-loai-de-03/
+  - slug: 04-vong-loai-de-04
+    section: Vòng loại
+    title: Vòng loại — Đề số 4 (Khối Mầm non)
+    pages: 26–30
+    url: /hkimo/mam-non/04-vong-loai-de-04/
+  - slug: 05-vong-loai-de-05
+    section: Vòng loại
+    title: Vòng loại — Đề số 5 (Khối Mầm non)
+    pages: 31–34
+    url: /hkimo/mam-non/05-vong-loai-de-05/
+  - slug: 06-chung-ket-qg-de-01
+    section: Vòng Quốc gia
+    title: Vòng Quốc gia — Đề số 1 (Năm học 2020–2021, Khối Mầm non)
+    pages: 35–38
+    url: /hkimo/mam-non/06-chung-ket-qg-de-01/
+  - slug: 07-chung-ket-qg-de-02
+    section: Vòng Quốc gia
+    title: Vòng Quốc gia — Đề số 2 (Năm học 2019–2020, Khối Mầm non)
+    pages: 39–42
+    url: /hkimo/mam-non/07-chung-ket-qg-de-02/
+  - slug: 08-chung-ket-qg-de-03
+    section: Vòng Quốc gia
+    title: Vòng Quốc gia — Đề số 3 (Năm học 2018–2019, Khối Mầm non)
+    pages: 43–46
+    url: /hkimo/mam-non/08-chung-ket-qg-de-03/
+  - slug: 09-chung-ket-qg-de-04
+    section: Vòng Quốc gia
+    title: Vòng Quốc gia — Đề số 4 (Năm học 2017–2018, Khối Mầm non)
+    pages: 47–50
+    url: /hkimo/mam-non/09-chung-ket-qg-de-04/
+  - slug: 10-chung-ket-qg-de-05
+    section: Vòng Quốc gia
+    title: Vòng Quốc gia — Đề số 5 (Đề tham khảo, Khối Mầm non)
+    pages: 51–54
+    url: /hkimo/mam-non/10-chung-ket-qg-de-05/
+  - slug: 11-de-mau-vong-loai
+    section: Đề mẫu
+    title: Đề mẫu Vòng loại (2021–2022, Khối Mầm non)
+    pages: 1–8
+    url: /hkimo/mam-non/11-de-mau-vong-loai/
+  - slug: 12-de-mau-vong-quoc-gia
+    section: Đề mẫu
+    title: Đề mẫu Vòng Quốc gia (2022, Khối Mầm non)
+    pages: 1–5
+    url: /hkimo/mam-non/12-de-mau-vong-quoc-gia/
