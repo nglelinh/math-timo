@@ -296,14 +296,14 @@ grades:
     pages: 1–6
     url: /hkimo/lop-03/13-vong-quoc-gia-2025/
 - slug: lop-04
-  name: Khối 4
-  english_name: Primary 4
-  short_name: Lớp 4
+  grade: '4'
+  level_group: Tiểu học (Primary)
+  label: Khối 4
+  title: Bộ đề thi Toán HKIMO — Khối 4
+  pages: '63'
   cover: /public/hkimo/lop-04/photos/cover.webp
-  description: Bộ đề ôn thi HKIMO Khối 4 (Primary 4) gồm 5 đề Vòng loại, 5 đề Vòng
-    Quốc gia tuyển tập FERMAT, 2 đề mẫu chính thức 2021–2022 và 1 đề thi thật Vòng
-    Quốc gia 2025 (325 câu hỏi song ngữ).
-  exams:
+  url: /hkimo/lop-04/
+  articles:
   - slug: 01-vong-loai-de-01
     section: Vòng loại
     title: Vòng loại — Đề số 1 (Khối 4)
