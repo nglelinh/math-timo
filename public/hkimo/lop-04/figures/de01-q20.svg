@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 165" width="600" height="165">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="20" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="48" y="20" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="76" y="20" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="104" y="20" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="20" y="48" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="48" y="48" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="76" y="48" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="104" y="48" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="20" y="76" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="48" y="76" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="76" y="76" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="104" y="76" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="20" y="104" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="48" y="104" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="76" y="104" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="104" y="104" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<polygon points="76,20 132,76 76,132 48,76" fill="#4ade80" fill-opacity="0.7" stroke="#15803d" stroke-width="1.5"/>
+<text x="76" y="152" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">A.</text>
+<rect x="165" y="20" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="193" y="20" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="221" y="20" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="249" y="20" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="165" y="48" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="193" y="48" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="221" y="48" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="249" y="48" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="165" y="76" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="193" y="76" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="221" y="76" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="249" y="76" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="165" y="104" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="193" y="104" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="221" y="104" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="249" y="104" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<polygon points="193,20 249,20 249,48 277,76 249,104 249,132 193,132 165,104 165,48" fill="#4ade80" fill-opacity="0.7" stroke="#15803d" stroke-width="1.5"/>
+<text x="221" y="152" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">B.</text>
+<rect x="310" y="20" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="338" y="20" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="366" y="20" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="394" y="20" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="310" y="48" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="338" y="48" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="366" y="48" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="394" y="48" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="310" y="76" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="338" y="76" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="366" y="76" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="394" y="76" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="310" y="104" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="338" y="104" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="366" y="104" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="394" y="104" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="310" y="76" width="112" height="56" fill="#4ade80" fill-opacity="0.7" stroke="#15803d" stroke-width="1.5"/>
+<text x="366" y="152" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">C.</text>
+<rect x="455" y="20" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="483" y="20" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="511" y="20" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="539" y="20" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="455" y="48" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="483" y="48" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="511" y="48" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="539" y="48" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="455" y="76" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="483" y="76" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="511" y="76" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="539" y="76" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="455" y="104" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="483" y="104" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="511" y="104" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="539" y="104" width="28" height="28" fill="#fff" stroke="#334155" stroke-width="1.2"/>
+<rect x="455" y="20" width="28" height="28" fill="#4ade80" fill-opacity="0.7" stroke="#15803d" stroke-width="1.5"/>
+<rect x="483" y="48" width="84" height="56" fill="#4ade80" fill-opacity="0.7" stroke="#15803d" stroke-width="1.5"/>
+<rect x="539" y="104" width="28" height="28" fill="#4ade80" fill-opacity="0.7" stroke="#15803d" stroke-width="1.5"/>
+<text x="511" y="152" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">D.</text>
+</svg>

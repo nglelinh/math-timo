@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 145" width="490" height="145">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="85,32 125,72 85,112 45,72" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+<circle cx="30" cy="72" r="15" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+<text x="85" y="26" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">3</text>
+<text x="139" y="77" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">4</text>
+<text x="85" y="130" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">5</text>
+<text x="30" y="77" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">7</text>
+<polygon points="245,32 285,72 245,112 205,72" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+<circle cx="190" cy="72" r="15" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+<text x="245" y="26" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">4</text>
+<text x="299" y="77" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">13</text>
+<text x="245" y="130" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">18</text>
+<text x="190" y="77" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">34</text>
+<polygon points="405,32 445,72 405,112 365,72" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+<circle cx="350" cy="72" r="15" fill="#fff" stroke="#1e293b" stroke-width="1.5"/>
+<text x="405" y="26" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">9</text>
+<text x="459" y="77" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">8</text>
+<text x="405" y="130" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">43</text>
+<text x="350" y="77" font-family="Arial,sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#0f172a">?</text>
+</svg>
