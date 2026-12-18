@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 135" width="300" height="135">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<line x1="30" y1="40" x2="270" y2="40" stroke="#1e293b" stroke-width="2"/>
+<line x1="50" y1="100" x2="250" y2="100" stroke="#1e293b" stroke-width="2"/>
+<circle cx="50" cy="40" r="4" fill="#0f172a"/><text x="50" y="28" font-family="Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="middle">A</text>
+<circle cx="115" cy="40" r="4" fill="#0f172a"/><text x="115" y="28" font-family="Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="middle">B</text>
+<circle cx="185" cy="40" r="4" fill="#0f172a"/><text x="185" y="28" font-family="Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="middle">C</text>
+<circle cx="250" cy="40" r="4" fill="#0f172a"/><text x="250" y="28" font-family="Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="middle">D</text>
+<circle cx="70" cy="100" r="4" fill="#0f172a"/><text x="70" y="120" font-family="Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="middle">E</text>
+<circle cx="125" cy="100" r="4" fill="#0f172a"/><text x="125" y="120" font-family="Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="middle">F</text>
+<circle cx="175" cy="100" r="4" fill="#0f172a"/><text x="175" y="120" font-family="Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="middle">G</text>
+<circle cx="230" cy="100" r="4" fill="#0f172a"/><text x="230" y="120" font-family="Arial,sans-serif" font-size="13" font-weight="bold" text-anchor="middle">H</text>
+</svg>
