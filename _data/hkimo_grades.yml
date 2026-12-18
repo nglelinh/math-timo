@@ -1,6 +1,6 @@
 grades:
 - slug: mam-non
-  grade: 'K'
+  grade: K
   level_group: Mầm non (Kindergarten)
   label: Khối Mầm non
   title: Bộ đề thi Toán HKIMO — Khối Mầm non
@@ -295,13 +295,14 @@ grades:
     title: Vòng Quốc gia HKIMO 2025 (Khối 3)
     pages: 1–6
     url: /hkimo/lop-03/13-vong-quoc-gia-2025/
-
 - slug: lop-04
   name: Khối 4
   english_name: Primary 4
   short_name: Lớp 4
   cover: /public/hkimo/lop-04/photos/cover.webp
-  description: Bộ đề ôn thi HKIMO Khối 4 (Primary 4) gồm 5 đề Vòng loại, 5 đề Vòng Quốc gia tuyển tập FERMAT, 2 đề mẫu chính thức 2021–2022 và 1 đề thi thật Vòng Quốc gia 2025 (325 câu hỏi song ngữ).
+  description: Bộ đề ôn thi HKIMO Khối 4 (Primary 4) gồm 5 đề Vòng loại, 5 đề Vòng
+    Quốc gia tuyển tập FERMAT, 2 đề mẫu chính thức 2021–2022 và 1 đề thi thật Vòng
+    Quốc gia 2025 (325 câu hỏi song ngữ).
   exams:
   - slug: 01-vong-loai-de-01
     section: Vòng loại
@@ -368,3 +369,122 @@ grades:
     title: Vòng Quốc gia HKIMO 2025 (Khối 4)
     pages: 1–5
     url: /hkimo/lop-04/13-vong-quoc-gia-2025/
+- slug: lop-05
+  grade: '5'
+  level_group: Tiểu học (Primary)
+  label: Khối 5
+  title: Bộ đề thi Toán HKIMO — Khối 5
+  pages: '16'
+  cover: /public/hkimo/lop-05/photos/cover.webp
+  url: /hkimo/lop-05/
+  articles:
+  - slug: 01-de-mau-vong-loai
+    section: Đề mẫu chính thức
+    title: Đề mẫu Vòng loại — HKIMO 2021–2022 (Khối 5)
+    pages: 1–6
+    url: /hkimo/lop-05/01-de-mau-vong-loai/
+  - slug: 02-de-mau-vong-quoc-gia
+    section: Đề mẫu chính thức
+    title: Đề mẫu Vòng Quốc gia — HKIMO 2021–2022 (Khối 5)
+    pages: 1–5
+    url: /hkimo/lop-05/02-de-mau-vong-quoc-gia/
+  - slug: 03-vong-quoc-gia-2025
+    section: Đề thi thật Vòng Quốc gia
+    title: Vòng Quốc gia HKIMO 2025 (Khối 5)
+    pages: 1–5
+    url: /hkimo/lop-05/03-vong-quoc-gia-2025/
+- slug: lop-06
+  grade: '6'
+  level_group: Tiểu học (Primary)
+  label: Khối 6
+  title: Bộ đề thi Toán HKIMO — Khối 6
+  pages: '10'
+  cover: /public/hkimo/lop-06/photos/cover.webp
+  url: /hkimo/lop-06/
+  articles:
+  - slug: 01-de-mau-vong-loai
+    section: Đề mẫu chính thức
+    title: Đề mẫu Vòng loại — HKIMO 2021–2022 (Khối 6)
+    pages: 1–6
+    url: /hkimo/lop-06/01-de-mau-vong-loai/
+  - slug: 02-de-mau-vong-quoc-gia
+    section: Đề mẫu chính thức
+    title: Đề mẫu Vòng Quốc gia — HKIMO 2021–2022 (Khối 6)
+    pages: 1–4
+    url: /hkimo/lop-06/02-de-mau-vong-quoc-gia/
+- slug: lop-07
+  grade: '7'
+  level_group: THCS (Secondary)
+  label: Khối 7
+  title: Bộ đề thi Toán HKIMO — Khối 7
+  pages: '10'
+  cover: /public/hkimo/lop-07/photos/cover.webp
+  url: /hkimo/lop-07/
+  articles:
+  - slug: 01-de-mau-vong-loai
+    section: Đề mẫu chính thức
+    title: Đề mẫu Vòng loại — HKIMO 2021–2022 (Khối 7)
+    pages: 1–6
+    url: /hkimo/lop-07/01-de-mau-vong-loai/
+  - slug: 02-de-mau-vong-quoc-gia
+    section: Đề mẫu chính thức
+    title: Đề mẫu Vòng Quốc gia — HKIMO 2021–2022 (Khối 7)
+    pages: 1–4
+    url: /hkimo/lop-07/02-de-mau-vong-quoc-gia/
+- slug: lop-08
+  grade: '8'
+  level_group: THCS (Secondary)
+  label: Khối 8
+  title: Bộ đề thi Toán HKIMO — Khối 8
+  pages: '10'
+  cover: /public/hkimo/lop-08/photos/cover.webp
+  url: /hkimo/lop-08/
+  articles:
+  - slug: 01-de-mau-vong-loai
+    section: Đề mẫu chính thức
+    title: Đề mẫu Vòng loại — HKIMO 2021–2022 (Khối 8)
+    pages: 1–6
+    url: /hkimo/lop-08/01-de-mau-vong-loai/
+  - slug: 02-de-mau-vong-quoc-gia
+    section: Đề mẫu chính thức
+    title: Đề mẫu Vòng Quốc gia — HKIMO 2021–2022 (Khối 8)
+    pages: 1–4
+    url: /hkimo/lop-08/02-de-mau-vong-quoc-gia/
+- slug: lop-09
+  grade: '9'
+  level_group: THCS (Secondary)
+  label: Khối 9
+  title: Bộ đề thi Toán HKIMO — Khối 9
+  pages: '10'
+  cover: /public/hkimo/lop-09/photos/cover.webp
+  url: /hkimo/lop-09/
+  articles:
+  - slug: 01-de-mau-vong-loai
+    section: Đề mẫu chính thức
+    title: Đề mẫu Vòng loại — HKIMO 2021–2022 (Khối 9)
+    pages: 1–6
+    url: /hkimo/lop-09/01-de-mau-vong-loai/
+  - slug: 02-de-mau-vong-quoc-gia
+    section: Đề mẫu chính thức
+    title: Đề mẫu Vòng Quốc gia — HKIMO 2021–2022 (Khối 9)
+    pages: 1–4
+    url: /hkimo/lop-09/02-de-mau-vong-quoc-gia/
+- slug: thpt
+  grade: THPT
+  level_group: THPT (Senior Secondary)
+  label: Khối THPT
+  title: Bộ đề thi Toán HKIMO — Khối THPT
+  pages: '10'
+  cover: /public/hkimo/thpt/photos/cover.webp
+  url: /hkimo/thpt/
+  articles:
+  - slug: 01-de-mau-vong-loai
+    section: Đề mẫu chính thức
+    title: Đề mẫu Vòng loại — HKIMO 2021–2022 (Khối THPT)
+    pages: 1–6
+    url: /hkimo/thpt/01-de-mau-vong-loai/
+  - slug: 02-de-mau-vong-quoc-gia
+    section: Đề mẫu chính thức
+    title: Đề mẫu Vòng Quốc gia — HKIMO 2021–2022 (Khối THPT)
+    pages: 1–4
+    url: /hkimo/thpt/02-de-mau-vong-quoc-gia/
