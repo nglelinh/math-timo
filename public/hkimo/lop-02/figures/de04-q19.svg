@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 195" width="320" height="195" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <rect width="320" height="195" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <line x1="160" y1="28" x2="45" y2="165" stroke="#1e3a8a" stroke-width="2.2"/>
+  <line x1="160" y1="28" x2="120" y2="165" stroke="#1e3a8a" stroke-width="2.2"/>
+  <line x1="160" y1="28" x2="200" y2="165" stroke="#1e3a8a" stroke-width="2.2"/>
+  <line x1="160" y1="28" x2="275" y2="165" stroke="#1e3a8a" stroke-width="2.2"/>
+  <line x1="45" y1="165" x2="275" y2="165" stroke="#1e3a8a" stroke-width="2.2"/>
+  <circle cx="160" cy="28" r="5" fill="#dc2626"/>
+  <circle cx="45" cy="165" r="5" fill="#dc2626"/>
+  <circle cx="120" cy="165" r="5" fill="#dc2626"/>
+  <circle cx="200" cy="165" r="5" fill="#dc2626"/>
+  <circle cx="275" cy="165" r="5" fill="#dc2626"/>
+
+</svg>
