@@ -1,0 +1,27 @@
+{% comment %} One HKIMO grade row (with its article list) for the sidebar. {% endcomment %}
+{% assign grade = include.grade %}
+{% assign grade_key = grade.slug | append: "" %}
+{% assign pi_id = "nav-hkimo-" | append: grade_key %}
+{% assign in_grade = include.in_grade %}
+<div class="sidebar-chapter{% if in_grade %} is-current{% endif %}">
+  {% if grade.articles.size > 0 %}
+  <input type="checkbox" class="sidebar-chapter-checkbox" id="{{ pi_id }}"{% if in_grade %} checked{% endif %} aria-controls="lessons-{{ pi_id }}" aria-label="{{ grade.label }}">
+  {% endif %}
+  <div class="sidebar-chapter-head">
+    <a class="sidebar-nav-item sidebar-chapter-link{% if page.url == grade.url %} active{% endif %}" href="{{ grade.url | relative_url }}">
+      <span class="sidebar-chapter-titles"><span class="sidebar-nav-label">{{ grade.label }}</span></span>
+    </a>
+    {% if grade.articles.size > 0 %}
+    <label class="sidebar-chapter-toggle" for="{{ pi_id }}"><span class="sidebar-chapter-caret" aria-hidden="true"></span></label>
+    {% endif %}
+  </div>
+  {% if grade.articles.size > 0 %}
+  <div class="sidebar-lessons" id="lessons-{{ pi_id }}">
+    {% for art in grade.articles %}
+    <a class="sidebar-nav-item sidebar-lesson{% if page.url == art.url %} active{% endif %}" href="{{ art.url | relative_url }}">
+      <span class="sidebar-lesson-title">{{ art.title | escape }}</span>
+    </a>
+    {% endfor %}
+  </div>
+  {% endif %}
+</div>

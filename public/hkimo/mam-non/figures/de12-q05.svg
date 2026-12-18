@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 158" width="480" height="158">
+<rect width="100%" height="100%" fill="#ffffff" rx="8"/>
+
+  <!-- Balance 1: 2 circles (up) vs 1 triangle (down) -->
+  <polygon points="118,122 134,122 126,104" fill="#64748b"/>
+  <line x1="42" y1="88" x2="210" y2="114" stroke="#0f172a" stroke-width="3"/>
+  <line x1="65" y1="92" x2="65" y2="76" stroke="#0f172a" stroke-width="2"/>
+  <line x1="185" y1="110" x2="185" y2="96" stroke="#0f172a" stroke-width="2"/>
+  <line x1="40" y1="76" x2="92" y2="76" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="160" y1="96" x2="212" y2="96" stroke="#0f172a" stroke-width="2.2"/>
+  <circle cx="55" cy="64" r="11" fill="#fecdd3" stroke="#be123c" stroke-width="1.8"/>
+  <circle cx="79" cy="64" r="11" fill="#fecdd3" stroke="#be123c" stroke-width="1.8"/>
+  <polygon points="174,94 186,70 198,94" fill="#fef08a" stroke="#a16207" stroke-width="1.8"/>
+  <text x="126" y="142" text-anchor="middle" font-size="12" fill="#475569" font-family="sans-serif">2 ○ nhẹ hơn 1 △</text>
+
+  <!-- Balance 2: 1 triangle + 1 square (up) vs 2 squares (down) -->
+  <polygon points="344,122 360,122 352,104" fill="#64748b"/>
+  <line x1="268" y1="88" x2="436" y2="114" stroke="#0f172a" stroke-width="3"/>
+  <line x1="291" y1="92" x2="291" y2="76" stroke="#0f172a" stroke-width="2"/>
+  <line x1="411" y1="110" x2="411" y2="96" stroke="#0f172a" stroke-width="2"/>
+  <line x1="266" y1="76" x2="318" y2="76" stroke="#0f172a" stroke-width="2.2"/>
+  <line x1="386" y1="96" x2="438" y2="96" stroke="#0f172a" stroke-width="2.2"/>
+  <polygon points="270,74 282,52 294,74" fill="#fef08a" stroke="#a16207" stroke-width="1.8"/>
+  <rect x="296" y="53" width="20" height="20" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+  <rect x="390" y="74" width="20" height="20" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+  <rect x="413" y="74" width="20" height="20" fill="#e0f2fe" stroke="#0369a1" stroke-width="1.8"/>
+  <text x="352" y="142" text-anchor="middle" font-size="12" fill="#475569" font-family="sans-serif">1 △ + 1 □ nhẹ hơn 2 □</text>
+
+</svg>

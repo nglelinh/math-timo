@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 190" width="360" height="190">
+<rect width="100%" height="100%" fill="#ffffff" rx="8"/>
+
+  <rect x="135" y="65" width="90" height="80" rx="8" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="2"/>
+  <circle cx="162" cy="98" r="6" fill="#0f172a"/>
+  <circle cx="198" cy="98" r="6" fill="#0f172a"/>
+  <path d="M 164 122 Q 180 132 196 122" fill="none" stroke="#0f172a" stroke-width="2.2"/>
+  <!-- 4 top triangles (2 on each ear) -->
+  <polygon points="145,65 135,35 162,65" fill="#fde047" stroke="#ca8a04" stroke-width="1.8"/>
+  <polygon points="162,65 152,35 174,65" fill="#fb923c" stroke="#c2410c" stroke-width="1.8"/>
+  <polygon points="186,65 208,35 198,65" fill="#fb923c" stroke="#c2410c" stroke-width="1.8"/>
+  <polygon points="198,65 225,35 215,65" fill="#fde047" stroke="#ca8a04" stroke-width="1.8"/>
+  <!-- 4 side triangles (2 left, 2 right) -->
+  <polygon points="135,82 104,92 135,102" fill="#f87171" stroke="#991b1b" stroke-width="1.8"/>
+  <polygon points="135,108 104,118 135,128" fill="#f87171" stroke="#991b1b" stroke-width="1.8"/>
+  <polygon points="225,82 256,92 225,102" fill="#f87171" stroke="#991b1b" stroke-width="1.8"/>
+  <polygon points="225,108 256,118 225,128" fill="#f87171" stroke="#991b1b" stroke-width="1.8"/>
+  <!-- 2 bottom feet triangles -->
+  <polygon points="150,145 140,175 168,145" fill="#4ade80" stroke="#15803d" stroke-width="1.8"/>
+  <polygon points="192,145 220,175 210,145" fill="#4ade80" stroke="#15803d" stroke-width="1.8"/>
+
+</svg>

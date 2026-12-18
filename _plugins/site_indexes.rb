@@ -1,26 +1,5 @@
 # frozen_string_literal: true
 
-# Site-wide indexes, computed ONCE per build.
-#
-# Layouts/includes used to rescan site.pages / site.posts for every
-# page (e.g. `site.pages | where: ...` in the sidebar of each page), which is O(N^2).
-# This generator runs after every other generator (RedirectGenerator and jekyll-feed included, so
-# `lang` and `layout` are already final) and publishes the results in site.data:
-#
-#   chapter_pages_by_lang[lang]                    chapter index pages (layout: page), sorted by chapter
-#   lang_posts_by_lang[lang]                       posts of that language
-#   chapter_posts_by_lang_chapter[lang][key]       lessons of a chapter (key = chapter | plus: 0 | append: ""),
-#                                                  sorted by date, then order
-#   posts_by_lang_category[lang][category]         lessons sharing a category (previous/next lesson links)
-#   chapter_sidebar_html[lang]                     rendered chapter rows of the sidebar (page outside any chapter)
-#
-# Everything is built with the same Liquid/Jekyll filters the templates used (where, sort, plus,
-# relative_url, ...) so the results are identical to the old inline loops. Templates keep a
-# fallback to the old loops when an index is missing.
-#
-# A post_write hook also writes .jekyll-cache/source_map.json (source .md -> built .html) so that
-# tools/check_latex.py --files can check only the pages built from changed sources.
-
 require "json"
 
 module Jekyll
@@ -28,7 +7,6 @@ module Jekyll
     safe true
     priority :lowest
 
-    # Runs the Jekyll/Liquid filters outside of a template.
     class FilterRunner
       include Liquid::StandardFilters
       include Jekyll::Filters
@@ -39,6 +17,7 @@ module Jekyll
     end
 
     TIMO_GRADE_INCLUDE = "{% include sidebar-timo-grade.html grade=grade in_grade=false %}"
+    HKIMO_GRADE_INCLUDE = "{% include sidebar-hkimo-grade.html grade=grade in_grade=false %}"
 
     def generate(site)
       f = FilterRunner.new(site)
@@ -75,19 +54,20 @@ module Jekyll
       site.data["lang_posts_by_lang"] = lang_posts
       site.data["chapter_posts_by_lang_chapter"] = chapter_posts
       site.data["posts_by_lang_category"] = by_category
-      build_timo_indexes(site)
+      build_contest_indexes(site, "timo_grades", "timo_grades_by_grade", "timo_sidebar", TIMO_GRADE_INCLUDE)
+      build_contest_indexes(site, "hkimo_grades", "hkimo_grades_by_grade", "hkimo_sidebar", HKIMO_GRADE_INCLUDE)
       site.data["chapter_sidebar_html"] = build_chapter_sidebar(site, langs)
     end
 
     private
 
-    def build_timo_indexes(site)
-      issues = site.data.dig("timo_grades", "grades")
+    def build_contest_indexes(site, data_key, by_grade_key, sidebar_key, include_tpl)
+      issues = site.data.dig(data_key, "grades")
       issues = [] unless issues.is_a?(Array)
       by_issue = {}
       issues.each { |issue| by_issue[issue["slug"].to_s] ||= issue }
-      site.data["timo_grades_by_grade"] = by_issue
-      blocks = render_timo_sidebar_blocks(site, issues)
+      site.data[by_grade_key] = by_issue
+      blocks = render_contest_sidebar_blocks(site, issues, include_tpl)
       all = +""
       offsets = {}
       blocks.each do |key, html|
@@ -95,13 +75,13 @@ module Jekyll
         offsets[key] = [all.length, html.length]
         all << html
       end
-      site.data["timo_sidebar"] = { "all" => all, "offsets" => offsets } unless blocks.empty?
+      site.data[sidebar_key] = { "all" => all, "offsets" => offsets } unless blocks.empty?
     end
 
-    def render_timo_sidebar_blocks(site, issues)
+    def render_contest_sidebar_blocks(site, issues, include_tpl)
       html = {}
       return html if issues.empty?
-      template = Liquid::Template.parse(TIMO_GRADE_INCLUDE)
+      template = Liquid::Template.parse(include_tpl)
       registers = { :site => site, :page => { "url" => "", "grade_slug" => nil } }
       issues.each do |issue|
         key = issue["slug"].to_s
@@ -112,7 +92,6 @@ module Jekyll
       html
     end
 
-    # Chapter rows of the sidebar, rendered once per language for pages that belong to no chapter.
     def build_chapter_sidebar(site, langs)
       cache = {}
       langs.each do |lang|
@@ -129,7 +108,6 @@ module Jekyll
     end
   end
 
-  # source .md -> built .html map for tools/check_latex.py --files
   Hooks.register :site, :post_write do |site|
     map = {}
     (site.pages + site.docs_to_write).each do |item|
