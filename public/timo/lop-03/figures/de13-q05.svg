@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 120" width="460" height="120">
+  <rect width="460" height="120" fill="#ffffff"/>
+  <circle cx="45" cy="82" r="5.5" fill="#0f172a"/>
+  <text x="45.0" y="108" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#0f172a">1st Group</text>
+  <circle cx="130" cy="82" r="5.5" fill="#0f172a"/>
+  <circle cx="130" cy="64" r="5.5" fill="#0f172a"/>
+  <circle cx="148" cy="82" r="5.5" fill="#0f172a"/>
+  <text x="139.0" y="108" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#0f172a">2nd Group</text>
+  <circle cx="240" cy="82" r="5.5" fill="#0f172a"/>
+  <circle cx="240" cy="64" r="5.5" fill="#0f172a"/>
+  <circle cx="240" cy="46" r="5.5" fill="#0f172a"/>
+  <circle cx="258" cy="82" r="5.5" fill="#0f172a"/>
+  <circle cx="258" cy="64" r="5.5" fill="#0f172a"/>
+  <circle cx="276" cy="82" r="5.5" fill="#0f172a"/>
+  <text x="258.0" y="108" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#0f172a">3rd Group</text>
+  <circle cx="365" cy="82" r="5.5" fill="#0f172a"/>
+  <circle cx="365" cy="64" r="5.5" fill="#0f172a"/>
+  <circle cx="365" cy="46" r="5.5" fill="#0f172a"/>
+  <circle cx="365" cy="28" r="5.5" fill="#0f172a"/>
+  <circle cx="383" cy="82" r="5.5" fill="#0f172a"/>
+  <circle cx="383" cy="64" r="5.5" fill="#0f172a"/>
+  <circle cx="383" cy="46" r="5.5" fill="#0f172a"/>
+  <circle cx="401" cy="82" r="5.5" fill="#0f172a"/>
+  <circle cx="401" cy="64" r="5.5" fill="#0f172a"/>
+  <circle cx="419" cy="82" r="5.5" fill="#0f172a"/>
+  <text x="392.0" y="108" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#0f172a">4th Group</text>
+</svg>

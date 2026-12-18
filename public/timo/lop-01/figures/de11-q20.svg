@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 116" width="580" height="116">
+  <rect width="580" height="116" fill="#ffffff"/>
+  <style>.lbl{font-family:Arial,sans-serif;font-size:15px;fill:#111827;font-weight:700}</style>
+  <rect x="17" y="23" width="18" height="18" fill="#111827"/>
+  <polygon points="57,23 47,41 67,41" fill="#111827"/>
+  <polygon points="88.0,21.0 90.7,28.3 98.5,28.6 92.4,33.4 94.5,40.9 88.0,36.6 81.5,40.9 83.6,33.4 77.5,28.6 85.3,28.3" fill="#111827"/>
+  <rect x="110" y="23" width="18" height="18" fill="#111827"/>
+  <polygon points="150,23 140,41 160,41" fill="#111827"/>
+  <polygon points="181,23 171,41 191,41" fill="#111827"/>
+  <polygon points="212.0,21.0 214.7,28.3 222.5,28.6 216.4,33.4 218.5,40.9 212.0,36.6 205.5,40.9 207.6,33.4 201.5,28.6 209.3,28.3" fill="#111827"/>
+  <rect x="234" y="23" width="18" height="18" fill="#111827"/>
+  <polygon points="274,23 264,41 284,41" fill="#111827"/>
+  <polygon points="305,23 295,41 315,41" fill="#111827"/>
+  <line x1="324" y1="41" x2="348" y2="41" stroke="#111827" stroke-width="2"/>
+  <polygon points="367.0,21.0 369.7,28.3 377.5,28.6 371.4,33.4 373.5,40.9 367.0,36.6 360.5,40.9 362.6,33.4 356.5,28.6 364.3,28.3" fill="#111827"/>
+  <rect x="389" y="23" width="18" height="18" fill="#111827"/>
+  <polygon points="429,23 419,41 439,41" fill="#111827"/>
+  <polygon points="460,23 450,41 470,41" fill="#111827"/>
+  <polygon points="491,23 481,41 501,41" fill="#111827"/>
+  <polygon points="522,23 512,41 532,41" fill="#111827"/>
+  <polygon points="553.0,21.0 555.7,28.3 563.5,28.6 557.4,33.4 559.5,40.9 553.0,36.6 546.5,40.9 548.6,33.4 542.5,28.6 550.3,28.3" fill="#111827"/>
+  <text x="60" y="92" class="lbl">A.</text>
+  <rect x="85" y="75" width="22" height="22" fill="#111827"/>
+  <text x="230" y="92" class="lbl">B.</text>
+  <polygon points="266,75 254,97 278,97" fill="#111827"/>
+  <text x="400" y="92" class="lbl">C.</text>
+  <polygon points="436.0,73.0 439.2,81.6 448.4,82.0 441.2,87.7 443.6,96.5 436.0,91.5 428.4,96.5 430.8,87.7 423.6,82.0 432.8,81.6" fill="#111827"/>
+</svg>

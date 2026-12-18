@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 150" width="340" height="150">
+<rect width="340" height="150" fill="#ffffff" rx="6"/>
+<polygon points="95,35 185,35 205,115 55,115" fill="none" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="205" y1="115" x2="285" y2="115" stroke="#1e293b" stroke-width="1.8"/>
+<line x1="95" y1="35" x2="285" y2="115" stroke="#1e293b" stroke-width="1.8"/>
+<circle cx="190" cy="55" r="2.8" fill="#1e293b"/>
+<text x="86" y="28" font-family="system-ui, sans-serif" font-size="13" font-style="italic" font-weight="600" fill="#1e293b">A</text>
+<text x="184" y="28" font-family="system-ui, sans-serif" font-size="13" font-style="italic" font-weight="600" fill="#1e293b">B</text>
+<text x="200" y="133" font-family="system-ui, sans-serif" font-size="13" font-style="italic" font-weight="600" fill="#1e293b">C</text>
+<text x="48" y="133" font-family="system-ui, sans-serif" font-size="13" font-style="italic" font-weight="600" fill="#1e293b">D</text>
+<text x="282" y="133" font-family="system-ui, sans-serif" font-size="13" font-style="italic" font-weight="600" fill="#1e293b">E</text>
+<text x="198" y="54" font-family="system-ui, sans-serif" font-size="13" font-style="italic" font-weight="600" fill="#1e293b">G</text>
+</svg>

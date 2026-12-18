@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 190" width="380" height="190">
+  <rect width="380" height="190" fill="#ffffff"/>
+  <style>.lbl-b{font-family:Arial,sans-serif;font-size:12px;fill:#2563eb;font-weight:700}</style>
+  <circle cx="130" cy="86" r="64" fill="#eff6ff" stroke="#1e293b" stroke-width="2"/>
+  <line x1="58" y1="62" x2="202" y2="62" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="58" y1="108" x2="202" y2="82" stroke="#2563eb" stroke-width="1.5"/>
+  <line x1="90" y1="22" x2="152" y2="150" stroke="#059669" stroke-width="1.5"/>
+  <line x1="168" y1="24" x2="88" y2="148" stroke="#d97706" stroke-width="1.5"/>
+  <line x1="126" y1="16" x2="126" y2="156" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="130" y="176" text-anchor="middle" class="lbl-b">5 đường thẳng cắt nhau đôi một tạo tối đa 1 + 1 + 2 + 3 + 4 + 5 = 16 mảnh</text>
+</svg>

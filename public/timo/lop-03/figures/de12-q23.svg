@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 185" width="270" height="185">
+  <rect width="270" height="185" fill="#ffffff"/>
+  <defs><marker id="arr23" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#0f172a"/></marker></defs>
+  <line x1="50" y1="150" x2="50" y2="30" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="95" y1="150" x2="95" y2="30" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="185" y1="150" x2="185" y2="30" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="230" y1="150" x2="230" y2="30" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="140" y1="150" x2="140" y2="70" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="140" y1="30" x2="140" y2="46.0" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="50" y1="150" x2="230" y2="150" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="50" y1="70" x2="230" y2="70" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="50" y1="30" x2="230" y2="30" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="50" y1="110" x2="108.5" y2="110" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="140" y1="110" x2="230" y2="110" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="50" cy="150" r="3" fill="#0f172a"/>
+  <circle cx="50" cy="110" r="3" fill="#0f172a"/>
+  <circle cx="50" cy="70" r="3" fill="#0f172a"/>
+  <circle cx="50" cy="30" r="3" fill="#0f172a"/>
+  <circle cx="95" cy="150" r="3" fill="#0f172a"/>
+  <circle cx="95" cy="110" r="3" fill="#0f172a"/>
+  <circle cx="95" cy="70" r="3" fill="#0f172a"/>
+  <circle cx="95" cy="30" r="3" fill="#0f172a"/>
+  <circle cx="140" cy="150" r="3" fill="#0f172a"/>
+  <circle cx="140" cy="110" r="3" fill="#0f172a"/>
+  <circle cx="140" cy="70" r="3" fill="#0f172a"/>
+  <circle cx="140" cy="30" r="3" fill="#0f172a"/>
+  <circle cx="185" cy="150" r="3" fill="#0f172a"/>
+  <circle cx="185" cy="110" r="3" fill="#0f172a"/>
+  <circle cx="185" cy="70" r="3" fill="#0f172a"/>
+  <circle cx="185" cy="30" r="3" fill="#0f172a"/>
+  <circle cx="230" cy="150" r="3" fill="#0f172a"/>
+  <circle cx="230" cy="110" r="3" fill="#0f172a"/>
+  <circle cx="230" cy="70" r="3" fill="#0f172a"/>
+  <circle cx="230" cy="30" r="3" fill="#0f172a"/>
+  <text x="36" y="165" font-family="sans-serif" font-size="14" font-style="italic" font-weight="700" fill="#0f172a">A</text>
+  <text x="238" y="26" font-family="sans-serif" font-size="14" font-style="italic" font-weight="700" fill="#0f172a">B</text>
+  <line x1="38" y1="140" x2="38" y2="112" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr23)"/>
+  <line x1="60" y1="164" x2="88" y2="164" stroke="#0f172a" stroke-width="1.6" marker-end="url(#arr23)"/>
+</svg>

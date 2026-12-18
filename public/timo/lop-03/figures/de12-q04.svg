@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 46" width="480" height="46">
+  <rect width="480" height="46" fill="#ffffff"/>
+  <circle cx="22" cy="23" r="10" fill="#0f172a"/>
+  <polygon points="51,13 40,33 62,33" fill="#0f172a"/>
+  <rect x="70" y="13" width="20" height="20" fill="#0f172a"/>
+  <polygon points="109,13 98,33 120,33" fill="#0f172a"/>
+  <circle cx="138" cy="23" r="10" fill="#0f172a"/>
+  <circle cx="167" cy="23" r="10" fill="#0f172a"/>
+  <polygon points="196,13 185,33 207,33" fill="#0f172a"/>
+  <rect x="215" y="13" width="20" height="20" fill="#0f172a"/>
+  <polygon points="254,13 243,33 265,33" fill="#0f172a"/>
+  <circle cx="283" cy="23" r="10" fill="#0f172a"/>
+  <circle cx="312" cy="23" r="10" fill="#0f172a"/>
+  <polygon points="341,13 330,33 352,33" fill="#0f172a"/>
+  <rect x="360" y="13" width="20" height="20" fill="#0f172a"/>
+  <polygon points="399,13 388,33 410,33" fill="#0f172a"/>
+  <circle cx="428" cy="23" r="10" fill="#0f172a"/>
+  <text x="456" y="28" font-family="sans-serif" font-size="18" font-weight="700" fill="#0f172a">...</text>
+</svg>

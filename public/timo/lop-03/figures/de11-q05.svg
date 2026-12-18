@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 46" width="480" height="46">
+  <rect width="480" height="46" fill="#ffffff"/>
+  <rect x="12" y="13" width="20" height="20" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <polygon points="51,13 40,33 62,33" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="80.0,12.0 82.6,19.4 90.5,19.6 84.3,24.4 86.5,31.9 80.0,27.5 73.5,31.9 75.7,24.4 69.5,19.6 77.4,19.4" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="99" y="13" width="20" height="20" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="138" cy="23" r="10" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <rect x="157" y="13" width="20" height="20" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <polygon points="196,13 185,33 207,33" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="225.0,12.0 227.6,19.4 235.5,19.6 229.3,24.4 231.5,31.9 225.0,27.5 218.5,31.9 220.7,24.4 214.5,19.6 222.4,19.4" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="244" y="13" width="20" height="20" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="283" cy="23" r="10" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <rect x="302" y="13" width="20" height="20" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <polygon points="341,13 330,33 352,33" fill="none" stroke="#0f172a" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="370.0,12.0 372.6,19.4 380.5,19.6 374.3,24.4 376.5,31.9 370.0,27.5 363.5,31.9 365.7,24.4 359.5,19.6 367.4,19.4" fill="none" stroke="#0f172a" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="389" y="13" width="20" height="20" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <circle cx="428" cy="23" r="10" fill="none" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="456" y="28" font-family="sans-serif" font-size="18" font-weight="700" fill="#0f172a">...</text>
+</svg>

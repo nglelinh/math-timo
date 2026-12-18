@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 190" width="300" height="190">
+<rect width="300" height="190" fill="#ffffff" rx="6"/>
+<g stroke="#1e293b" stroke-width="1.6" fill="none">
+<line x1="50" y1="150" x2="242" y2="150"/>
+<line x1="50" y1="110" x2="242" y2="110"/>
+<line x1="50" y1="70" x2="242" y2="70"/>
+<line x1="50" y1="30" x2="242" y2="30"/>
+<line x1="50" y1="150" x2="50" y2="30"/>
+<line x1="98" y1="150" x2="98" y2="30"/>
+<line x1="146" y1="150" x2="146" y2="30"/>
+<line x1="194" y1="150" x2="194" y2="30"/>
+<line x1="242" y1="150" x2="242" y2="30"/>
+</g>
+<circle cx="50" cy="150" r="4" fill="#1e293b"/>
+<text x="36" y="158" font-family="system-ui, sans-serif" font-size="14" font-style="italic" font-weight="700" fill="#1e293b">A</text>
+<circle cx="146" cy="110" r="4" fill="#1e293b"/>
+<text x="152" y="104" font-family="system-ui, sans-serif" font-size="14" font-style="italic" font-weight="700" fill="#1e293b">P</text>
+<circle cx="242" cy="30" r="4" fill="#1e293b"/>
+<text x="250" y="26" font-family="system-ui, sans-serif" font-size="14" font-style="italic" font-weight="700" fill="#1e293b">B</text>
+</svg>

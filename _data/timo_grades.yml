@@ -58,6 +58,16 @@ grades:
     title: Vòng chung kết quốc gia — Đề số 5 (Lớp 1)
     pages: 52–54
     url: /timo/lop-01/10-chung-ket-qg-de-05/
+  - slug: 11-chung-ket-qg-2026-2027
+    section: Đề luyện thi & đề các năm
+    title: Vòng chung kết quốc gia 2026–2027 (Lớp 1)
+    pages: 1–6
+    url: /timo/lop-01/11-chung-ket-qg-2026-2027/
+  - slug: 12-thi-thu-qg-2026
+    section: Đề luyện thi & đề các năm
+    title: Đề thi thử Vòng quốc gia 2026 (Lớp 1)
+    pages: 1–5
+    url: /timo/lop-01/12-thi-thu-qg-2026/
 - slug: lop-02
   grade: '2'
   level_group: Tiểu học (Lớp 1–3)
@@ -117,6 +127,21 @@ grades:
     title: Đề số 5 — Vòng chung kết quốc gia (2016–2017)
     pages: 51–53
     url: /timo/lop-02/10-chung-ket-qg-de-05/
+  - slug: 11-chung-ket-qg-2026-2027
+    section: Đề luyện thi & đề các năm
+    title: Vòng chung kết quốc gia 2026–2027 (Lớp 2)
+    pages: 1–6
+    url: /timo/lop-02/11-chung-ket-qg-2026-2027/
+  - slug: 12-thi-thu-qg-2026
+    section: Đề luyện thi & đề các năm
+    title: Đề thi thử Vòng quốc gia 2026 (Lớp 2)
+    pages: 1–6
+    url: /timo/lop-02/12-thi-thu-qg-2026/
+  - slug: 13-luyen-thi-qg-2026
+    section: Đề luyện thi & đề các năm
+    title: Đề luyện thi Vòng quốc gia 2026 (Lớp 2)
+    pages: 1–4
+    url: /timo/lop-02/13-luyen-thi-qg-2026/
 - slug: lop-03
   grade: '3'
   level_group: Tiểu học (Lớp 1–3)
@@ -176,6 +201,21 @@ grades:
     title: Vòng chung kết quốc gia — Đề số 5 (2016–2017)
     pages: 50–53
     url: /timo/lop-03/10-chung-ket-qg-de-05/
+  - slug: 11-chung-ket-qg-2026-2027
+    section: Đề luyện thi & đề các năm
+    title: Vòng chung kết quốc gia 2026–2027 (Lớp 3)
+    pages: 1–6
+    url: /timo/lop-03/11-chung-ket-qg-2026-2027/
+  - slug: 12-thi-thu-qg-2026
+    section: Đề luyện thi & đề các năm
+    title: Đề thi thử Vòng quốc gia 2026 (Lớp 3)
+    pages: 1–5
+    url: /timo/lop-03/12-thi-thu-qg-2026/
+  - slug: 13-luyen-thi-qg-2026
+    section: Đề luyện thi & đề các năm
+    title: Đề luyện thi Vòng quốc gia 2026 (Lớp 3)
+    pages: 1–6
+    url: /timo/lop-03/13-luyen-thi-qg-2026/
 - slug: lop-04
   grade: '4'
   level_group: Tiểu học (Lớp 4–6)
@@ -235,6 +275,21 @@ grades:
     title: 'Đề số 5: Đề thi Vòng Chung kết quốc gia năm học 2016 – 2017'
     pages: 49–52
     url: /timo/lop-04/10-chung-ket-qg-de-05/
+  - slug: 11-chung-ket-qg-2026-2027
+    section: Đề luyện thi & đề các năm
+    title: Vòng chung kết quốc gia 2026–2027 (Lớp 4)
+    pages: 1–5
+    url: /timo/lop-04/11-chung-ket-qg-2026-2027/
+  - slug: 12-thi-thu-qg-2026
+    section: Đề luyện thi & đề các năm
+    title: Đề thi thử Vòng quốc gia 2026 (Lớp 4)
+    pages: 1–5
+    url: /timo/lop-04/12-thi-thu-qg-2026/
+  - slug: 13-luyen-thi-qg-2026
+    section: Đề luyện thi & đề các năm
+    title: Đề luyện thi Vòng quốc gia 2026 (Lớp 4)
+    pages: 1–5
+    url: /timo/lop-04/13-luyen-thi-qg-2026/
 - slug: lop-05
   grade: '5'
   level_group: Tiểu học (Lớp 4–6)
@@ -294,6 +349,21 @@ grades:
     title: Đề số 5 — Vòng chung kết quốc gia (2016–2017)
     pages: 51–54
     url: /timo/lop-05/10-chung-ket-qg-de-05/
+  - slug: 11-chung-ket-qg-2026-2027
+    section: Đề luyện thi & đề các năm
+    title: Vòng chung kết quốc gia 2026–2027 (Lớp 5)
+    pages: 1–6
+    url: /timo/lop-05/11-chung-ket-qg-2026-2027/
+  - slug: 12-thi-thu-qg-2026
+    section: Đề luyện thi & đề các năm
+    title: Đề thi thử Vòng quốc gia 2026 (Lớp 5)
+    pages: 1–6
+    url: /timo/lop-05/12-thi-thu-qg-2026/
+  - slug: 13-luyen-thi-qg-2026
+    section: Đề luyện thi & đề các năm
+    title: Đề luyện thi Vòng quốc gia 2026 (Lớp 5)
+    pages: 1–5
+    url: /timo/lop-05/13-luyen-thi-qg-2026/
 - slug: lop-06
   grade: '6'
   level_group: THCS (Lớp 6)
@@ -353,6 +423,11 @@ grades:
     title: Đề số 5 — Vòng chung kết quốc gia (2016–2017)
     pages: 50–53
     url: /timo/lop-06/10-chung-ket-qg-de-05/
+  - slug: 11-chung-ket-qg-2026-2027
+    section: Đề luyện thi & đề các năm
+    title: Vòng chung kết quốc gia 2026–2027 (Lớp 6)
+    pages: 1–6
+    url: /timo/lop-06/11-chung-ket-qg-2026-2027/
 - slug: lop-07
   grade: '7'
   level_group: THCS (Lớp 7–9)
@@ -412,6 +487,11 @@ grades:
     title: Đề số 5 — Vòng chung kết quốc gia (2016–2017)
     pages: 46–48
     url: /timo/lop-07/10-chung-ket-qg-de-05/
+  - slug: 11-chung-ket-qg-2026-2027
+    section: Đề luyện thi & đề các năm
+    title: Vòng chung kết quốc gia 2026–2027 (Lớp 7)
+    pages: 1–6
+    url: /timo/lop-07/11-chung-ket-qg-2026-2027/
 - slug: lop-08
   grade: '8'
   level_group: THCS (Lớp 7–9)
