@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 490 128" width="490" height="128">
+<rect width="490" height="128" fill="#ffffff" rx="6"/>
+<rect x="60" y="32" width="64" height="64" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+<text x="52" y="36" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">4</text>
+<text x="132" y="36" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">9</text>
+<text x="52" y="100" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">8</text>
+<text x="132" y="100" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">18</text>
+<rect x="210" y="32" width="64" height="64" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+<text x="202" y="36" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">15</text>
+<text x="282" y="36" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">6</text>
+<text x="202" y="100" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">10</text>
+<text x="282" y="100" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">4</text>
+<rect x="360" y="32" width="64" height="64" fill="#f8fafc" stroke="#1e293b" stroke-width="1.8"/>
+<text x="352" y="36" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">12</text>
+<text x="432" y="36" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">?</text>
+<text x="352" y="100" text-anchor="end" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">2</text>
+<text x="432" y="100" text-anchor="start" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e293b">3</text>
+</svg>

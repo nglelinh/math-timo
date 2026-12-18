@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 190" width="290" height="190">
+<rect width="290" height="190" fill="#ffffff" rx="6"/>
+<polygon points="203.0,95.0 198.0,118.6 183.8,138.1 162.9,150.2 138.9,152.7 116.0,145.2 98.1,129.1 88.3,107.1 88.3,82.9 98.1,60.9 116.0,44.8 138.9,37.3 162.9,39.8 183.8,51.9 198.0,71.4" fill="#f1f5f9" stroke="#1e293b" stroke-width="1.6"/>
+<text x="145" y="99" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#1e293b">15 cạnh đều</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 175" width="200" height="175">
+  <rect width="200" height="175" fill="#ffffff"/>
+  <rect x="30" y="15" width="46" height="36" fill="none" stroke="#9ca3af" stroke-width="1.3"/>
+  <text x="53.0" y="38.0" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#111827">2</text>
+  <rect x="76" y="15" width="46" height="36" fill="none" stroke="#9ca3af" stroke-width="1.3"/>
+  <text x="99.0" y="38.0" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#111827">5</text>
+  <rect x="122" y="15" width="46" height="36" fill="none" stroke="#9ca3af" stroke-width="1.3"/>
+  <text x="145.0" y="38.0" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#111827">10</text>
+  <rect x="30" y="51" width="46" height="36" fill="none" stroke="#9ca3af" stroke-width="1.3"/>
+  <text x="53.0" y="74.0" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#111827">3</text>
+  <rect x="76" y="51" width="46" height="36" fill="none" stroke="#9ca3af" stroke-width="1.3"/>
+  <text x="99.0" y="74.0" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#111827">6</text>
+  <rect x="122" y="51" width="46" height="36" fill="none" stroke="#9ca3af" stroke-width="1.3"/>
+  <text x="145.0" y="74.0" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#111827">18</text>
+  <rect x="30" y="87" width="46" height="36" fill="none" stroke="#9ca3af" stroke-width="1.3"/>
+  <text x="53.0" y="110.0" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#111827">4</text>
+  <rect x="76" y="87" width="46" height="36" fill="none" stroke="#9ca3af" stroke-width="1.3"/>
+  <text x="99.0" y="110.0" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#111827">7</text>
+  <rect x="122" y="87" width="46" height="36" fill="none" stroke="#9ca3af" stroke-width="1.3"/>
+  <text x="145.0" y="110.0" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#111827">?</text>
+  <rect x="30" y="123" width="46" height="36" fill="none" stroke="#9ca3af" stroke-width="1.3"/>
+  <text x="53.0" y="146.0" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#111827">5</text>
+  <rect x="76" y="123" width="46" height="36" fill="none" stroke="#9ca3af" stroke-width="1.3"/>
+  <text x="99.0" y="146.0" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#111827">8</text>
+  <rect x="122" y="123" width="46" height="36" fill="none" stroke="#9ca3af" stroke-width="1.3"/>
+  <text x="145.0" y="146.0" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#111827">40</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 190" width="220" height="190">
+  <rect width="220" height="190" fill="#ffffff"/>
+  <rect x="20" y="15" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="42.5" y="36.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">4</text>
+  <rect x="65" y="15" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="87.5" y="36.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">2</text>
+  <rect x="110" y="15" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="132.5" y="36.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">3</text>
+  <rect x="155" y="15" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="177.5" y="36.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">11</text>
+  <rect x="20" y="47" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="42.5" y="68.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">5</text>
+  <rect x="65" y="47" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="87.5" y="68.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">3</text>
+  <rect x="110" y="47" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="132.5" y="68.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">4</text>
+  <rect x="155" y="47" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="177.5" y="68.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">19</text>
+  <rect x="20" y="79" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="42.5" y="100.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">6</text>
+  <rect x="65" y="79" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="87.5" y="100.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">4</text>
+  <rect x="110" y="79" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="132.5" y="100.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">5</text>
+  <rect x="155" y="79" width="45" height="32" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="177.5" y="100.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#dc2626">?</text>
+  <rect x="20" y="111" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="42.5" y="132.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">7</text>
+  <rect x="65" y="111" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="87.5" y="132.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">5</text>
+  <rect x="110" y="111" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="132.5" y="132.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">6</text>
+  <rect x="155" y="111" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="177.5" y="132.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">41</text>
+  <rect x="20" y="143" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="42.5" y="164.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">8</text>
+  <rect x="65" y="143" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="87.5" y="164.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">6</text>
+  <rect x="110" y="143" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="132.5" y="164.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">7</text>
+  <rect x="155" y="143" width="45" height="32" fill="#ffffff" stroke="#0f172a" stroke-width="1.5"/>
+  <text x="177.5" y="164.0" text-anchor="middle" font-family="sans-serif" font-size="15" font-weight="700" fill="#0f172a">55</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 195" width="300" height="195">
+<rect width="300" height="195" fill="#ffffff" rx="6"/>
+<line x1="45" y1="165" x2="261" y2="165" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="45" y1="135" x2="261" y2="135" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="45" y1="105" x2="261" y2="105" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="45" y1="75" x2="261" y2="75" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="45" y1="45" x2="261" y2="45" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="45" y1="165" x2="45" y2="135" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="45" y1="135" x2="45" y2="105" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="45" y1="105" x2="45" y2="75" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="45" y1="75" x2="45" y2="45" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="81" y1="135" x2="81" y2="105" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="81" y1="105" x2="81" y2="75" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="117" y1="165" x2="117" y2="135" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="117" y1="135" x2="117" y2="105" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="117" y1="105" x2="117" y2="75" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="153" y1="165" x2="153" y2="135" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="153" y1="135" x2="153" y2="105" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="153" y1="105" x2="153" y2="75" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="153" y1="75" x2="153" y2="45" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="189" y1="135" x2="189" y2="105" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="189" y1="105" x2="189" y2="75" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="189" y1="75" x2="189" y2="45" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="225" y1="165" x2="225" y2="135" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="225" y1="135" x2="225" y2="105" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="225" y1="105" x2="225" y2="75" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="261" y1="165" x2="261" y2="135" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="261" y1="135" x2="261" y2="105" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="261" y1="105" x2="261" y2="75" stroke="#1e293b" stroke-width="1.5"/>
+<line x1="261" y1="75" x2="261" y2="45" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="45" cy="165" r="3.5" fill="#1e293b"/>
+<text x="33" y="179" font-family="system-ui, sans-serif" font-size="13" font-weight="700" font-style="italic" fill="#1e293b">A</text>
+<circle cx="261" cy="45" r="3.5" fill="#1e293b"/>
+<text x="269" y="41" font-family="system-ui, sans-serif" font-size="13" font-weight="700" font-style="italic" fill="#1e293b">B</text>
+<line x1="51" y1="175" x2="71" y2="175" stroke="#1e293b" stroke-width="1.2"/>
+<polygon points="71,172 76,175 71,178" fill="#1e293b"/>
+<line x1="35" y1="159" x2="35" y2="141" stroke="#1e293b" stroke-width="1.2"/>
+<polygon points="32,141 35,136 38,141" fill="#1e293b"/>
+</svg>
