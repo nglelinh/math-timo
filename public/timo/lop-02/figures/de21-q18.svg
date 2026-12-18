@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 478 60" width="478" height="60">
+<rect width="478" height="60" fill="#ffffff"/>
+<polygon points="30,20 20,38.0 40,38.0" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<rect x="53.5" y="21.5" width="17.0" height="17.0" fill="none" stroke="#111827" stroke-width="2"/>
+<circle cx="94" cy="30" r="8.5" fill="none" stroke="#111827" stroke-width="2"/>
+<polygon points="126,20 132.5,30 126,40 119.5,30" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="158,20 148,38.0 168,38.0" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="190,20 180,38.0 200,38.0" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<rect x="213.5" y="21.5" width="17.0" height="17.0" fill="none" stroke="#111827" stroke-width="2"/>
+<circle cx="254" cy="30" r="8.5" fill="none" stroke="#111827" stroke-width="2"/>
+<polygon points="286,20 292.5,30 286,40 279.5,30" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="318,20 308,38.0 328,38.0" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="350,20 340,38.0 360,38.0" fill="none" stroke="#111827" stroke-width="2" stroke-linejoin="round"/>
+<text x="382" y="37" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="700" fill="#111827" text-anchor="middle">?</text>
+<circle cx="414" cy="30" r="8.5" fill="none" stroke="#111827" stroke-width="2"/>
+<text x="446" y="35" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#111827" text-anchor="middle">...</text>
+</svg>

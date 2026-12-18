@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 84" width="320" height="84">
+<rect width="320" height="84" fill="#ffffff"/>
+<circle cx="42" cy="42" r="16" fill="#fbcfe8" stroke="#1e293b" stroke-width="1.8"/><path d="M30,36 Q42,30 54,36 M28,44 Q42,38 56,44 M32,52 Q42,46 52,52" fill="none" stroke="#db2777" stroke-width="1.4"/><line x1="24" y1="56" x2="58" y2="28" stroke="#1e293b" stroke-width="1.6"/>
+<circle cx="84" cy="42" r="16" fill="#fbcfe8" stroke="#1e293b" stroke-width="1.8"/><path d="M72,36 Q84,30 96,36 M70,44 Q84,38 98,44 M74,52 Q84,46 94,52" fill="none" stroke="#db2777" stroke-width="1.4"/><line x1="66" y1="56" x2="100" y2="28" stroke="#1e293b" stroke-width="1.6"/>
+<line x1="118" y1="42" x2="156" y2="42" stroke="#475569" stroke-width="3"/>
+<polygon points="156,36 168,42 156,48" fill="#475569"/>
+<!-- Sweater -->
+<path d="M198,16 L222,16 L236,30 L234,64 L224,64 L224,36 L222,68 L198,68 L196,36 L196,64 L186,64 L184,30 Z" fill="#fbcfe8" stroke="#1e293b" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="210" y1="16" x2="210" y2="68" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="3,3"/>
+<!-- Price tag -->
+<g transform="translate(242, 44) rotate(22)">
+  <rect x="0" y="0" width="36" height="20" rx="3" fill="#fef3c7" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="18" y="15" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="800" fill="#1e293b" text-anchor="middle">$5</text>
+</g>
+</svg>

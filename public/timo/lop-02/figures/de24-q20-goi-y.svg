@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" width="240" height="200">
+<rect width="240" height="200" fill="#ffffff"/>
+<line x1="120.0" y1="26.0" x2="177.2" y2="59.0" stroke="#64748b" stroke-width="1.6"/>
+<line x1="120.0" y1="26.0" x2="177.2" y2="125.0" stroke="#64748b" stroke-width="1.6"/>
+<line x1="120.0" y1="26.0" x2="120.0" y2="158.0" stroke="#64748b" stroke-width="1.6"/>
+<line x1="120.0" y1="26.0" x2="62.8" y2="125.0" stroke="#64748b" stroke-width="1.6"/>
+<line x1="120.0" y1="26.0" x2="62.8" y2="59.0" stroke="#64748b" stroke-width="1.6"/>
+<line x1="177.2" y1="59.0" x2="177.2" y2="125.0" stroke="#64748b" stroke-width="1.6"/>
+<line x1="177.2" y1="59.0" x2="120.0" y2="158.0" stroke="#64748b" stroke-width="1.6"/>
+<line x1="177.2" y1="59.0" x2="62.8" y2="125.0" stroke="#64748b" stroke-width="1.6"/>
+<line x1="177.2" y1="59.0" x2="62.8" y2="59.0" stroke="#64748b" stroke-width="1.6"/>
+<line x1="177.2" y1="125.0" x2="120.0" y2="158.0" stroke="#64748b" stroke-width="1.6"/>
+<line x1="177.2" y1="125.0" x2="62.8" y2="125.0" stroke="#64748b" stroke-width="1.6"/>
+<line x1="177.2" y1="125.0" x2="62.8" y2="59.0" stroke="#64748b" stroke-width="1.6"/>
+<line x1="120.0" y1="158.0" x2="62.8" y2="125.0" stroke="#64748b" stroke-width="1.6"/>
+<line x1="120.0" y1="158.0" x2="62.8" y2="59.0" stroke="#64748b" stroke-width="1.6"/>
+<line x1="62.8" y1="125.0" x2="62.8" y2="59.0" stroke="#64748b" stroke-width="1.6"/>
+<circle cx="120.0" cy="26.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="177.2" cy="59.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="177.2" cy="125.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="120.0" cy="158.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="62.8" cy="125.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<circle cx="62.8" cy="59.0" r="4.5" fill="#2563eb" stroke="#ffffff" stroke-width="1.2"/>
+<text x="120" y="188" font-family="Segoe UI,Arial,sans-serif" font-size="12" text-anchor="middle" fill="#374151">6 điểm không có 3 điểm thẳng hàng: 15 đường</text>
+</svg>

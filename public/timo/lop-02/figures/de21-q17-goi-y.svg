@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160">
+  <rect width="240" height="160" fill="#ffffff"/>
+  <circle cx="120" cy="72" r="46" fill="#eff6ff" stroke="#2563eb" stroke-width="2.5"/>
+  <text x="120" y="142" font-family="Segoe UI,Arial,sans-serif" font-size="13" text-anchor="middle" fill="#374151">Hình tròn: 0 cạnh thẳng</text>
+</svg>

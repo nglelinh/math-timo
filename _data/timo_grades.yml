@@ -88,6 +88,16 @@ grades:
     title: Vòng 2 quốc gia 2024 (Lớp 1)
     pages: 1–5
     url: /timo/lop-01/16-vong-2-2024/
+  - slug: 17-vong-loai-2025-de-01
+    section: Đề luyện thi & đề các năm
+    title: Vòng loại quốc gia 2025 — Đề 1 (Lớp 1)
+    pages: 1–7
+    url: /timo/lop-01/17-vong-loai-2025-de-01/
+  - slug: 18-vong-loai-2025-de-02
+    section: Đề luyện thi & đề các năm
+    title: Vòng loại quốc gia 2025 — Đề 2 (Lớp 1)
+    pages: 1–6
+    url: /timo/lop-01/18-vong-loai-2025-de-02/
 - slug: lop-02
   grade: '2'
   level_group: Tiểu học (Lớp 1–3)
@@ -182,6 +192,41 @@ grades:
     title: Vòng 2 quốc gia 2024 (Lớp 2)
     pages: 1–4
     url: /timo/lop-02/17-vong-2-2024/
+  - slug: 18-vong-loai-2025-de-01
+    section: Đề luyện thi & đề các năm
+    title: Vòng loại quốc gia 2025 — Đề 1 (Lớp 2)
+    pages: 1–7
+    url: /timo/lop-02/18-vong-loai-2025-de-01/
+  - slug: 19-vong-loai-2025-de-02
+    section: Đề luyện thi & đề các năm
+    title: Vòng loại quốc gia 2025 — Đề 2 (Lớp 2)
+    pages: 1–7
+    url: /timo/lop-02/19-vong-loai-2025-de-02/
+  - slug: 20-thi-thu-vong-loai-2025
+    section: Đề luyện thi & đề các năm
+    title: Đề thi thử Vòng loại 2025 (Lớp 2)
+    pages: 1–5
+    url: /timo/lop-02/20-thi-thu-vong-loai-2025/
+  - slug: 21-on-thi-vong-loai-de-01
+    section: Đề luyện thi & đề các năm
+    title: Đề ôn thi Vòng loại — Đề 1 (Lớp 2)
+    pages: 1–15
+    url: /timo/lop-02/21-on-thi-vong-loai-de-01/
+  - slug: 22-on-thi-vong-loai-de-02
+    section: Đề luyện thi & đề các năm
+    title: Đề ôn thi Vòng loại — Đề 2 (Lớp 2)
+    pages: 1–21
+    url: /timo/lop-02/22-on-thi-vong-loai-de-02/
+  - slug: 23-on-thi-vong-loai-de-03
+    section: Đề luyện thi & đề các năm
+    title: Đề ôn thi Vòng loại — Đề 3 (Lớp 2)
+    pages: 1–20
+    url: /timo/lop-02/23-on-thi-vong-loai-de-03/
+  - slug: 24-on-thi-vong-loai-de-04
+    section: Đề luyện thi & đề các năm
+    title: Đề ôn thi Vòng loại — Đề 4 (Lớp 2)
+    pages: 1–19
+    url: /timo/lop-02/24-on-thi-vong-loai-de-04/
 - slug: lop-03
   grade: '3'
   level_group: Tiểu học (Lớp 1–3)
@@ -276,6 +321,11 @@ grades:
     title: Vòng 2 quốc gia 2024 (Lớp 3)
     pages: 1–6
     url: /timo/lop-03/17-vong-2-2024/
+  - slug: 18-thi-thu-vong-loai-2025
+    section: Đề luyện thi & đề các năm
+    title: Đề thi thử Vòng loại 2025 (Lớp 3)
+    pages: 1–4
+    url: /timo/lop-03/18-thi-thu-vong-loai-2025/
 - slug: lop-04
   grade: '4'
   level_group: Tiểu học (Lớp 4–6)

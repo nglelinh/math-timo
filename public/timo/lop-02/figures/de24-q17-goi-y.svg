@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 155" width="280" height="155">
+  <rect width="280" height="155" fill="#ffffff"/>
+  <polygon points="75,30 35,105 115,105" fill="#eff6ff" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round"/>
+  <polygon points="205,30 165,105 245,105" fill="#eff6ff" stroke="#2563eb" stroke-width="2.2" stroke-linejoin="round"/>
+  <g fill="#dc2626">
+    <circle cx="75" cy="30" r="4"/><circle cx="35" cy="105" r="4"/><circle cx="115" cy="105" r="4"/>
+    <circle cx="205" cy="30" r="4"/><circle cx="165" cy="105" r="4"/><circle cx="245" cy="105" r="4"/>
+  </g>
+  <text x="140" y="138" font-family="Segoe UI,Arial,sans-serif" font-size="13" text-anchor="middle" fill="#374151">Hai tam giác phân biệt: 3 + 3 = 6 đỉnh</text>
+</svg>
