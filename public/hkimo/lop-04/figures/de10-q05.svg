@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 132" width="300" height="132">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<polygon points="45,79 35.4,95 54.6,95" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<text x="45" y="118" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#334155">1st Group</text>
+<polygon points="115,79 105.4,95 124.6,95" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="139,79 129.4,95 148.6,95" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="115,55 105.4,71 124.6,71" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="139,55 129.4,71 148.6,71" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<text x="127" y="118" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#334155">2nd Group</text>
+<polygon points="205,79 195.4,95 214.6,95" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="229,79 219.4,95 238.6,95" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="253,79 243.4,95 262.6,95" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="205,55 195.4,71 214.6,71" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="229,55 219.4,71 238.6,71" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="253,55 243.4,71 262.6,71" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="205,31 195.4,47 214.6,47" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="229,31 219.4,47 238.6,47" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<polygon points="253,31 243.4,47 262.6,47" fill="#f8fafc" stroke="#1e293b" stroke-width="1.4"/>
+<text x="229" y="118" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#334155">3rd Group</text>
+</svg>

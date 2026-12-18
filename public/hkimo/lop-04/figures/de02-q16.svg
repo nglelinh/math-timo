@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" width="240" height="160">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="20" width="40" height="40" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="60" y="20" width="40" height="40" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="100" y="20" width="40" height="40" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="140" y="20" width="40" height="40" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="180" y="20" width="40" height="40" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="20" y="60" width="40" height="40" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="60" y="60" width="40" height="40" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="100" y="60" width="40" height="40" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="140" y="60" width="40" height="40" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="180" y="60" width="40" height="40" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="20" y="100" width="40" height="40" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="60" y="100" width="40" height="40" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="100" y="100" width="40" height="40" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="140" y="100" width="40" height="40" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+<rect x="180" y="100" width="40" height="40" fill="#ffffff" stroke="#1e293b" stroke-width="1.8"/>
+<path d="M 107.0 40.0 Q 120.0 30.0 133.0 40.0 Q 120.0 50.0 107.0 40.0 Z" fill="#fff" stroke="#0f172a" stroke-width="1.8"/>
+<circle cx="120.0" cy="40.0" r="4.5" fill="#0f172a"/>
+</svg>
