@@ -247,3 +247,42 @@
     column-count: 1;
   }
 }
+
+/* Multiple-choice options (A / B / C / D) in a compact 4-column grid */
+.thtt-body .exam-choices-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px 12px;
+  margin: 10px 0 14px;
+  padding: 0;
+  list-style: none;
+  break-inside: avoid;
+}
+.thtt-body .exam-choices-grid.exam-choices-5 {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.thtt-body .exam-choice-item {
+  margin: 0;
+  padding: 6px 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  line-height: 1.45;
+  overflow-wrap: break-word;
+}
+.thtt-body .exam-choice-label {
+  font-weight: 700;
+  color: #be123c;
+  margin-right: 4px;
+}
+.thtt-body.two-col .exam-choices-grid:not(.exam-choices-compact) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px 10px;
+}
+@media (max-width: 640px) {
+  .thtt-body .exam-choices-grid,
+  .thtt-body .exam-choices-grid.exam-choices-5 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px 10px;
+  }
+}

@@ -1,0 +1,113 @@
+<script>
+(function formatExamChoicesToGrid() {
+  var body = document.getElementById('pi-article-body');
+  if (!body) return;
+
+  var LETTERS = ['A', 'B', 'C', 'D', 'E'];
+
+  function isChoiceSequence(texts) {
+    if (texts.length < 4 || texts.length > 5) return false;
+    for (var i = 0; i < texts.length; i++) {
+      var re = new RegExp('^' + LETTERS[i] + '\\.\\s+');
+      if (!re.test(texts[i])) return false;
+    }
+    return true;
+  }
+
+  function styleChoiceLabel(el) {
+    var first = el.firstChild;
+    if (!first || first.nodeType !== Node.TEXT_NODE) return;
+    var m = first.nodeValue.match(/^(\s*)([A-E]\.)(\s+)/);
+    if (!m) return;
+    var span = document.createElement('span');
+    span.className = 'exam-choice-label';
+    span.textContent = m[2];
+    first.nodeValue = first.nodeValue.slice(m[0].length);
+    el.insertBefore(span, first);
+  }
+
+  function splitParagraphByBr(p) {
+    var groups = [[]];
+    var nodes = Array.prototype.slice.call(p.childNodes);
+    for (var i = 0; i < nodes.length; i++) {
+      var n = nodes[i];
+      if (n.nodeType === Node.ELEMENT_NODE && n.tagName === 'BR') {
+        groups.push([]);
+      } else {
+        groups[groups.length - 1].push(n);
+      }
+    }
+    return groups.filter(function(g) {
+      return g.some(function(n) { return n.textContent.trim().length > 0; });
+    });
+  }
+
+  // 1. Paragraphs with <br>-separated A. / B. / C. / D. options
+  var paragraphs = Array.prototype.slice.call(body.querySelectorAll('p'));
+  paragraphs.forEach(function(p) {
+    if (p.closest('details')) return;
+    var groups = splitParagraphByBr(p);
+    var texts = groups.map(function(g) {
+      return g.map(function(n) { return n.textContent; }).join('').trim();
+    });
+
+    if (isChoiceSequence(texts)) {
+      var maxLen = Math.max.apply(null, texts.map(function(t) { return t.length; }));
+      var grid = document.createElement('div');
+      grid.className = 'exam-choices-grid' + (maxLen <= 12 ? ' exam-choices-compact' : '');
+      if (texts.length === 5) grid.classList.add('exam-choices-5');
+      groups.forEach(function(g) {
+        var item = document.createElement('div');
+        item.className = 'exam-choice-item';
+        g.forEach(function(n) { item.appendChild(n); });
+        // Trim leading/trailing pure-whitespace text nodes
+        while (item.firstChild && item.firstChild.nodeType === Node.TEXT_NODE && !item.firstChild.nodeValue.trim()) {
+          item.removeChild(item.firstChild);
+        }
+        styleChoiceLabel(item);
+        grid.appendChild(item);
+      });
+      p.parentNode.replaceChild(grid, p);
+      return;
+    }
+
+    // Fallback: single text-only paragraph separated by newlines without <br>
+    if (p.children.length === 0) {
+      var lines = p.textContent.split(/\r?\n/).map(function(s) { return s.trim(); }).filter(Boolean);
+      if (isChoiceSequence(lines)) {
+        var maxLen2 = Math.max.apply(null, lines.map(function(t) { return t.length; }));
+        var grid2 = document.createElement('div');
+        grid2.className = 'exam-choices-grid' + (maxLen2 <= 12 ? ' exam-choices-compact' : '');
+        if (lines.length === 5) grid2.classList.add('exam-choices-5');
+        lines.forEach(function(line) {
+          var item = document.createElement('div');
+          item.className = 'exam-choice-item';
+          item.textContent = line;
+          styleChoiceLabel(item);
+          grid2.appendChild(item);
+        });
+        p.parentNode.replaceChild(grid2, p);
+      }
+    }
+  });
+
+  // 2. Unordered lists (<ul><li>A. ...</li>...</ul>)
+  var lists = Array.prototype.slice.call(body.querySelectorAll('ul'));
+  lists.forEach(function(ul) {
+    if (ul.closest('details')) return;
+    var items = Array.prototype.slice.call(ul.children).filter(function(el) {
+      return el.tagName === 'LI';
+    });
+    var texts = items.map(function(li) { return li.textContent.trim(); });
+    if (!isChoiceSequence(texts)) return;
+    var maxLen = Math.max.apply(null, texts.map(function(t) { return t.length; }));
+    ul.classList.add('exam-choices-grid');
+    if (maxLen <= 12) ul.classList.add('exam-choices-compact');
+    if (texts.length === 5) ul.classList.add('exam-choices-5');
+    items.forEach(function(li) {
+      li.classList.add('exam-choice-item');
+      styleChoiceLabel(li);
+    });
+  });
+})();
+</script>
