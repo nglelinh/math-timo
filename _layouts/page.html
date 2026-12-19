@@ -28,6 +28,11 @@ layout: default
   {% assign chapter_posts = chapter_posts | sort: "date" | sort: "order" %}
 
 <article class="textbook-chapter-page">
+  <nav class="seo-breadcrumb" aria-label="Breadcrumb">
+    <a href="{{ '/' | relative_url }}">{% if current_lang == 'vi' %}Trang chủ{% else %}Home{% endif %}</a>
+    <span aria-hidden="true">/</span>
+    <span>{{ page.title }}</span>
+  </nav>
   <header class="textbook-chapter-header">
     {% unless cat_name == "reference" %}<p class="textbook-chapter-label">{% t chapter_label %} {{ chapter_num }}</p>{% endunless %}
     <h1 class="textbook-chapter-title">{{ page.title }}</h1>
