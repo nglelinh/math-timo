@@ -1,17 +1,23 @@
 {% comment %}
   "Minh hoạ": a standalone interactive HTML page shown in an iframe.
   Usage: {% include interactive-frame.html path="interactives/chapter00/sample.html" title="..." description="..." height="480px" %}
-  path is relative to the site root. description and height (default 560px) are optional.
+  path is relative to the site root. description and height (default 520px) are optional.
   Keep each page self-contained (no polyfill.io or other third-party loaders).
 {% endcomment %}
 {% assign frame_lang = page.lang | default: site.default_lang %}
-<div class="interactive-frame">
-  <div class="interactive-frame-head">
-    <div class="interactive-frame-title">{{ include.title }}</div>
-    {% if include.description %}<div class="interactive-frame-desc">{{ include.description }}</div>{% endif %}
+<div class="interactive-frame" style="border-radius: 16px; overflow: hidden; box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);">
+  <div class="interactive-frame-head" style="display: flex; justify-content: space-between; align-items: flex-start; gap: 0.75rem; flex-wrap: wrap;">
+    <div>
+      <div class="interactive-frame-title">{{ include.title }}</div>
+      {% if include.description %}<div class="interactive-frame-desc">{{ include.description }}</div>{% endif %}
+    </div>
+    <div style="display: flex; align-items: center; gap: 0.45rem; flex-shrink: 0;">
+      <button type="button"
+        onclick="(function(btn){var card=btn.closest('.interactive-frame');var ifr=card&&card.querySelector('iframe');if(!ifr)return;if(document.fullscreenElement){document.exitFullscreen();}else if(ifr.requestFullscreen){ifr.requestFullscreen();}else if(ifr.webkitRequestFullscreen){ifr.webkitRequestFullscreen();}})(this)"
+        style="font-size: 0.82rem; font-weight: 600; color: #0f172a; background: #ffffff; border: 1px solid #cbd5e1; padding: 0.35rem 0.75rem; border-radius: 9px; cursor: pointer; white-space: nowrap;">
+        ⛶ {% if frame_lang == 'en' %}Fullscreen{% else %}Toàn màn hình{% endif %}
+      </button>
+    </div>
   </div>
-  <iframe src="{{ '/' | append: include.path | relative_url }}" title="{{ include.title | escape }}" loading="lazy" style="height: {{ include.height | default: '560px' }};"></iframe>
-  <div class="interactive-frame-foot">
-    <a href="{{ '/' | append: include.path | relative_url }}" target="_blank" rel="noopener noreferrer">{{ site.t[frame_lang].open_interactive }}</a>
-  </div>
+  <iframe src="{{ '/' | append: include.path | relative_url }}" title="{{ include.title | escape }}" loading="lazy" allowfullscreen style="width: 100%; height: {{ include.height | default: '520px' }};"></iframe>
 </div>
