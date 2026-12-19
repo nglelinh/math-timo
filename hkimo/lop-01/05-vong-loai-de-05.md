@@ -297,7 +297,7 @@ D. 12
 A. Đường kính nằm ngang (—)  
 B. Đường kính chéo lên phải (/)  
 C. Đường kính thẳng đứng (|)  
-D. Đường kính chéo xuống phải (\\)
+D. Đường kính chéo xuống phải ($$\backslash$$)
 
 ---
 
