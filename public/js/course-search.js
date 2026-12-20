@@ -96,7 +96,7 @@
     var chapters = Object.keys(seen).sort();
     var html = '<button type="button" class="course-filter-pill active" data-chapter="all">' + T.all + '</button>';
     chapters.forEach(function (c) {
-      html += '<button type="button" class="course-filter-pill" data-chapter="' + escapeHtml(c) + '" title="' + T.chapter + ' ' + parseInt(c, 10) + '">' + escapeHtml(chapterLabel(c)) + '</button>';
+      html += '<button type="button" class="course-filter-pill" data-chapter="' + escapeHtml(c) + '" title="' + (isNaN(parseInt(c, 10)) ? chapterLabel(c) : T.chapter + ' ' + parseInt(c, 10)) + '">' + escapeHtml(chapterLabel(c)) + '</button>';
     });
     box.innerHTML = html;
     box.hidden = chapters.length < 2;
