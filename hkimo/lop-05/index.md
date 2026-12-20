@@ -6,7 +6,7 @@ lang: vi
 permalink: /hkimo/lop-05/
 ---
 
-Bộ đề ôn thi **Olympic Toán học Quốc tế HKIMO (Hong Kong International Mathematical Olympiad)** dành cho **Khối 5 (Primary 5)** được số hóa song ngữ Anh – Việt, gồm **3 đề thi chính thức** (Đề mẫu Vòng loại 2021–2022, Đề mẫu Vòng Quốc gia 2021–2022 và Đề thi thật Vòng Quốc gia 2025 — tổng cộng **75 câu hỏi** kèm hình vẽ vector SVG, đáp án và hướng dẫn giải nhanh).
+Bộ đề ôn thi **Olympic Toán học Quốc tế HKIMO (Hong Kong International Mathematical Olympiad)** dành cho **Khối 5 (Primary 5)** song ngữ Anh – Việt, gồm **3 đề thi chính thức** (Đề mẫu Vòng loại 2021–2022, Đề mẫu Vòng Quốc gia 2021–2022 và Đề thi thật Vòng Quốc gia 2025 — tổng cộng **75 câu hỏi** kèm đáp án và hướng dẫn giải nhanh).
 
 ### Khung chương trình HKIMO Khối 5 (Syllabus)
 

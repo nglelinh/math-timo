@@ -4,7 +4,7 @@
 
 # Setup
 title:               "Đề thi Toán TIMO"
-description:         "Kho số hóa bộ đề thi Olympic Toán học quốc tế TIMO (Lớp 1–9) song ngữ Anh–Việt kèm đáp án, lời giải và hình vẽ SVG."
+description:         "Bộ đề thi Olympic Toán học quốc tế TIMO (Mầm non – Lớp 9) song ngữ Anh–Việt kèm đáp án và lời giải."
 url:                 "https://math-timo.pages.dev"
 baseurl:             ""
 imgurl:              /img
@@ -21,7 +21,7 @@ parallel_localization: true
 t:
   en:
     title: "TIMO Math Olympiad"
-    description: "Digitized TIMO (Thailand International Mathematical Olympiad) Grade 1–9 bilingual exams with answers, solutions, and SVG figures."
+    description: "TIMO (Thailand International Mathematical Olympiad) bilingual exams, kindergarten to Grade 9, with answers and solutions."
     home: "Home"
     chapters: "Chapters"
     language: "Language"
@@ -39,7 +39,7 @@ t:
     open_interactive: "Open the interactive in a new window"
   vi:
     title: "Đề thi Toán TIMO"
-    description: "Kho số hóa bộ đề thi Olympic Toán học quốc tế TIMO (Lớp 1–9) song ngữ Anh–Việt kèm đáp án, lời giải và hình vẽ SVG."
+    description: "Bộ đề thi Olympic Toán học quốc tế TIMO (Mầm non – Lớp 9) song ngữ Anh–Việt kèm đáp án và lời giải."
     home: "Trang chủ"
     chapters: "Các chương"
     language: "Ngôn ngữ"

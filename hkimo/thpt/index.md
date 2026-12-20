@@ -6,7 +6,7 @@ lang: vi
 permalink: /hkimo/thpt/
 ---
 
-Bộ đề ôn thi **Olympic Toán học Quốc tế HKIMO (Hong Kong International Mathematical Olympiad)** dành cho **Khối THPT (Senior Secondary)** được số hóa song ngữ Anh – Việt, gồm **2 đề mẫu chính thức** (Đề mẫu Vòng loại 2021–2022 và Đề mẫu Vòng Quốc gia 2021–2022 — tổng cộng **50 câu hỏi** kèm hình vẽ vector SVG, đáp án và hướng dẫn giải nhanh).
+Bộ đề ôn thi **Olympic Toán học Quốc tế HKIMO (Hong Kong International Mathematical Olympiad)** dành cho **Khối THPT (Senior Secondary)** song ngữ Anh – Việt, gồm **2 đề mẫu chính thức** (Đề mẫu Vòng loại 2021–2022 và Đề mẫu Vòng Quốc gia 2021–2022 — tổng cộng **50 câu hỏi** kèm đáp án và hướng dẫn giải nhanh).
 
 ### Khung chương trình HKIMO Khối THPT (Syllabus)
 

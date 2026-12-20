@@ -11,7 +11,7 @@ lang: vi
 permalink: /timo/mam-non/
 ---
 
-Bộ tài liệu ôn thi **Olympic Toán học quốc tế TIMO (Thailand International Mathematical Olympiad)** dành cho **Khối Mầm non (Kindergarten)** gồm **Khung chương trình (Syllabus)** và **12 đề thi song ngữ Anh–Việt** (5 đề Vòng loại quốc gia, 5 đề Vòng chung kết quốc gia từ bộ tài liệu chính thức FERMAT Education, cùng 2 đề chính thức Vòng loại và Vòng Quốc gia năm học 2026–2027) kèm đáp án, hướng dẫn giải chi tiết và hình vẽ SVG sắc nét.
+Bộ tài liệu ôn thi **Olympic Toán học quốc tế TIMO (Thailand International Mathematical Olympiad)** dành cho **Khối Mầm non (Kindergarten)** gồm **Khung chương trình (Syllabus)** và **12 đề thi song ngữ Anh–Việt** (5 đề Vòng loại quốc gia, 5 đề Vòng chung kết quốc gia từ bộ tài liệu chính thức FERMAT Education, cùng 2 đề chính thức Vòng loại và Vòng Quốc gia năm học 2026–2027) kèm đáp án và hướng dẫn giải chi tiết.
 
 ## Cấu trúc đề thi TIMO Mầm non
 

@@ -6,7 +6,7 @@ lang: vi
 permalink: /hkimo/lop-01/
 ---
 
-Bộ đề ôn thi **Olympic Toán học Quốc tế HKIMO (Hong Kong International Mathematical Olympiad)** dành cho **Khối 1 (Primary 1)** được số hóa song ngữ Anh – Việt, gồm **14 đề thi chuẩn** (5 đề Vòng loại, 5 đề Vòng Quốc gia trong tuyển tập FERMAT, 2 đề mẫu chính thức 2021–2022 và 2 đề thi thật Vòng Quốc gia 2024–2025 — tổng cộng **350 câu hỏi** kèm hình vẽ vector SVG, đáp án và hướng dẫn giải nhanh).
+Bộ đề ôn thi **Olympic Toán học Quốc tế HKIMO (Hong Kong International Mathematical Olympiad)** dành cho **Khối 1 (Primary 1)** song ngữ Anh – Việt, gồm **14 đề thi chuẩn** (5 đề Vòng loại, 5 đề Vòng Quốc gia trong tuyển tập FERMAT, 2 đề mẫu chính thức 2021–2022 và 2 đề thi thật Vòng Quốc gia 2024–2025 — tổng cộng **350 câu hỏi** kèm đáp án và hướng dẫn giải nhanh).
 
 ### Khung chương trình HKIMO Khối 1 (Syllabus)
 

@@ -6,7 +6,7 @@ lang: vi
 permalink: /hkimo/mam-non/
 ---
 
-Bộ đề ôn thi **Olympic Toán học Quốc tế HKIMO (Hong Kong International Mathematical Olympiad)** dành cho **Khối Mầm non (Kindergarten)** được số hóa song ngữ Anh – Việt, gồm **12 đề thi chuẩn** (5 đề Vòng loại, 5 đề Vòng Quốc gia và 2 đề mẫu chính thức — tổng cộng **300 câu hỏi** kèm hình vẽ vector SVG, đáp án và hướng dẫn giải nhanh).
+Bộ đề ôn thi **Olympic Toán học Quốc tế HKIMO (Hong Kong International Mathematical Olympiad)** dành cho **Khối Mầm non (Kindergarten)** song ngữ Anh – Việt, gồm **12 đề thi chuẩn** (5 đề Vòng loại, 5 đề Vòng Quốc gia và 2 đề mẫu chính thức — tổng cộng **300 câu hỏi** kèm đáp án và hướng dẫn giải nhanh).
 
 ### Khung chương trình HKIMO Khối Mầm non (Syllabus)
 
